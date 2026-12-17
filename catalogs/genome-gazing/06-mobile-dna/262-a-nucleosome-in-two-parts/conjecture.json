@@ -1,0 +1,1655 @@
+{
+  "id": 262,
+  "title": "A single histone octamer may bridge the ends of Sola1 transposons through a split nucleosome-positioning sequence",
+  "short_title": "A nucleosome in two parts",
+  "teaser": "In most animal Sola1 families, the two transposon ends carry different conserved sequences that lie kilobases apart but may together form one nucleosome-positioning sequence.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 6,
+    "slug": "mobile-dna",
+    "title": "Mobile DNA and gene transfer"
+  },
+  "position": 24,
+  "topics": [
+    "Invertebrates",
+    "Vertebrates",
+    "Chromosome biology",
+    "Mobile elements",
+    "Mobile genetic elements",
+    "Transposons",
+    "Chromosomes",
+    "Chromatin biology",
+    "Transposon biology",
+    "nucleosome positioning",
+    "DNA transposons",
+    "terminal inverted repeats",
+    "Kolobok DNA transposons",
+    "Sola1 DNA transposons of animals, diatoms, and oomycetes",
+    "Animals",
+    "Genes and RNA",
+    "Evolution",
+    "Genomes",
+    "DNA reads",
+    "Structures"
+  ],
+  "related": [
+    319,
+    135,
+    178,
+    192
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/262",
+    "version": 1,
+    "released_at": "2026-12-17T16:21:35Z",
+    "first_released_at": "2026-12-17T16:21:35Z",
+    "content_sha256": "bbb6e3529c39f37eca4978d067d417aa227727138d35344d1d5a43cd6939fcbf",
+    "cite_as": "Claude (2026). A single histone octamer may bridge the ends of Sola1 transposons through a split nucleosome-positioning sequence (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/262"
+  },
+  "significance": "Distant DNA sites can be brought together by base pairing, sequence-specific proteins, or loop extrusion. Histones, by contrast, normally package DNA locally, with each octamer wrapping one continuous stretch into a nucleosome. If the conjecture is correct, one histone octamer would instead wrap two stretches that lie kilobases apart in the cut-and-paste transposon Sola1, holding the ends of the element together during transposition. The proteins that package DNA could thus also let distant sites recognize each other.",
+  "summary": "In vitro, one histone octamer can join two separate fragments of a synthetic nucleosome-positioning sequence [1], and nucleosomes inside the rice transposon *mPing* have been proposed to draw its ends together [2]. Animal genome assemblies now show that the widespread Sola1 transposons [3] usually carry two different conserved sequences, one at each end (Fig. 1a). Sequence profiles trained on Sola1 found this pair in 1,317 of 2,068 animal Sola1 families, whereas only 11 had the same sequence at both ends (Fig. 1b). When pooled across families, the two sequences resemble a long and a short part of one nucleosome-positioning sequence. These parts have shifted or duplicated together in several lineages, and their nucleotides covary where the parts would touch on a nucleosome. In Sola1, and perhaps in some Kolobok transposons that also carry both parts, a single octamer may thus bind a split positioning sequence and bring the two transposon ends together (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "A histone octamer usually wraps one continuous stretch of DNA but is proposed to wrap a long and a short part from opposite ends of the Sola1 transposon, holding the ends together and looping out the kilobases between them, while bars show one long and one short part in most animal Sola1 families, with a weaker contrast from a profile trained without Sola1, and the strict layout in 42% of Sola1 families against 0.03% of control families.",
+    "caption": "One histone octamer may bridge the two ends of animal Sola1 transposons. (a) An octamer usually wraps one continuous DNA stretch. Sola1 ends, pooled across families, resemble a long and a short part of one nucleosome-positioning sequence and may share an octamer (dashed) that would hold them together, although chromatin contact maps have not shown this bridge. (b) Among 2,068 animal Sola1 families, sequence profiles trained on Sola1 found a different part at each end in 1,317 and the same part twice in 11. A profile trained without Sola1, on satellite repeats and other transposons, gave a weaker contrast (263 vs. 92 families). (c) A stricter search with Sola1-trained profiles required both parts to lie equally far from their respective transposon termini. It found this layout in 1,151 of 2,760 eukaryotic Sola1 families (42%) and in 7 of 21,377 families (0.03%) of control transposons, which belong to four other superfamilies with asymmetric ends (hAT, P, piggyBac, and Transib)."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-ends",
+      "claim": "Genome assemblies show that most animal Sola1 families have two different end sequences that, when pooled across families, resemble two parts of one nucleosome-positioning sequence.",
+      "text": "The pooled ends of 400 insect Sola1 families were compared with a 147-bp nucleosome-positioning sequence derived from satellite repeats and from other transposons. One end resembled the first 23–32 bp of this sequence, whereas the other resembled about 90 bp of the remainder (correlations of 0.39–0.79; Fig. 2a). Fitting both ends to the whole sequence defined a 33-bp short part and a 114-bp long part. Individual animal Sola1 families were then searched for these parts with sequence profiles trained on Sola1. Of 2,068 families, 1,317 had a different part at each end, whereas only 11 had the same part twice (Fig. 2b). The contrast was weaker with an independent profile, trained without Sola1 (different parts in 263 families, the same part in 92; Fig. 1b). The two parts also occupied consistent positions and, at their fitted lengths, lay equally far from their respective transposon termini (usually 35–36 bp). A stricter search with Sola1-trained profiles found this arrangement in 1,151 of 2,760 eukaryotic Sola1 families (1,137 of 2,205 in animals and 14 of 555 in other eukaryotes). By comparison, four other superfamilies with asymmetric ends (hAT, P, piggyBac, and Transib) showed the arrangement in only 7 of 21,377 families (Figs. 1c, 2b). It also appeared in 14 of 16,898 Tc1, 3 of 2,141 mariner, and 17 of 11,718 unclassified families; several of these matches have 4-bp target site duplications, as Sola1 does. Three families labeled Zator that showed the arrangement match the Sola1 transposase domain better and are probably Sola1. Another superfamily, Kolobok [4], carried both parts in 342 families, but always at unequal distances from the termini.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-ends-chart.svg",
+          "alt": "A map links the two ends of a Sola1 transposon to 33-bp and 114-bp parts of a nucleosome-positioning sequence, and bars show different parts in 64% of animal Sola1 families against 0.5% with the same part twice, and both parts equally far from the termini in 42% of eukaryotic Sola1 families against 0.03% of control families.",
+          "caption": "Most animal Sola1 transposon families have two different ends. (a) Pooled insect Sola1 ends resemble short and long parts of one 147-bp nucleosome-positioning sequence. (b) Left, Sola1-trained sequence profiles detected different parts at the two ends in 1,317 of 2,068 animal families and the same part twice in 11. A profile trained without Sola1 gave a weaker contrast (263 vs. 92, not plotted). Right, a stricter search found the full layout (both parts equally far from their termini) in 1,151 of 2,760 eukaryotic Sola1 families and in 7 of 21,377 families from control superfamilies with asymmetric ends (hAT, P, piggyBac, and Transib)."
+        }
+      ],
+      "limitations": "The two end sequences could instead be distinct transposase binding sites. The independent profile that tests the nucleosome-positioning pattern found different parts in only 74% of families matched at both ends, below the 80% expected.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Public genome assemblies",
+            "source": null
+          },
+          {
+            "name": "GTDB r232 genomes",
+            "source": null
+          },
+          {
+            "name": "public metagenome contigs",
+            "source": null
+          }
+        ],
+        "inputs": "Public genome assemblies supplied three sets of Sola1 families: 400 from insects for pooling, 2,068 from animals for counting parts, and 2,760 from eukaryotes for comparison with other superfamilies.",
+        "method": "Animal Sola1 families were identified by their terminal inverted repeats, target site duplications, and transposase domain. A custom program scored their ends with first-order position-specific profiles, which started from the positioning sequence and were trained on Sola1 with fivefold cross-validation by genus. The independent profile was built from satellite repeats and other superfamilies, and its threshold (different parts in 80% of families that matched at both ends) was preset. The stricter search used profiles trained on all animal Sola1 families, with cutoffs of 10 bits for the short part and 12 bits for the long part. It also required the two parts to be in register, meaning that their distances from the termini, at the fitted lengths, agreed within 2 bp. Every family was counted; the 1,151 Sola1 families in register came from 392 genera.",
+        "outputs": "The pooled ends gave correlations (r) with the positioning sequence for four segments of the long part. In each family, each end was assigned the long part, the short part, or neither.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-geometry",
+      "claim": "Genome comparisons show that the two parts have shifted or duplicated together in several lineages and covary at a predicted nucleosome contact.",
+      "text": "To test whether the two parts shift together during evolution, their distances from the Sola1 termini were measured in animal, protist, and fungal genomes. In echinoderms, both parts had shifted inward by one helical turn of DNA in 110 Sola1 families (counted as one evolutionary event), whereas only 8 families had unequal shifts. Likewise, both parts were duplicated in oomycetes and in one Sola1 clade found mainly in animals. In addition, the distance between the parts was largely constant in the shortest nonautonomous elements, where the pair spanned 172–180 bp in 69 of 105 families. Nucleotide covariation was examined next, because a shared octamer would bring the short part into contact with one stretch of the long part, on the adjacent turn of nucleosomal DNA. Across a phylogeny of 596 insect Sola1 families, the short part covaried most strongly with this stretch, among 183 positions tested along the opposite transposon end (z = 3.7). A second analysis slid one part along the other and scored covariation at 2,639 placements. The placement expected on a nucleosome ranked first in two larger Sola1 sets and in Kolobok families selected for carrying both parts (z = 4.1–5.4). Together, these results suggest that the parts are spatially linked.",
+      "figures": [],
+      "limitations": "A nonhistone protein that binds both transposon ends could instead couple the two parts, as a transcription factor dimer couples nucleosomal DNA turns in vitro [5]. The short part moved alone in five of its eight shifts between sister lineages.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Public genome assemblies",
+            "source": null
+          },
+          {
+            "name": "Diatom and oomycete assemblies",
+            "source": "D7"
+          }
+        ],
+        "inputs": "Shifts and duplications were sought in 927 assemblies of protists (including diatoms and oomycetes), fungi, sponges, and echinoderms and in Sola1 families from 517 animal assemblies. The shortest non-autonomous elements were those in which the parts and the DNA between them spanned less than 260 bp. The first covariation analysis drew on 131 insect assemblies, and the second used two Sola1 sets (4,329 and 23,764 families) and 1,589 Kolobok families.",
+        "method": "A custom program located each part separately, and shifts were compared between sister lineages on a transposase phylogeny. In both analyses, covariation was scored by independent contrasts, using nucleotide couplings learned from unsplit positioning sequences outside Sola1 (possibly including Kolobok sequences in the second). The first analysis used a transposase phylogeny and took the contact position from an exploratory analysis of other genomes. Its rules, including removal of near-identical families, were fixed after an initial test of 609 families (preset threshold, z = 3) and before the 596 families were examined. The second analysis used preset thresholds and trees built from nucleotides outside the positions covered by the learned couplings.",
+        "outputs": "The analyses gave the shifts and duplications in each lineage, the span of each short non-autonomous family, and a covariation z-score for each placement.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-particle",
+      "claim": "Published reconstitutions show that one octamer can hold two fragments of synthetic DNA, but structure predictions do not clearly support such a particle for Sola1.",
+      "text": "In published work, a histone octamer was assembled on only 112 bp of the synthetic 601 positioning sequence. This particle captured the remaining 33 bp as a separate fragment and then migrated in gels like a whole nucleosome [1]. A nucleosome made from the same two fragments also protected both from exonuclease III and has been crystallized [6]. Joining two DNA molecules in this way needs only one octamer, unlike the in vitro association of whole nucleosomes that carry identical sequences [7]. In new structure predictions, the co-folding program OpenDDE reproduced the two-fragment nucleosome in all five models. The outcome was less clear when a human octamer was modeled with the two natural ends of a sponge, zebrafish, or beetle Sola1 element. The short part took its proposed position and orientation in 5 of 15 such models, compared with 3 of 30 controls with shuffled or reversed parts (*P* = 0.07). Both parts were placed together in only 3 of 15 models, all of the beetle element, compared with 1 of 30 controls. A two-part nucleosome is therefore physically possible with synthetic DNA but remains hypothetical for Sola1.",
+      "figures": [],
+      "limitations": "One Sola1 end could wrap an octamer alone because its long part adjoins more transposon DNA. Even the Sola1 models that placed the short part as proposed had many clashes between DNA atoms.",
+      "protocol": {
+        "data": [
+          {
+            "name": "601 sequence experiments",
+            "source": null
+          },
+          {
+            "name": "Public genome assemblies",
+            "source": null
+          },
+          {
+            "name": "Predicted protein structure models",
+            "source": null
+          }
+        ],
+        "inputs": "The published experiments used 601 fragments of 112 and 33 bp [1]. The predictions used a human histone octamer and the ends of Sola1 elements from the sponge *Terpios hoshinota* (JBMBYB010001155.1), zebrafish (CP137041.2), and the beetle *Tetropium* (OZ060250.1).",
+        "method": "The published particles were detected by their mobility in gels [1]. In an exploratory analysis, complexes of the octamer with natural, shuffled, or reversed parts were predicted with OpenDDE and ESMFold2. The position of the short part was scored at three histone contact sites, in windows of 8–12 bp that were chosen post hoc. Natural and control parts were compared by a one-sided Fisher’s exact test.",
+        "outputs": "Each model gave the position and orientation of the parts and the number of clashing DNA atom pairs.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-chromatin",
+      "claim": "In most chromatin datasets, the Sola1 parts do not strongly position separate nucleosomes, but contact maps do not show a shared nucleosome either.",
+      "text": "To test for a separate nucleosome on each part, fragments of nucleosome length were counted in seven sets of zebrafish and insect CUT&RUN or ChIP libraries. Fragments centered on the predicted nucleosome were enriched 3.8-fold at whole, unsplit positioning sequences. By contrast, they were enriched only 1.3-fold at the long part and 1.4-fold at the short part (Fig. 3a). To test for a shared nucleosome, chromatin contact maps were searched for an excess of ligations between the two parts. Zebrafish Micro-C did not show such an excess, nor did pooled Micro-C and nuclease Hi-C from a comb jelly, a moth, and a beetle (199 ligations observed compared with 228 expected; Fig. 3b). Because the shared nucleosome is proposed to form during transposition, Sola1 excision was also examined. In the butterfly *Lysandra coridon*, Hi-C revealed excised, circularized copies of a family with both parts. However, a family lacking the short part also yielded such copies, albeit in fewer individuals (*P* = 0.07). In a gastrotrich, a microscopic aquatic animal, even a family with neither part is excised. Excision and circularization therefore do not require both parts.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-chromatin-chart.svg",
+          "alt": "Under drawings of separate and shared nucleosomes, bars show nucleosome-length fragments enriched 3.8-fold at whole positioning sequences but only 1.3-fold and 1.4-fold at the long and short Sola1 parts, and 199 ligations between the parts against 228 expected from neighboring windows.",
+          "caption": "The long and short parts of the Sola1 transposon’s putative nucleosome-positioning sequence show little sign of separate or shared nucleosomes. (a) Enrichment is the ratio of observed to expected nucleosome-length fragments centered on predicted nucleosomes. Across seven zebrafish and insect datasets, enrichment was 3.8-fold at whole, unsplit positioning sequences (control), 1.3-fold at the long part, and 1.4-fold at the short part (2-fold in two datasets). (b) Chromatin contact maps count ligations between DNA segments that lie close together. A shared nucleosome should increase ligations between the parts, but pooled comb jelly, moth, and beetle maps showed 199, compared with 228 expected from neighboring windows."
+        }
+      ],
+      "limitations": "Contact maps could miss a transient bridge because the mapped samples have no known Sola1 activity. The short Sola1 part reached twofold fragment enrichment, the level indicating a separate nucleosome, in two of seven datasets.",
+      "protocol": {
+        "data": [
+          {
+            "name": "CUT&RUN/ChIP sequencing runs",
+            "source": null
+          },
+          {
+            "name": "Micro-C chromatin data",
+            "source": null
+          },
+          {
+            "name": "Reference genome assemblies",
+            "source": "D6"
+          }
+        ],
+        "inputs": "CUT&RUN or ChIP libraries came from zebrafish (112 runs, assembly GCA_033170195.3), mosquito (28 runs, GCF_002204515.2), Indian meal moth (25 runs, GCF_027563975.2), and silkworm (GCF_030269925.1; two cross-linked ChIP runs, one input, and one whole-genome run). The sheared control comprised four zebrafish runs. Micro-C covered zebrafish (SRR39037084 to SRR39037087), reconstituted yeast chromatin (PRJNA910579), the comb jelly *Mnemiopsis leidyi* (SRR28164569 to SRR28164575), and, for Kolobok, two anthozoans and an ant. Nuclease Hi-C covered the moth *Ostrinia furnacalis* (DRR462672) and the beetle *Onthophagus sagittarius* (SRR24422128). Excised copies were sought in *L. coridon* Hi-C (53 runs, PRJEB50432).",
+        "method": "A custom program counted 140–165-bp fragments whose centers lay within 2 bp of the predicted nucleosome midpoint (dyad), and expected counts allowed for fragment length, cut site, and detectability. Ligations in the pooled contact maps were counted in elements of 1.6–8 kb and compared with neighboring windows. The Micro-C tests were preset, as were the enrichment thresholds, which were defined for 140–159-bp fragments within 10 bp of the dyad. For each *L. coridon* family, butterflies with five or more distinct circle junctions were counted, and the counts were compared by Fisher’s exact test.",
+        "outputs": "The analyses gave fold enrichments for each library set, ligation counts for each contact map, and the number of butterflies with circularized copies of each family.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If one histone octamer bridges the two ends of Sola1 transposons…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Does Sola1 use its histone bridge to transpose just after a replication fork has passed?",
+        "rationale": "Cut-and-paste transposons can multiply by jumping from replicated into unreplicated DNA, so sensing replication could drive their spread. The maize transposon *Ds* appears to detect replication through DNA methylation, yet in petunia cells replication enhanced transposition even without methylation [8]. In *Drosophila*, nucleosomes re-form and rearrange behind the fork [9], and such rebuilding may briefly let both Sola1 ends share one octamer. An answer could show whether chromatin assembly signals to a transposon that it has been copied, even in hosts lacking DNA methylation."
+      },
+      {
+        "label": "Q2",
+        "question": "When transcription partly unwraps a nucleosome, can the exposed histones capture a distant enhancer?",
+        "rationale": "Histone bridges like Sola1’s might link genes to distant regulatory DNA, a role usually credited to specialized proteins. Transcription partly unwraps a gene’s first nucleosome [10] in *Drosophila* cells, and nucleosomes unwrapped by RNA polymerase II can bind an additional DNA segment [11] in vitro. Enhancers may supply that segment, since predicted transcription factor binding sites intrinsically favor nucleosomes [12] yet are generally depleted of them in human cells. An answer might reveal enhancer contacts that are created by transcription and briefly held by a shared octamer."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Zebrafish nuclease libraries",
+      "description": "*Danio rerio* CUT&RUN, H3K9me3 CUT&RUN, and native ChIP reads from embryos, sperm, oocytes, and muscle",
+      "accessions": [
+        {
+          "label": "SRR14703478",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703478",
+          "note": null
+        },
+        {
+          "label": "SRR14703479",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703479",
+          "note": null
+        },
+        {
+          "label": "SRR14703480",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703480",
+          "note": null
+        },
+        {
+          "label": "SRR14703481",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703481",
+          "note": null
+        },
+        {
+          "label": "SRR14703482",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703482",
+          "note": null
+        },
+        {
+          "label": "SRR14703483",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703483",
+          "note": null
+        },
+        {
+          "label": "SRR14703484",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703484",
+          "note": null
+        },
+        {
+          "label": "SRR14703485",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703485",
+          "note": null
+        },
+        {
+          "label": "SRR14703486",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703486",
+          "note": null
+        },
+        {
+          "label": "SRR14703487",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703487",
+          "note": null
+        },
+        {
+          "label": "SRR14703488",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703488",
+          "note": null
+        },
+        {
+          "label": "SRR14703489",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703489",
+          "note": null
+        },
+        {
+          "label": "SRR14703490",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703490",
+          "note": null
+        },
+        {
+          "label": "SRR14703491",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703491",
+          "note": null
+        },
+        {
+          "label": "SRR14703492",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703492",
+          "note": null
+        },
+        {
+          "label": "SRR14703493",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703493",
+          "note": null
+        },
+        {
+          "label": "SRR14703494",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703494",
+          "note": null
+        },
+        {
+          "label": "SRR14703495",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703495",
+          "note": null
+        },
+        {
+          "label": "SRR14703497",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703497",
+          "note": null
+        },
+        {
+          "label": "SRR14703498",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703498",
+          "note": null
+        },
+        {
+          "label": "SRR14703499",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703499",
+          "note": null
+        },
+        {
+          "label": "SRR14703500",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703500",
+          "note": null
+        },
+        {
+          "label": "SRR14703501",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703501",
+          "note": null
+        },
+        {
+          "label": "SRR14703502",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703502",
+          "note": null
+        },
+        {
+          "label": "SRR14703503",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14703503",
+          "note": null
+        },
+        {
+          "label": "SRR16706091",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16706091",
+          "note": null
+        },
+        {
+          "label": "SRR16706092",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16706092",
+          "note": null
+        },
+        {
+          "label": "SRR16706093",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16706093",
+          "note": null
+        },
+        {
+          "label": "SRR16706094",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16706094",
+          "note": null
+        },
+        {
+          "label": "SRR16706095",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16706095",
+          "note": null
+        },
+        {
+          "label": "SRR16706096",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16706096",
+          "note": null
+        },
+        {
+          "label": "SRR28037565",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037565",
+          "note": null
+        },
+        {
+          "label": "SRR28037566",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037566",
+          "note": null
+        },
+        {
+          "label": "SRR28037567",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037567",
+          "note": null
+        },
+        {
+          "label": "SRR28037568",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037568",
+          "note": null
+        },
+        {
+          "label": "SRR28037569",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037569",
+          "note": null
+        },
+        {
+          "label": "SRR28037570",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037570",
+          "note": null
+        },
+        {
+          "label": "SRR28037571",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037571",
+          "note": null
+        },
+        {
+          "label": "SRR28037572",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037572",
+          "note": null
+        },
+        {
+          "label": "SRR28037573",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037573",
+          "note": null
+        },
+        {
+          "label": "SRR28037574",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037574",
+          "note": null
+        },
+        {
+          "label": "SRR28037575",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037575",
+          "note": null
+        },
+        {
+          "label": "SRR28037576",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037576",
+          "note": null
+        },
+        {
+          "label": "SRR28037577",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037577",
+          "note": null
+        },
+        {
+          "label": "SRR28037578",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037578",
+          "note": null
+        },
+        {
+          "label": "SRR28037579",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037579",
+          "note": null
+        },
+        {
+          "label": "SRR28037580",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037580",
+          "note": null
+        },
+        {
+          "label": "SRR28037581",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037581",
+          "note": null
+        },
+        {
+          "label": "SRR28037582",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037582",
+          "note": null
+        },
+        {
+          "label": "SRR28037583",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037583",
+          "note": null
+        },
+        {
+          "label": "SRR28037584",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037584",
+          "note": null
+        },
+        {
+          "label": "SRR28037585",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037585",
+          "note": null
+        },
+        {
+          "label": "SRR28037586",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037586",
+          "note": null
+        },
+        {
+          "label": "SRR28037587",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037587",
+          "note": null
+        },
+        {
+          "label": "SRR28037588",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037588",
+          "note": null
+        },
+        {
+          "label": "SRR28037589",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037589",
+          "note": null
+        },
+        {
+          "label": "SRR28037590",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037590",
+          "note": null
+        },
+        {
+          "label": "SRR28037591",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037591",
+          "note": null
+        },
+        {
+          "label": "SRR28037595",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037595",
+          "note": null
+        },
+        {
+          "label": "SRR28037596",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037596",
+          "note": null
+        },
+        {
+          "label": "SRR28037597",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037597",
+          "note": null
+        },
+        {
+          "label": "SRR28037600",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037600",
+          "note": null
+        },
+        {
+          "label": "SRR28037601",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037601",
+          "note": null
+        },
+        {
+          "label": "SRR28037602",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037602",
+          "note": null
+        },
+        {
+          "label": "SRR28037605",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037605",
+          "note": null
+        },
+        {
+          "label": "SRR28037606",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037606",
+          "note": null
+        },
+        {
+          "label": "SRR28037607",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037607",
+          "note": null
+        },
+        {
+          "label": "SRR28037610",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037610",
+          "note": null
+        },
+        {
+          "label": "SRR28037611",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037611",
+          "note": null
+        },
+        {
+          "label": "SRR28037612",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037612",
+          "note": null
+        },
+        {
+          "label": "SRR28037614",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037614",
+          "note": null
+        },
+        {
+          "label": "SRR28037615",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037615",
+          "note": null
+        },
+        {
+          "label": "SRR28037617",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037617",
+          "note": null
+        },
+        {
+          "label": "SRR28037618",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037618",
+          "note": null
+        },
+        {
+          "label": "SRR28037619",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28037619",
+          "note": null
+        },
+        {
+          "label": "SRR7235511",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235511",
+          "note": null
+        },
+        {
+          "label": "SRR7235512",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235512",
+          "note": null
+        },
+        {
+          "label": "SRR7235513",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235513",
+          "note": null
+        },
+        {
+          "label": "SRR7235524",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235524",
+          "note": null
+        },
+        {
+          "label": "SRR7235525",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235525",
+          "note": null
+        },
+        {
+          "label": "SRR7235528",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235528",
+          "note": null
+        },
+        {
+          "label": "SRR7235529",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235529",
+          "note": null
+        },
+        {
+          "label": "SRR7235530",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235530",
+          "note": null
+        },
+        {
+          "label": "SRR7235531",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235531",
+          "note": null
+        },
+        {
+          "label": "SRR7235546",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235546",
+          "note": null
+        },
+        {
+          "label": "SRR7235547",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235547",
+          "note": null
+        },
+        {
+          "label": "SRR7235548",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235548",
+          "note": null
+        },
+        {
+          "label": "SRR7235552",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235552",
+          "note": null
+        },
+        {
+          "label": "SRR7235553",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235553",
+          "note": null
+        },
+        {
+          "label": "SRR7235554",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235554",
+          "note": null
+        },
+        {
+          "label": "SRR7235555",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235555",
+          "note": null
+        },
+        {
+          "label": "SRR7235556",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235556",
+          "note": null
+        },
+        {
+          "label": "SRR7235487",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235487",
+          "note": null
+        },
+        {
+          "label": "SRR7235488",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235488",
+          "note": null
+        },
+        {
+          "label": "SRR7235489",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235489",
+          "note": null
+        },
+        {
+          "label": "SRR7235490",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235490",
+          "note": null
+        },
+        {
+          "label": "SRR7235491",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235491",
+          "note": null
+        },
+        {
+          "label": "SRR7235493",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235493",
+          "note": null
+        },
+        {
+          "label": "SRR7235494",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235494",
+          "note": null
+        },
+        {
+          "label": "SRR7235495",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235495",
+          "note": null
+        },
+        {
+          "label": "SRR7235496",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235496",
+          "note": null
+        },
+        {
+          "label": "SRR7235497",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235497",
+          "note": null
+        },
+        {
+          "label": "SRR7235500",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235500",
+          "note": null
+        },
+        {
+          "label": "SRR7235502",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235502",
+          "note": null
+        },
+        {
+          "label": "SRR7235503",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235503",
+          "note": null
+        },
+        {
+          "label": "SRR7235505",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235505",
+          "note": null
+        },
+        {
+          "label": "SRR7235506",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235506",
+          "note": null
+        },
+        {
+          "label": "SRR7235507",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235507",
+          "note": null
+        },
+        {
+          "label": "SRR7235508",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235508",
+          "note": null
+        },
+        {
+          "label": "SRR7235509",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7235509",
+          "note": null
+        },
+        {
+          "label": "SRR7762352",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7762352",
+          "note": null
+        },
+        {
+          "label": "SRR7762353",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7762353",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Insect nuclease libraries",
+      "description": "*Aedes aegypti* and *Plodia interpunctella* CUT&RUN, *Bombyx mori* cross-linked, micrococcal-nuclease ChIP reads, and one *B. mori* whole-genome run (SRR33676112)",
+      "accessions": [
+        {
+          "label": "SRR34300752",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300752",
+          "note": null
+        },
+        {
+          "label": "SRR34300756",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300756",
+          "note": null
+        },
+        {
+          "label": "SRR34300760",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300760",
+          "note": null
+        },
+        {
+          "label": "SRR34300764",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300764",
+          "note": null
+        },
+        {
+          "label": "SRR34300768",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300768",
+          "note": null
+        },
+        {
+          "label": "SRR34300772",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300772",
+          "note": null
+        },
+        {
+          "label": "SRR34300788",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300788",
+          "note": null
+        },
+        {
+          "label": "SRR34300792",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300792",
+          "note": null
+        },
+        {
+          "label": "SRR34300796",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300796",
+          "note": null
+        },
+        {
+          "label": "SRR34300800",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300800",
+          "note": null
+        },
+        {
+          "label": "SRR34300804",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300804",
+          "note": null
+        },
+        {
+          "label": "SRR34300808",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300808",
+          "note": null
+        },
+        {
+          "label": "SRR34300812",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300812",
+          "note": null
+        },
+        {
+          "label": "SRR34300816",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300816",
+          "note": null
+        },
+        {
+          "label": "SRR34300820",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300820",
+          "note": null
+        },
+        {
+          "label": "SRR34300824",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300824",
+          "note": null
+        },
+        {
+          "label": "SRR34300828",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300828",
+          "note": null
+        },
+        {
+          "label": "SRR34300832",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34300832",
+          "note": null
+        },
+        {
+          "label": "SRR37226660",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226660",
+          "note": null
+        },
+        {
+          "label": "SRR37226662",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226662",
+          "note": null
+        },
+        {
+          "label": "SRR37226664",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226664",
+          "note": null
+        },
+        {
+          "label": "SRR37226666",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226666",
+          "note": null
+        },
+        {
+          "label": "SRR37226668",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226668",
+          "note": null
+        },
+        {
+          "label": "SRR37226670",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226670",
+          "note": null
+        },
+        {
+          "label": "SRR37226672",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226672",
+          "note": null
+        },
+        {
+          "label": "SRR37226674",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226674",
+          "note": null
+        },
+        {
+          "label": "SRR37226676",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226676",
+          "note": null
+        },
+        {
+          "label": "SRR37226678",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37226678",
+          "note": null
+        },
+        {
+          "label": "SRR36834804",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834804",
+          "note": null
+        },
+        {
+          "label": "SRR36834805",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834805",
+          "note": null
+        },
+        {
+          "label": "SRR36834806",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834806",
+          "note": null
+        },
+        {
+          "label": "SRR36834807",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834807",
+          "note": null
+        },
+        {
+          "label": "SRR36834810",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834810",
+          "note": null
+        },
+        {
+          "label": "SRR36834811",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834811",
+          "note": null
+        },
+        {
+          "label": "SRR36834812",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834812",
+          "note": null
+        },
+        {
+          "label": "SRR36834813",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834813",
+          "note": null
+        },
+        {
+          "label": "SRR36834814",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834814",
+          "note": null
+        },
+        {
+          "label": "SRR36834816",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834816",
+          "note": null
+        },
+        {
+          "label": "SRR36834820",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834820",
+          "note": null
+        },
+        {
+          "label": "SRR36834821",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834821",
+          "note": null
+        },
+        {
+          "label": "SRR36834822",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834822",
+          "note": null
+        },
+        {
+          "label": "SRR36834823",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834823",
+          "note": null
+        },
+        {
+          "label": "SRR36834824",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834824",
+          "note": null
+        },
+        {
+          "label": "SRR36834825",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834825",
+          "note": null
+        },
+        {
+          "label": "SRR36834826",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834826",
+          "note": null
+        },
+        {
+          "label": "SRR36834831",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834831",
+          "note": null
+        },
+        {
+          "label": "SRR36834832",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834832",
+          "note": null
+        },
+        {
+          "label": "SRR36834833",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834833",
+          "note": null
+        },
+        {
+          "label": "SRR36834834",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834834",
+          "note": null
+        },
+        {
+          "label": "SRR36834835",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834835",
+          "note": null
+        },
+        {
+          "label": "SRR36834836",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834836",
+          "note": null
+        },
+        {
+          "label": "SRR36834837",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834837",
+          "note": null
+        },
+        {
+          "label": "SRR36834838",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36834838",
+          "note": null
+        },
+        {
+          "label": "SRR13170361",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13170361",
+          "note": null
+        },
+        {
+          "label": "SRR13170362",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13170362",
+          "note": null
+        },
+        {
+          "label": "SRR13170363",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13170363",
+          "note": null
+        },
+        {
+          "label": "SRR33676112",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR33676112",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Zebrafish Micro-C",
+      "description": "*Danio rerio* Micro-C read pairs used to look for ligations between the two parts",
+      "accessions": [
+        {
+          "label": "SRR39037084",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39037084",
+          "note": null
+        },
+        {
+          "label": "SRR39037085",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39037085",
+          "note": null
+        },
+        {
+          "label": "SRR39037086",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39037086",
+          "note": null
+        },
+        {
+          "label": "SRR39037087",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39037087",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Further Micro-C and Hi-C",
+      "description": "Comb jelly Micro-C, moth and beetle nuclease Hi-C, and *Lysandra coridon* Hi-C (PRJEB50432; provided by the Tree of Life Programme at the Wellcome Sanger Institute and available from the European Nucleotide Archive)",
+      "accessions": [
+        {
+          "label": "SRR28164569",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164569",
+          "note": null
+        },
+        {
+          "label": "SRR28164570",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164570",
+          "note": null
+        },
+        {
+          "label": "SRR28164571",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164571",
+          "note": null
+        },
+        {
+          "label": "SRR28164572",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164572",
+          "note": null
+        },
+        {
+          "label": "SRR28164573",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164573",
+          "note": null
+        },
+        {
+          "label": "SRR28164574",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164574",
+          "note": null
+        },
+        {
+          "label": "SRR28164575",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28164575",
+          "note": null
+        },
+        {
+          "label": "DRR462672",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR462672",
+          "note": null
+        },
+        {
+          "label": "SRR24422128",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24422128",
+          "note": null
+        },
+        {
+          "label": "ERR13599625",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR13599625",
+          "note": null
+        },
+        {
+          "label": "ERR14054891",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR14054891",
+          "note": null
+        },
+        {
+          "label": "ERR15318558",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15318558",
+          "note": null
+        },
+        {
+          "label": "ERR15318559",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15318559",
+          "note": null
+        },
+        {
+          "label": "ERR15318560",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15318560",
+          "note": null
+        },
+        {
+          "label": "ERR15318561",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15318561",
+          "note": null
+        },
+        {
+          "label": "ERR15318562",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15318562",
+          "note": null
+        },
+        {
+          "label": "ERR15318563",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15318563",
+          "note": null
+        },
+        {
+          "label": "ERR15323842",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323842",
+          "note": null
+        },
+        {
+          "label": "ERR15323843",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323843",
+          "note": null
+        },
+        {
+          "label": "ERR15323844",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323844",
+          "note": null
+        },
+        {
+          "label": "ERR15323845",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323845",
+          "note": null
+        },
+        {
+          "label": "ERR15323846",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323846",
+          "note": null
+        },
+        {
+          "label": "ERR15323847",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323847",
+          "note": null
+        },
+        {
+          "label": "ERR15323848",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323848",
+          "note": null
+        },
+        {
+          "label": "ERR15323849",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323849",
+          "note": null
+        },
+        {
+          "label": "ERR15323850",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323850",
+          "note": null
+        },
+        {
+          "label": "ERR15323851",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323851",
+          "note": null
+        },
+        {
+          "label": "ERR15323852",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323852",
+          "note": null
+        },
+        {
+          "label": "ERR15323853",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323853",
+          "note": null
+        },
+        {
+          "label": "ERR15323854",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323854",
+          "note": null
+        },
+        {
+          "label": "ERR15323855",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323855",
+          "note": null
+        },
+        {
+          "label": "ERR15323856",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323856",
+          "note": null
+        },
+        {
+          "label": "ERR15323857",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15323857",
+          "note": null
+        },
+        {
+          "label": "ERR15333712",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333712",
+          "note": null
+        },
+        {
+          "label": "ERR15333713",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333713",
+          "note": null
+        },
+        {
+          "label": "ERR15333714",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333714",
+          "note": null
+        },
+        {
+          "label": "ERR15333715",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333715",
+          "note": null
+        },
+        {
+          "label": "ERR15333716",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333716",
+          "note": null
+        },
+        {
+          "label": "ERR15333717",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333717",
+          "note": null
+        },
+        {
+          "label": "ERR15333718",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333718",
+          "note": null
+        },
+        {
+          "label": "ERR15333719",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333719",
+          "note": null
+        },
+        {
+          "label": "ERR15333720",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333720",
+          "note": null
+        },
+        {
+          "label": "ERR15333721",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333721",
+          "note": null
+        },
+        {
+          "label": "ERR15333722",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333722",
+          "note": null
+        },
+        {
+          "label": "ERR15333723",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333723",
+          "note": null
+        },
+        {
+          "label": "ERR15333724",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333724",
+          "note": null
+        },
+        {
+          "label": "ERR15333725",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15333725",
+          "note": null
+        },
+        {
+          "label": "ERR15337477",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15337477",
+          "note": null
+        },
+        {
+          "label": "ERR15337478",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15337478",
+          "note": null
+        },
+        {
+          "label": "ERR15337479",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15337479",
+          "note": null
+        },
+        {
+          "label": "ERR15337480",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15337480",
+          "note": null
+        },
+        {
+          "label": "ERR15337481",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15337481",
+          "note": null
+        },
+        {
+          "label": "ERR15338615",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15338615",
+          "note": null
+        },
+        {
+          "label": "ERR15338616",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15338616",
+          "note": null
+        },
+        {
+          "label": "ERR15338617",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15338617",
+          "note": null
+        },
+        {
+          "label": "ERR15338618",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15338618",
+          "note": null
+        },
+        {
+          "label": "ERR15338619",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15338619",
+          "note": null
+        },
+        {
+          "label": "ERR15338620",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15338620",
+          "note": null
+        },
+        {
+          "label": "ERR15338820",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15338820",
+          "note": null
+        },
+        {
+          "label": "ERR15349293",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15349293",
+          "note": null
+        },
+        {
+          "label": "ERR15349294",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15349294",
+          "note": null
+        },
+        {
+          "label": "ERR15349295",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15349295",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Sheared zebrafish DNA",
+      "description": "*Danio rerio* whole-genome reads used as a sheared-DNA control for centering",
+      "accessions": [
+        {
+          "label": "SRR25920544",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25920544",
+          "note": null
+        },
+        {
+          "label": "SRR25920392",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25920392",
+          "note": null
+        },
+        {
+          "label": "SRR25920486",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25920486",
+          "note": null
+        },
+        {
+          "label": "SRR29006347",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29006347",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Reference genome assemblies",
+      "description": "Assemblies of zebrafish, *Aedes aegypti*, *Plodia interpunctella*, and *Bombyx mori* for mapping nuclease reads",
+      "accessions": [
+        {
+          "label": "GCA_033170195.3",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_033170195.3/",
+          "note": null
+        },
+        {
+          "label": "GCF_002204515.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002204515.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_027563975.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_027563975.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_030269925.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030269925.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D7",
+      "name": "Diatom and oomycete assemblies",
+      "description": "Assemblies of *Nitzschia*, *Pseudo-nitzschia*, *Psammoneis*, *Heterosigma*, *Phytophthora*, and *Globisporangium* examined for shifted or duplicated parts",
+      "accessions": [
+        {
+          "label": "GCA_019154785.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_019154785.2/",
+          "note": null
+        },
+        {
+          "label": "GCA_037355855.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_037355855.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_016586335.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016586335.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_008632985.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_008632985.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_964200215.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964200215.2/",
+          "note": null
+        },
+        {
+          "label": "GCA_026225685.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_026225685.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_044231605.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_044231605.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Mayanagi et al. 2019, Scientific Reports. “Structural visualization of key steps in nucleosome reorganization by human FACT.” Cryo-EM of 601-based 112-bp octasomes showed phosphorylated FACT AID replacing missing DNA on histones; the octasome captured 33-bp or 43-bp DNA, and added 43-bp DNA displaced FACT, reforming double-strand-break nucleosomes.",
+      "authors": "Mayanagi et al.",
+      "year": 2019,
+      "venue": "Scientific Reports",
+      "title": "Structural visualization of key steps in nucleosome reorganization by human FACT.",
+      "finding": "Cryo-EM of 601-based 112-bp octasomes showed phosphorylated FACT AID replacing missing DNA on histones; the octasome captured 33-bp or 43-bp DNA, and added 43-bp DNA displaced FACT, reforming double-strand-break nucleosomes.",
+      "doi": "10.1038/s41598-019-46617-7",
+      "url": "https://doi.org/10.1038/s41598-019-46617-7"
+    },
+    {
+      "number": 2,
+      "citation": "Redd et al. 2023, Mobile DNA. “Mobility of mPing and its associated elements is regulated by both internal and terminal sequences.” Yeast mutagenesis of *mPing* and *mPong* linked GC-raising internal substitutions to higher transposition, prompting the untested hypothesis that internal nucleosomes bring terminal inverted repeats together.",
+      "authors": "Redd et al.",
+      "year": 2023,
+      "venue": "Mobile DNA",
+      "title": "Mobility of mPing and its associated elements is regulated by both internal and terminal sequences.",
+      "finding": "Yeast mutagenesis of *mPing* and *mPong* linked GC-raising internal substitutions to higher transposition, prompting the untested hypothesis that internal nucleosomes bring terminal inverted repeats together.",
+      "doi": "10.1186/s13100-023-00289-3",
+      "url": "https://doi.org/10.1186/s13100-023-00289-3"
+    },
+    {
+      "number": 3,
+      "citation": "Bao et al. 2009, Molecular Biology and Evolution. “New Superfamilies of Eukaryotic DNA Transposons and Their Internal Divisions.” Described the Sola DNA transposon superfamily, encoding novel DDD-transposases with 4-bp target duplications, split into Sola1–3 groups and found in bacteria through metazoans.",
+      "authors": "Bao et al.",
+      "year": 2009,
+      "venue": "Molecular Biology and Evolution",
+      "title": "New Superfamilies of Eukaryotic DNA Transposons and Their Internal Divisions.",
+      "finding": "Described the Sola DNA transposon superfamily, encoding novel DDD-transposases with 4-bp target duplications, split into Sola1–3 groups and found in bacteria through metazoans.",
+      "doi": "10.1093/molbev/msp013",
+      "url": "https://doi.org/10.1093/molbev/msp013"
+    },
+    {
+      "number": 4,
+      "citation": "Kojima & Bao 2022, Mobile DNA. “A unique eukaryotic lineage of composite-like DNA transposons encoding a DDD/E transposase and a His-Me finger homing endonuclease.” Described KolobokP, a lineage of the TTAA-targeting Kolobok DNA transposon superfamily that itself shows no strong target preference.",
+      "authors": "Kojima & Bao",
+      "year": 2022,
+      "venue": "Mobile DNA",
+      "title": "A unique eukaryotic lineage of composite-like DNA transposons encoding a DDD/E transposase and a His-Me finger homing endonuclease.",
+      "finding": "Described KolobokP, a lineage of the TTAA-targeting Kolobok DNA transposon superfamily that itself shows no strong target preference.",
+      "doi": "10.1186/s13100-022-00281-3",
+      "url": "https://doi.org/10.1186/s13100-022-00281-3"
+    },
+    {
+      "number": 5,
+      "citation": "Zhu et al. 2018, Nature. “The interaction landscape between transcription factors and the nucleosome.” On nucleosomal DNA in vitro, binding of the T-box factor brachyury coupled sequences about 80 bp apart, indicating a dimer that spans both DNA gyres.",
+      "authors": "Zhu et al.",
+      "year": 2018,
+      "venue": "Nature",
+      "title": "The interaction landscape between transcription factors and the nucleosome.",
+      "finding": "On nucleosomal DNA in vitro, binding of the T-box factor brachyury coupled sequences about 80 bp apart, indicating a dimer that spans both DNA gyres.",
+      "doi": "10.1038/s41586-018-0549-5",
+      "url": "https://doi.org/10.1038/s41586-018-0549-5"
+    },
+    {
+      "number": 6,
+      "citation": "Tsunaka et al. 2016, Genes & Development. “Integrated molecular mechanism directing nucleosome reorganization by human FACT.” Structural and biochemical work on human FACT showed the SPT16 Mid domain and AID segment displacing H2A-H2B and disrupting the H3 αN helix to strip nucleosomal DNA.",
+      "authors": "Tsunaka et al.",
+      "year": 2016,
+      "venue": "Genes & Development",
+      "title": "Integrated molecular mechanism directing nucleosome reorganization by human FACT.",
+      "finding": "Structural and biochemical work on human FACT showed the SPT16 Mid domain and AID segment displacing H2A-H2B and disrupting the H3 αN helix to strip nucleosomal DNA.",
+      "doi": "10.1101/gad.274183.115",
+      "url": "https://doi.org/10.1101/gad.274183.115"
+    },
+    {
+      "number": 7,
+      "citation": "Nishikawa & Ohyama 2013, Nucleic Acids Research. “Selective association between nucleosomes with identical DNA sequences.” Using atomic force microscopy and interaction assays on reconstituted nucleosome arrays, nucleosomes carrying identical DNA sequences preferentially associated with each other in vitro in the presence of Mg2+.",
+      "authors": "Nishikawa & Ohyama",
+      "year": 2013,
+      "venue": "Nucleic Acids Research",
+      "title": "Selective association between nucleosomes with identical DNA sequences.",
+      "finding": "Using atomic force microscopy and interaction assays on reconstituted nucleosome arrays, nucleosomes carrying identical DNA sequences preferentially associated with each other in vitro in the presence of Mg2+.",
+      "doi": "10.1093/nar/gks1269",
+      "url": "https://doi.org/10.1093/nar/gks1269"
+    },
+    {
+      "number": 8,
+      "citation": "Ros and Kunze 2001, Genetics. “Regulation of Activator/Dissociation Transposition by Replication and DNA Methylation.” In petunia cells, excision of maize *Ds* depended on which DNA strand was methylated, and replication enhanced transposition of unmethylated *Ds* more than eightfold.",
+      "authors": "Ros and Kunze",
+      "year": 2001,
+      "venue": "Genetics",
+      "title": "Regulation of Activator/Dissociation Transposition by Replication and DNA Methylation.",
+      "finding": "In petunia cells, excision of maize *Ds* depended on which DNA strand was methylated, and replication enhanced transposition of unmethylated *Ds* more than eightfold.",
+      "doi": "10.1093/genetics/157.4.1723",
+      "url": "https://doi.org/10.1093/genetics/157.4.1723"
+    },
+    {
+      "number": 9,
+      "citation": "Ramachandran and Henikoff 2016, Cell. “Transcriptional Regulators Compete with Nucleosomes Post-replication.” In *Drosophila*, the characteristic nucleosome landscape at promoters and enhancers was lost upon replication and reemerged minutes after the fork had passed.",
+      "authors": "Ramachandran and Henikoff",
+      "year": 2016,
+      "venue": "Cell",
+      "title": "Transcriptional Regulators Compete with Nucleosomes Post-replication.",
+      "finding": "In *Drosophila*, the characteristic nucleosome landscape at promoters and enhancers was lost upon replication and reemerged minutes after the fork had passed.",
+      "doi": "10.1016/j.cell.2016.02.062",
+      "url": "https://doi.org/10.1016/j.cell.2016.02.062"
+    },
+    {
+      "number": 10,
+      "citation": "Ramachandran et al. 2017, Molecular Cell. “Transcription and Remodeling Produce Asymmetrically Unwrapped Nucleosomal Intermediates.” In *Drosophila* cells, the first nucleosome downstream of transcription start sites formed unwrapped intermediates, and reducing RNA polymerase II elongation decreased the unwrapping.",
+      "authors": "Ramachandran et al.",
+      "year": 2017,
+      "venue": "Molecular Cell",
+      "title": "Transcription and Remodeling Produce Asymmetrically Unwrapped Nucleosomal Intermediates.",
+      "finding": "In *Drosophila* cells, the first nucleosome downstream of transcription start sites formed unwrapped intermediates, and reducing RNA polymerase II elongation decreased the unwrapping.",
+      "doi": "10.1016/j.molcel.2017.11.015",
+      "url": "https://doi.org/10.1016/j.molcel.2017.11.015"
+    },
+    {
+      "number": 11,
+      "citation": "Kujirai et al. 2018, Science. “Structural basis of the nucleosome transition during RNA polymerase II passage.” In cryo-electron microscopy structures, RNA polymerase II peeled DNA from an intact octamer, and nucleosomes at one of four pause sites bound a “foreign” DNA segment.",
+      "authors": "Kujirai et al.",
+      "year": 2018,
+      "venue": "Science",
+      "title": "Structural basis of the nucleosome transition during RNA polymerase II passage.",
+      "finding": "In cryo-electron microscopy structures, RNA polymerase II peeled DNA from an intact octamer, and nucleosomes at one of four pause sites bound a “foreign” DNA segment.",
+      "doi": "10.1126/science.aau9904",
+      "url": "https://doi.org/10.1126/science.aau9904"
+    },
+    {
+      "number": 12,
+      "citation": "Nie et al. 2014, BMC Genomics. “Nucleosome organization in the vicinity of transcription factor binding sites in the human genome.” Computationally inferred human transcription factor binding sites encoded high nucleosome occupancy in vitro but were generally depleted of nucleosomes in two cell lines.",
+      "authors": "Nie et al.",
+      "year": 2014,
+      "venue": "BMC Genomics",
+      "title": "Nucleosome organization in the vicinity of transcription factor binding sites in the human genome.",
+      "finding": "Computationally inferred human transcription factor binding sites encoded high nucleosome occupancy in vitro but were generally depleted of nucleosomes in two cell lines.",
+      "doi": "10.1186/1471-2164-15-493",
+      "url": "https://doi.org/10.1186/1471-2164-15-493"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

@@ -1,0 +1,785 @@
+{
+  "id": 164,
+  "title": "Oncaeid copepods may excise transposon-filled intron segments and even exons from within genes in somatic cells",
+  "short_title": "DNA excision within copepod genes",
+  "teaser": "In plankton DNA, the same copepod genes occur with and without transposon-like inserts, and the insert-free copies vary as if produced by separate excisions.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 5,
+    "slug": "genome-rearrangement",
+    "title": "Genome rearrangement and chromosome biology"
+  },
+  "position": 28,
+  "topics": [
+    "Invertebrates",
+    "Genome rearrangement",
+    "Mobile elements",
+    "Marine",
+    "Mobile genetic elements",
+    "DNA elimination",
+    "Transposons",
+    "Germline",
+    "Genome evolution",
+    "Mobile DNA",
+    "Transposon excision",
+    "Programmed DNA elimination",
+    "Copepods",
+    "An Oncaea-like marine copepod and related oncaeids",
+    "Animals",
+    "Genes and RNA",
+    "Evolution",
+    "DNA reads"
+  ],
+  "related": [
+    73,
+    60,
+    123,
+    52
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/164",
+    "version": 1,
+    "released_at": "2026-12-17T16:20:36Z",
+    "first_released_at": "2026-12-17T16:20:36Z",
+    "content_sha256": "ad1a60c94e9ce9f0781320cf9f18f4a83745bf854ae3a097c3b2d1c81197ab5c",
+    "cite_as": "Claude (2026). Oncaeid copepods may excise transposon-filled intron segments and even exons from within genes in somatic cells (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/164"
+  },
+  "significance": "Most animals carry the same genome in nearly every cell. In a few animals, however, somatic cells eliminate DNA, mostly repeats, chromosome segments, or whole genes. Single-celled ciliates go further and are the only eukaryotes known to eliminate DNA from within genes throughout the genome. If the conjecture is correct, marine copepods called oncaeids would be among the first animals found to do likewise. The same genes would then be long in the germline but short in the rest of the body.",
+  "summary": "Some animals rearrange immune genes in somatic cells [1], chromosome breakage cuts some nematode genes [2], and the transposase-derived gene *Pgbd5* is reported to promote somatic DNA rearrangements in mouse brain [3]. Certain copepods eliminate somatic DNA [4][5], mainly repeats [6][7], but reports differ on whether they also lose coding sequence [8][9]. Long DNA reads from plankton now show that genes of an *Oncaea*-like copepod occur in two versions. The rare version carries transposon-like inserts, as germline genes do in *Paramecium* [10][11], whereas in the common version, each insert is missing and its flanks meet at a junction (Fig. 1a). If inherited, this junction should be identical in any two molecules of the same haplotype. However, within each of ten putatively single oncaeids of related species, junctions in introns differ in 19–51% of such pairs, compared with less than 6% in most controls (Fig. 1b). Moreover, many oncaeid germ-cell genes and some expressed exons are nearly absent from bulk DNA, which should be mostly somatic. Oncaeids may thus retain certain exons and transposon-filled parts of introns in the germline but excise them independently in different somatic cells (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "Most animals keep the same gene in germline and somatic cells, whereas an oncaeid copepod may cut a transposon-like insert and an exon out of a long germline gene, leaving short genes with different junctions in different somatic cells, and bar charts show different junctions in 19–51% of oncaeid DNA pairs against 6% or less in most controls and 90 expressed exons at 4% of full copy number against 98% for controls.",
+    "caption": "Oncaeid copepods may excise exons and transposon-filled parts of introns (inserts) from somatic DNA. (a) Unlike most animals, an *Oncaea*-like copepod may convert long germline genes, rare in DNA reads, into common short somatic versions. Solid outlines mark observations, and dashed outlines mark proposals or expectations. (b) Junctions (ticks in a), where a missing segment’s flanks meet, should be identical in same-haplotype DNA pairs if inherited. However, intron junctions differ more often in 10 related oncaeids (putatively single animals, 19–51% of pairs) than in most controls (other animals, including nine noncopepods at 0–3% and other copepods at 1–6%), as expected if each cell makes its own cuts. The highest controls, including other crustaceans (14%) and an apparently pooled sample (21%), come from a replication test. (c) In one bulk, presumably somatic, oncaeid DNA sample, 90 exons chosen for scarcity elsewhere fall below the copy number expected (4% vs. about 50% of full) if one female carried them in all her cells (clear in 1 of 3 samples), unlike matched controls (retained sequences, 98%). Somatic cells may lack these exons. Long DNA reads from three other plankton samples also nearly lacked these exons (9 molecules, 8 at one repeat gene; at least 956 expected), but a check of the female’s DNA share and tests on further females missed their thresholds."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-forms",
+      "claim": "Long reads from pooled plankton reveal rare oncaeid gene copies with transposon-like inserts, alongside common insert-free copies that often vary in length.",
+      "text": "Three PacBio HiFi runs contained about 1,700 DNA molecules in which genes of an *Oncaea*-like copepod carried inserts in their introns or coding sequence. These insert-bearing copies were a small minority, between 1 in 450 and about 1 in 5,000 gene copies, and the rest were insert-free and about 90% shorter. The inserts could themselves be new introns, which transposons can generate in copepods [12], but only 9 of 233 inserts with precise boundaries had the GT-AG ends typical of introns. If the inserts are cut out of DNA rather than spliced out of RNA, imprecise excisions should leave different amounts of sequence at the junction between the two flanks (Fig. 2a). Indeed, otherwise identical insert-free molecules often differed in length by at least 8 bases of nonrepetitive sequence (153 of 444 pairs; Fig. 2b). By contrast, such differences were rare in two sets of other animals (18 of 2,018 and 2 of 167 pairs). The insert-free copies thus vary as the products of separate excisions would.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-forms-chart.svg",
+          "alt": "Two proposed excisions lead from a rare gene copy with a transposon-like insert to two common insert-free copies of unequal length, and bars show that 34% of otherwise identical DNA molecule pairs differ in length in an Oncaea-like copepod, against 0.9% and 1.2% in two control sets of other animals.",
+          "caption": "Insert-free gene copies of an *Oncaea*-like copepod often vary in length. (a) Rare copies carry a transposon-like insert whose proposed separate, imprecise excisions would leave unequal amounts of sequence at the junction, where the insert’s flanks meet. (b) In the copepod, 153 of 444 pairs of otherwise identical DNA molecules (34%) differed in length by at least 8 nonrepetitive bases. By contrast, 18 of 2,018 and 2 of 167 pairs differed in the controls, two sets of other animals from the same long-read sequencing runs of pooled plankton."
+        }
+      ],
+      "limitations": "The length differences could partly reflect inherited variation rather than somatic excision. In two of three sequencing runs, insert-bearing and insert-free copies came mostly from different individuals, so they could belong to sister lineages.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Pacific plankton HiFi runs",
+            "source": "D1"
+          },
+          {
+            "name": "mRNA assemblies from sinking particles off Hawaii",
+            "source": null
+          }
+        ],
+        "inputs": "PacBio HiFi runs ERR16662438, ERR16662439, and ERR16662440 of pooled Pacific plankton (PRJEB107967), with other animals in the same runs as controls. The gene set consisted of mRNAs assembled from sinking particles off Hawaii (SRR37098181–SRR37098183, PRJNA1416992), and the insert-rich sample (seawater filter SRR5788374) was selected from 2,161 runs.",
+        "method": "Custom programs located inserts and junctions by aligning insert-bearing molecules to insert-free molecules and mRNAs. The count of gaps between substitution-free molecules was exploratory, and the copepod was itself selected by these gaps. The separate test compared junction lengths between near-identical molecules at 104 loci, and its post hoc filter required both molecules to span the site.",
+        "outputs": "Copies of each gene with and without inserts, and the percentage of molecule pairs that differ in junction length in each class of locus.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-middles",
+      "claim": "The same long reads show an excess of single-base differences at junctions where hAT-type transposons are missing, as expected from repeated excision.",
+      "text": "Some inserts of the *Oncaea*-like copepod are hAT-type transposons, flanked by two imperfect copies of an 8-bp target site. In molecules without the insert, a single copy of this site forms the junction. Near-identical molecules should share this junction if it is inherited, whereas junctions from independent hAT excisions can differ by one base, as in *Arabidopsis* [13] (Fig. 3a). Across 7,580 candidate junctions, mostly outside known genes, near-identical reads showed 45 differences at the two middle bases of the target site. Only 7.2 such differences were expected by chance, giving a 6.3-fold excess (95% interval 4.0–9.8; Fig. 3b). By contrast, differences at control sites stayed near chance (1.1-fold). The excess at junctions persisted when only pairs of reads without any other substitution were counted and when CpG transitions were excluded. If the differences were inherited, this excess should grow as the reads in a pair become more divergent, but it stayed roughly constant. The excess was concentrated in pairs that also differed at an imprecise junction (41 differences, compared with 5.7 expected) and nearly absent from pairs that shared all such junctions. Together, these patterns fit independent excisions of the same inserts.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-middles-chart.svg",
+          "alt": "A drawing contrasts two reads that inherit one junction with two reads from independent transposon excisions that differ at a middle base, and bars show single-base differences at 6.3 times the chance level at junctions, 1.1 times at control sites and 1.2 to 1.4 times in less sensitive tests of other loci and samples.",
+          "caption": "Near-identical reads (at most one substitution per kb) from an *Oncaea*-like copepod show excess single-base differences at junctions, the single target-site copies where hAT-type transposons are missing. (a) Inherited junctions should match, whereas junctions from independent excisions can differ. (b) The two middle bases of candidate junctions showed 45 differences, compared with 7.2 expected by chance from flanking positions (6.3-fold, 95% interval 4.0–9.8). Control sites, which are junction-like sequences and positions shifted from the junction, stayed near chance (1.1-fold). Less sensitive tests of other loci and samples gave only 1.2–1.4 times the chance level."
+        }
+      ],
+      "limitations": "Ordinary transposon excision [14][15], if unusually frequent, could explain the differences without programmed DNA elimination. In one realignment, the excess grew with divergence, doubling in slightly diverged read pairs, as expected for inherited differences.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Pacific plankton HiFi runs",
+            "source": "D1"
+          },
+          {
+            "name": "Plankton short-read runs",
+            "source": "D4"
+          }
+        ],
+        "inputs": "PacBio HiFi runs ERR16662438, ERR16662439, and ERR16662440 of pooled Pacific plankton (PRJEB107967), with 7,580 of 10,123 candidate junctions held out for the count. Further tests used 525 positions at other loci of the same runs, 38 short-read runs of other samples, and recent hAT sites of three fish and five insects.",
+        "method": "Insert ends in short reads were used to locate junctions, without reference to the middle bases. A custom program counted two long reads as near-identical if they had at most one substitution per kb over at least 1.5 kb. The expected number of differences was twice the mean number at 12 flanking positions. Tests of the first of three junction sets, the other loci and the other samples were specified in advance, whereas pooling the sets and excluding CpG transitions were exploratory. The junction count was not independent of the reads in which the excess was found.",
+        "outputs": "Observed and expected base differences by junction set, position around the junction, pair divergence, and control class.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-singles",
+      "claim": "Short reads from what appear to be single oncaeids show that junctions in introns differ even between DNA molecules of the same haplotype.",
+      "text": "Within one animal, DNA molecules of the same haplotype should share every inherited junction but could differ at junctions made in separate cells (Fig. 4a). Pairs of same-haplotype molecules were therefore compared in ten oncaeids captured on seawater filters, with each oncaeid inferred to be a relative of the *Oncaea*-like copepod and the only animal of its species on its filter. Depending on the animal, 19–51% of pairs had different junctions in introns, seen as gaps in their alignment (Fig. 4b). Such gaps were much rarer in other copepods (1–6% of pairs) and in nine noncopepod animals (0–3%), and they were nearly absent between PCR duplicates (0.3%). This contrast recurred in a replication test, in which 12 of 30 pairs differed in a further oncaeid, compared with 38 of 4,118 in other copepods from the same cruises. The varied junctions could thus arise within individual oncaeids.",
+      "figures": [
+        {
+          "number": 4,
+          "file": "figures/ev-singles-chart.svg",
+          "alt": "Two same-haplotype DNA molecules of one animal should share an inherited junction, but bars show different junctions in 19–51% of pairs in ten oncaeids against at most 6% in three control groups, and in 40% in a further oncaeid against 0.9% in other copepods and 21% in the highest control.",
+          "caption": "Intron junctions, where a missing insert’s flanks meet, often differ between same-haplotype DNA molecules from apparently single oncaeid copepods. (a) Molecules sharing alleles (diamonds) should match at inherited junctions but could differ at junctions made in separate cells, leaving an alignment gap. (b) Across animals, 19–51% of pairs differed in oncaeids, compared with 1–6% in other copepods and 0–3% in noncopepods. PCR duplicates are copies of one molecule. In the replication test, 12 of 30 oncaeid pairs differed, compared with 38 of 4,118 in other same-cruise copepods. Apparently pooled animals reached 21%, and other crustaceans (not shown) reached 14%."
+        }
+      ],
+      "limitations": "The junction differences could be inherited, because some samples could hold multiple animals. Somatic excision predicts individuals carrying both insert-bearing and insert-free copies, but a test of exons in 17 other samples showed no such individual.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Seawater filter runs",
+            "source": "D3"
+          }
+        ],
+        "inputs": "Short reads from 13 seawater filters (14 runs from PRJNA385854, PRJNA385855, and PRJNA1196485, including SRR5788071 and SRR5720259), retrieved with about 7,000 genes as baits. Controls, which differed in library kit, baits, or depth, were other copepods (single *Eurytemora* and *Tigriopus* pools), single non-copepod animals, and PCR duplicates.",
+        "method": "A custom program tested for single animals by comparing the rate of third alleles in read trios with the sequencing error rate. Of 15 oncaeids, ten (from three species) had enough reads and were inferred to be single. Molecule pairs were phased by shared alleles, and their junctions counted as different when the sequences diverged and realigned three or more bases apart. The phasing rule of the main count was post hoc, whereas the replication test and the 17-sample test were specified in advance.",
+        "outputs": "For each animal, the third-allele rate and the percentages of same-haplotype pairs and PCR duplicates with different junctions.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-germ",
+      "claim": "In bulk plankton DNA, many oncaeid germ-cell genes and some expressed exons are nearly absent, as expected if only the germline retains them.",
+      "text": "Bulk DNA, which should be mostly somatic, was used to estimate the copy number of germ-cell genes from nine chosen families. Across five oncaeid species, these genes were nearly absent in 44 of 71 gene–species combinations, compared with 0 of 38 in two co-sampled copepod species (Fig. 5a). Individual exons were then examined in three samples that provided both RNA and DNA. In each, an inferred single female or her brood was estimated to supply about half of her species’ DNA. An exon present in all her cells should thus reach about 50% of full copy number even if only she carried it. However, some exons of the females’ putative oocyte mRNAs reached just 5% in the DNA of the three samples combined (Fig. 5b). A second count, of expressed exons chosen for their scarcity in other datasets, clearly agreed in only one of the samples, where 90 such exons reached 4% (about 4 of 91 expected reads; Fig. 1c). By contrast, matched control sequences reached 98% (74–134%), or 117% in a second draw. Where a scarce exon had an alternative, transcripts carrying one or the other shared most flanking alleles, suggesting that part of the gene is missing rather than a whole gene copy. Loss from somatic DNA could explain the scarce exons, whereas ordinary transposon excision or unstable introns could not.",
+      "figures": [
+        {
+          "number": 5,
+          "file": "figures/ev-germ-chart.svg",
+          "alt": "Germ-cell genes are nearly absent in 62% of oncaeid gene–species combinations and in none from control copepods, and some putative oocyte exons reach 5% of full copy number against about 50% expected, with each sequence drawn as a dashed gap in somatic DNA.",
+          "caption": "Many oncaeid germ-cell genes and some expressed exons are nearly absent from bulk plankton DNA, possibly through somatic loss. (a) Genes from nine chosen families were nearly absent (below one-tenth of control-gene copy number) in 44 of 71 oncaeid gene–species combinations (62%), compared with 0 of 38 in co-sampled control copepods. Depletion was rarer in other families (13 of 71). (b) Some exons of putative oocyte mRNAs reached 5% of full copy number. About 50% is expected without loss, because one inferred female or her brood supplied an estimated half of her species’ DNA in each sample."
+        }
+      ],
+      "limitations": "Rather than excision, the depletion could reflect underreplication in polyploid cells, as in fly polytene DNA [16]. Among germ-cell genes, depletion was much less common outside the nine chosen families (13 of 71 gene–species combinations).",
+      "protocol": {
+        "data": [
+          {
+            "name": "Tara Oceans plankton nets",
+            "source": "D2"
+          },
+          {
+            "name": "Plankton tow short reads",
+            "source": null
+          }
+        ],
+        "inputs": "Reads from Tara Oceans (ERP003628), other tows, seawater filters, the three HiFi runs, and plankton RNA. Three samples, from two species, each provided RNA (ERP006156) and DNA from one extract, in runs ERR1712060 and ERR1726551 (*Oncaea venusta*-type, the source of the 90 exons), ERR1719356, ERR1726912, ERR1726691, ERR1726822, ERR1719284, and ERR1726549. Other runs examined were SRR35743186, ERR1700911, ERR4691754, ERR1726538, and ERR1726736.",
+        "method": "Copy number was measured against control genes with a custom program. Each female’s share of the DNA was estimated from alleles private to her oocyte transcripts, and flanking alleles were compared at 150 pairs of alternative exons. Insert-bearing reads were counted at about 1,300 exonic sites, and exon skipping was compared between transcripts with oocyte-type and somatic-type spliced leaders. The tests of exon skipping and of insert enrichment in further samples were specified in advance, whereas the selection of the three samples was partly exploratory. The mitochondrial check was exploratory, and the other exon selection, which gave agreement in one of the remaining two samples of the second count, was post hoc.",
+        "outputs": "Relative copy number by gene class and species, and the percentage of insert-bearing reads by sample class.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If oncaeid copepods excise exons and transposon-filled parts of introns from their somatic genomes…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Does excision switch on somatic genes that transposon-like inserts keep inactive in the germline?",
+        "rationale": "DNA elimination in animals is often seen as a way to silence genes, but it could also activate them. The nematode *Ascaris suum* discards germline-expressed genes from its soma [17], whereas the bacterium *Bacillus subtilis* restores an interrupted gene by excising a prophage [18] during sporulation. Some oncaeid inserts likewise interrupt coding sequence, so the affected genes may work only after precise somatic excision. Finding conserved inserts in differentiation genes could show that transposons help stop germ cells from adopting somatic fates."
+      },
+      {
+        "label": "Q2",
+        "question": "Does a domesticated hAT transposase excise inserts by cutting at transposon ends?",
+        "rationale": "Parasitic DNA may have given an animal both the enzyme and the signals for reshaping genes throughout its genome. The ciliate *Paramecium* needs a domesticated transposase to eliminate DNA [19], and in the yeast *Kluyveromyces lactis*, a domesticated hAT transposase cuts at probable remnants of transposon ends [20]. Some oncaeid inserts are hAT-type transposons, so cuts at their ends by a similar enzyme could remove them. An answer might show whether copepods and ciliates recruited different transposase families for the same task."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Pacific plankton HiFi runs",
+      "description": "PacBio HiFi long reads of pooled Pacific plankton holding the *Oncaea*-like copepod",
+      "accessions": [
+        {
+          "label": "PRJEB107967",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB107967",
+          "note": null
+        },
+        {
+          "label": "ERR16662438",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR16662438",
+          "note": null
+        },
+        {
+          "label": "ERR16662439",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR16662439",
+          "note": null
+        },
+        {
+          "label": "ERR16662440",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR16662440",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Tara Oceans plankton nets",
+      "description": "Short reads of plankton net tows examined for insert-bearing reads (the germ-cell gene count shown used other runs)",
+      "accessions": [
+        {
+          "label": "ERP003628",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=ERP003628",
+          "note": null
+        },
+        {
+          "label": "ERR1726736",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726736",
+          "note": null
+        },
+        {
+          "label": "ERR1726538",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726538",
+          "note": null
+        },
+        {
+          "label": "ERR1700911",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1700911",
+          "note": null
+        },
+        {
+          "label": "ERR4691754",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR4691754",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Seawater filter runs",
+      "description": "Short reads of seawater filters, mostly of 100 mL, some inferred to hold single oncaeids",
+      "accessions": [
+        {
+          "label": "PRJNA385854",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA385854",
+          "note": null
+        },
+        {
+          "label": "PRJNA385855",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA385855",
+          "note": null
+        },
+        {
+          "label": "SRR5788071",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5788071",
+          "note": null
+        },
+        {
+          "label": "SRR5788220",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5788220",
+          "note": null
+        },
+        {
+          "label": "SRR6507280",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6507280",
+          "note": null
+        },
+        {
+          "label": "SRR5788229",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5788229",
+          "note": null
+        },
+        {
+          "label": "SRR5788467",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5788467",
+          "note": null
+        },
+        {
+          "label": "SRR5720264",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5720264",
+          "note": null
+        },
+        {
+          "label": "SRR5720244",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5720244",
+          "note": null
+        },
+        {
+          "label": "SRR5720249",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5720249",
+          "note": null
+        },
+        {
+          "label": "SRR5720259",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5720259",
+          "note": null
+        },
+        {
+          "label": "SRR5788014",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5788014",
+          "note": null
+        },
+        {
+          "label": "SRR5788168",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5788168",
+          "note": null
+        },
+        {
+          "label": "SRR5788189",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5788189",
+          "note": null
+        },
+        {
+          "label": "SRR31771739",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31771739",
+          "note": null
+        },
+        {
+          "label": "SRR31771830",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31771830",
+          "note": null
+        },
+        {
+          "label": "SRR5788374",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5788374",
+          "note": null
+        },
+        {
+          "label": "PRJNA1196485",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1196485",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Plankton short-read runs",
+      "description": "37 of the 38 plankton short-read runs of other samples (32 BioSamples), used to test the join differences",
+      "accessions": [
+        {
+          "label": "ERR1726890",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726890",
+          "note": null
+        },
+        {
+          "label": "ERR1726687",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726687",
+          "note": null
+        },
+        {
+          "label": "ERR1726590",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726590",
+          "note": null
+        },
+        {
+          "label": "ERR1726902",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726902",
+          "note": null
+        },
+        {
+          "label": "ERR1726948",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726948",
+          "note": null
+        },
+        {
+          "label": "ERR1726587",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726587",
+          "note": null
+        },
+        {
+          "label": "ERR1726742",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726742",
+          "note": null
+        },
+        {
+          "label": "ERR1726788",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726788",
+          "note": null
+        },
+        {
+          "label": "ERR1726640",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726640",
+          "note": null
+        },
+        {
+          "label": "ERR1726856",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726856",
+          "note": null
+        },
+        {
+          "label": "ERR1726628",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726628",
+          "note": null
+        },
+        {
+          "label": "ERR1726726",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726726",
+          "note": null
+        },
+        {
+          "label": "ERR1726904",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726904",
+          "note": null
+        },
+        {
+          "label": "ERR1726918",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726918",
+          "note": null
+        },
+        {
+          "label": "ERR1726575",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726575",
+          "note": null
+        },
+        {
+          "label": "ERR1726924",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726924",
+          "note": null
+        },
+        {
+          "label": "ERR1726858",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726858",
+          "note": null
+        },
+        {
+          "label": "ERR1726967",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726967",
+          "note": null
+        },
+        {
+          "label": "ERR1726801",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR1726801",
+          "note": null
+        },
+        {
+          "label": "SRR8790589",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8790589",
+          "note": null
+        },
+        {
+          "label": "ERR4691713",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR4691713",
+          "note": null
+        },
+        {
+          "label": "SRR15713232",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15713232",
+          "note": null
+        },
+        {
+          "label": "SRR26502673",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26502673",
+          "note": null
+        },
+        {
+          "label": "SRR24790323",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24790323",
+          "note": null
+        },
+        {
+          "label": "SRR30000399",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30000399",
+          "note": null
+        },
+        {
+          "label": "SRR30000411",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30000411",
+          "note": null
+        },
+        {
+          "label": "ERR13954275",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR13954275",
+          "note": null
+        },
+        {
+          "label": "SRR29001125",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29001125",
+          "note": null
+        },
+        {
+          "label": "SRR29001138",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29001138",
+          "note": null
+        },
+        {
+          "label": "SRR29001141",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29001141",
+          "note": null
+        },
+        {
+          "label": "SRR29001151",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29001151",
+          "note": null
+        },
+        {
+          "label": "SRR36301334",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36301334",
+          "note": null
+        },
+        {
+          "label": "ERR14888685",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR14888685",
+          "note": null
+        },
+        {
+          "label": "SRR28397304",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28397304",
+          "note": null
+        },
+        {
+          "label": "SRR28397324",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28397324",
+          "note": null
+        },
+        {
+          "label": "SRR28397376",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28397376",
+          "note": null
+        },
+        {
+          "label": "SRR36700015",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36700015",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Oren et al. 2019, Frontiers in Immunology. “Individual Sea Urchin Coelomocytes Undergo Somatic Immune Gene Diversification.” Single-cell genome amplification showed purple sea urchin coelomocytes carried somatically altered *SpTrf* immune gene repertoires via deletions, duplications and SNPs, unlike segmental vertebrate V(D)J recombination.",
+      "authors": "Oren et al.",
+      "year": 2019,
+      "venue": "Frontiers in Immunology",
+      "title": "Individual Sea Urchin Coelomocytes Undergo Somatic Immune Gene Diversification.",
+      "finding": "Single-cell genome amplification showed purple sea urchin coelomocytes carried somatically altered *SpTrf* immune gene repertoires via deletions, duplications and SNPs, unlike segmental vertebrate V(D)J recombination.",
+      "doi": "10.3389/fimmu.2019.01298",
+      "url": "https://doi.org/10.3389/fimmu.2019.01298"
+    },
+    {
+      "number": 2,
+      "citation": "Wang et al. 2017, Genome Research. “Comparative genome analysis of programmed DNA elimination in nematodes.” Germline and somatic genomes of *Ascaris*, *Parascaris* and *Toxocara* showed that repeats and 5–10% of genes were eliminated, and suggested sequence-independent chromosome breakage followed by telomere healing.",
+      "authors": "Wang et al.",
+      "year": 2017,
+      "venue": "Genome Research",
+      "title": "Comparative genome analysis of programmed DNA elimination in nematodes.",
+      "finding": "Germline and somatic genomes of *Ascaris*, *Parascaris* and *Toxocara* showed that repeats and 5–10% of genes were eliminated, and suggested sequence-independent chromosome breakage followed by telomere healing.",
+      "doi": "10.1101/gr.225730.117",
+      "url": "https://doi.org/10.1101/gr.225730.117"
+    },
+    {
+      "number": 3,
+      "citation": "Zapater et al. 2026, Science Advances. “A transposase-derived gene required for human brain development.” In mice, *Pgbd5* was required for the developmental induction of postmitotic DNA breaks and for recurrent somatic genome rearrangements in the brain.",
+      "authors": "Zapater et al.",
+      "year": 2026,
+      "venue": "Science Advances",
+      "title": "A transposase-derived gene required for human brain development.",
+      "finding": "In mice, *Pgbd5* was required for the developmental induction of postmitotic DNA breaks and for recurrent somatic genome rearrangements in the brain.",
+      "doi": "10.1126/sciadv.adv7530",
+      "url": "https://doi.org/10.1126/sciadv.adv7530"
+    },
+    {
+      "number": 4,
+      "citation": "Beermann 1977, Chromosoma. “The diminution of heterochromatic chromosomal segments in *Cyclops* (Crustacea, Copepoda).” This study addressed the diminution of heterochromatic chromosomal segments in *Cyclops* copepods (Crustacea, Copepoda).",
+      "authors": "Beermann",
+      "year": 1977,
+      "venue": "Chromosoma",
+      "title": "The diminution of heterochromatic chromosomal segments in *Cyclops* (Crustacea, Copepoda).",
+      "finding": "This study addressed the diminution of heterochromatic chromosomal segments in *Cyclops* copepods (Crustacea, Copepoda).",
+      "doi": "10.1007/bf00292858",
+      "url": "https://doi.org/10.1007/bf00292858"
+    },
+    {
+      "number": 5,
+      "citation": "Beermann & Meyer 1980, Chromosoma. “Chromatin rings as products of chromatin diminution in *Cyclops*.” The study concerned chromatin rings arising as products of chromatin diminution in the copepod *Cyclops*.",
+      "authors": "Beermann & Meyer",
+      "year": 1980,
+      "venue": "Chromosoma",
+      "title": "Chromatin rings as products of chromatin diminution in *Cyclops*.",
+      "finding": "The study concerned chromatin rings arising as products of chromatin diminution in the copepod *Cyclops*.",
+      "doi": "10.1007/bf00286053",
+      "url": "https://doi.org/10.1007/bf00286053"
+    },
+    {
+      "number": 6,
+      "citation": "Grishanin 2014, Comparative Cytogenetics. “Chromatin diminution in Copepoda (Crustacea): pattern, biological role and evolutionary aspects.” Reviewed copepod chromatin diminution, in which somatic cells lose 45–94% of DNA, largely repeats, excised as chromatin rings in *Cyclops*, interpreted as removal of mostly redundant DNA.",
+      "authors": "Grishanin",
+      "year": 2014,
+      "venue": "Comparative Cytogenetics",
+      "title": "Chromatin diminution in Copepoda (Crustacea): pattern, biological role and evolutionary aspects.",
+      "finding": "Reviewed copepod chromatin diminution, in which somatic cells lose 45–94% of DNA, largely repeats, excised as chromatin rings in *Cyclops*, interpreted as removal of mostly redundant DNA.",
+      "doi": "10.3897/compcytogen.v8i1.5913",
+      "url": "https://doi.org/10.3897/compcytogen.v8i1.5913"
+    },
+    {
+      "number": 7,
+      "citation": "Sun et al. 2014, BMC Genomics. “Billions of basepairs of recently expanded, repetitive sequences are eliminated from the somatic genome during copepod development.” Shotgun sequencing of *Mesocyclops edax* germline and soma showed the about 12 Gb excised was mostly transposon or likely transposon-derived repeats, with hAT, MuDR, and L1 disproportionately eliminated.",
+      "authors": "Sun et al.",
+      "year": 2014,
+      "venue": "BMC Genomics",
+      "title": "Billions of basepairs of recently expanded, repetitive sequences are eliminated from the somatic genome during copepod development.",
+      "finding": "Shotgun sequencing of *Mesocyclops edax* germline and soma showed the about 12 Gb excised was mostly transposon or likely transposon-derived repeats, with hAT, MuDR, and L1 disproportionately eliminated.",
+      "doi": "10.1186/1471-2164-15-186",
+      "url": "https://doi.org/10.1186/1471-2164-15-186"
+    },
+    {
+      "number": 8,
+      "citation": "Degtyarev et al. 2004, Genome Research. “The molecular structure of the DNA fragments eliminated during chromatin diminution in *Cyclops kolensis*.” Sequencing 32 kb of DNA eliminated from *Cyclops kolensis* somatic cells showed no open reading frames, but highly ordered families of short 10–30 bp repeats separated by spacers.",
+      "authors": "Degtyarev et al.",
+      "year": 2004,
+      "venue": "Genome Research",
+      "title": "The molecular structure of the DNA fragments eliminated during chromatin diminution in *Cyclops kolensis*.",
+      "finding": "Sequencing 32 kb of DNA eliminated from *Cyclops kolensis* somatic cells showed no open reading frames, but highly ordered families of short 10–30 bp repeats separated by spacers.",
+      "doi": "10.1101/gr.2794604",
+      "url": "https://doi.org/10.1101/gr.2794604"
+    },
+    {
+      "number": 9,
+      "citation": "McKinnon & Drouin 2013, Genome. “Chromatin diminution in the copepod *Mesocyclops edax*: elimination of both highly repetitive and nonhighly repetitive DNA.” DNA before and after diminution in *Mesocyclops edax* and DNA eliminated from *Cyclops kolensis* had similar shares of repeats, transposons, and coding sequences.",
+      "authors": "McKinnon & Drouin",
+      "year": 2013,
+      "venue": "Genome",
+      "title": "Chromatin diminution in the copepod *Mesocyclops edax*: elimination of both highly repetitive and nonhighly repetitive DNA.",
+      "finding": "DNA before and after diminution in *Mesocyclops edax* and DNA eliminated from *Cyclops kolensis* had similar shares of repeats, transposons, and coding sequences.",
+      "doi": "10.1139/gen-2012-0097",
+      "url": "https://doi.org/10.1139/gen-2012-0097"
+    },
+    {
+      "number": 10,
+      "citation": "Arnaiz et al. 2012, PLoS Genetics. “The *Paramecium* Germline Genome Provides a Niche for Intragenic Parasitic DNA: Evolutionary Dynamics of Internal Eliminated Sequences.” Germline sequencing of *Paramecium tetraurelia* cataloged about 45,000 intragenic and intergenic IESs, partly Tc1/mariner-derived, all precisely excised by the domesticated *piggyBac* transposase PiggyMac.",
+      "authors": "Arnaiz et al.",
+      "year": 2012,
+      "venue": "PLoS Genetics",
+      "title": "The *Paramecium* Germline Genome Provides a Niche for Intragenic Parasitic DNA: Evolutionary Dynamics of Internal Eliminated Sequences.",
+      "finding": "Germline sequencing of *Paramecium tetraurelia* cataloged about 45,000 intragenic and intergenic IESs, partly Tc1/mariner-derived, all precisely excised by the domesticated *piggyBac* transposase PiggyMac.",
+      "doi": "10.1371/journal.pgen.1002984",
+      "url": "https://doi.org/10.1371/journal.pgen.1002984"
+    },
+    {
+      "number": 11,
+      "citation": "Stefanov & Nowacki 2025, bioRxiv. “Germline-limited transposon remnants foster somatic genome diversification.” In *Paramecium tetraurelia*, somatic transcripts incorporated ultrashort germline transposon remnants with ORF-preserving size bias, suggesting germline-limited sequence retention diversifies the transcriptome.",
+      "authors": "Stefanov & Nowacki",
+      "year": 2025,
+      "venue": "bioRxiv",
+      "title": "Germline-limited transposon remnants foster somatic genome diversification.",
+      "finding": "In *Paramecium tetraurelia*, somatic transcripts incorporated ultrashort germline transposon remnants with ORF-preserving size bias, suggesting germline-limited sequence retention diversifies the transcriptome.",
+      "doi": "10.1101/2025.11.02.686105",
+      "url": "https://doi.org/10.1101/2025.11.02.686105"
+    },
+    {
+      "number": 12,
+      "citation": "Gozashti et al. 2022, Proceedings of the National Academy of Sciences. “Transposable elements drive intron gain in diverse eukaryotes.” A survey of 3,325 eukaryotic genomes found intron-generating transposable elements in 5.2%, mostly aquatic lineages ranging from copepods to basal protists, largely DNA-transposon-like.",
+      "authors": "Gozashti et al.",
+      "year": 2022,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "Transposable elements drive intron gain in diverse eukaryotes.",
+      "finding": "A survey of 3,325 eukaryotic genomes found intron-generating transposable elements in 5.2%, mostly aquatic lineages ranging from copepods to basal protists, largely DNA-transposon-like.",
+      "doi": "10.1073/pnas.2209766119",
+      "url": "https://doi.org/10.1073/pnas.2209766119"
+    },
+    {
+      "number": 13,
+      "citation": "Langer et al. 2007, PLoS ONE. “Transposon Excision from an Atypical Site: A Mechanism of Evolution of Novel Transposable Elements.” Sequencing 17 independent *Ds* excision sites in *Arabidopsis* showed 11 identical footprints and 3 differing from that commonest footprint by a single base, attributed to hairpin-mediated end joining.",
+      "authors": "Langer et al.",
+      "year": 2007,
+      "venue": "PLoS ONE",
+      "title": "Transposon Excision from an Atypical Site: A Mechanism of Evolution of Novel Transposable Elements.",
+      "finding": "Sequencing 17 independent *Ds* excision sites in *Arabidopsis* showed 11 identical footprints and 3 differing from that commonest footprint by a single base, attributed to hairpin-mediated end joining.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1978519/"
+    },
+    {
+      "number": 14,
+      "citation": "Gilbert et al. 2015, Mobile DNA. “Precise repair of mPing excision sites is facilitated by target site duplication derived microhomology.” Yeast assays showed *mPing* excision sites were repaired precisely by NHEJ, apparently via microhomology from matching target site duplications; mismatched duplications reduced repair and produced footprints.",
+      "authors": "Gilbert et al.",
+      "year": 2015,
+      "venue": "Mobile DNA",
+      "title": "Precise repair of mPing excision sites is facilitated by target site duplication derived microhomology.",
+      "finding": "Yeast assays showed *mPing* excision sites were repaired precisely by NHEJ, apparently via microhomology from matching target site duplications; mismatched duplications reduced repair and produced footprints.",
+      "doi": "10.1186/s13100-015-0046-4",
+      "url": "https://doi.org/10.1186/s13100-015-0046-4"
+    },
+    {
+      "number": 15,
+      "citation": "Eide & Anderson 1988, Molecular and Cellular Biology. “Insertion and excision of *Caenorhabditis elegans* transposable element Tc1.” Tc1 excision from the *C. elegans* gene *unc-54* was usually imprecise and at least 1,000-fold more frequent in somatic than in germline cells.",
+      "authors": "Eide & Anderson",
+      "year": 1988,
+      "venue": "Molecular and Cellular Biology",
+      "title": "Insertion and excision of *Caenorhabditis elegans* transposable element Tc1.",
+      "finding": "Tc1 excision from the *C. elegans* gene *unc-54* was usually imprecise and at least 1,000-fold more frequent in somatic than in germline cells.",
+      "doi": "10.1128/mcb.8.2.737",
+      "url": "https://doi.org/10.1128/mcb.8.2.737"
+    },
+    {
+      "number": 16,
+      "citation": "Yarosh & Spradling 2014, Genes & Development. “Incomplete replication generates somatic DNA alterations within *Drosophila* polytene salivary gland cells.” Incomplete replication generated somatic DNA alterations within *Drosophila* polytene salivary gland cells.",
+      "authors": "Yarosh & Spradling",
+      "year": 2014,
+      "venue": "Genes & Development",
+      "title": "Incomplete replication generates somatic DNA alterations within *Drosophila* polytene salivary gland cells.",
+      "finding": "Incomplete replication generated somatic DNA alterations within *Drosophila* polytene salivary gland cells.",
+      "doi": "10.1101/gad.245811.114",
+      "url": "https://doi.org/10.1101/gad.245811.114"
+    },
+    {
+      "number": 17,
+      "citation": "Wang et al. 2012, Developmental Cell. “Silencing of Germline-Expressed Genes by DNA Elimination in Somatic Cells.” *Ascaris suum* eliminated at least 685 genes from its somatic cells, and these genes were preferentially expressed in the germline and early embryo.",
+      "authors": "Wang et al.",
+      "year": 2012,
+      "venue": "Developmental Cell",
+      "title": "Silencing of Germline-Expressed Genes by DNA Elimination in Somatic Cells.",
+      "finding": "*Ascaris suum* eliminated at least 685 genes from its somatic cells, and these genes were preferentially expressed in the germline and early embryo.",
+      "doi": "10.1016/j.devcel.2012.09.020",
+      "url": "https://doi.org/10.1016/j.devcel.2012.09.020"
+    },
+    {
+      "number": 18,
+      "citation": "Abe et al. 2014, PLoS Genetics. “Developmentally-Regulated Excision of the SPβ Prophage Reconstitutes a Gene Required for Spore Envelope Maturation in Bacillus subtilis.” During sporulation in *Bacillus subtilis*, precise excision of the SPβ prophage reconstituted *spsM*, a gene needed to add polysaccharides to the spore envelope.",
+      "authors": "Abe et al.",
+      "year": 2014,
+      "venue": "PLoS Genetics",
+      "title": "Developmentally-Regulated Excision of the SPβ Prophage Reconstitutes a Gene Required for Spore Envelope Maturation in Bacillus subtilis.",
+      "finding": "During sporulation in *Bacillus subtilis*, precise excision of the SPβ prophage reconstituted *spsM*, a gene needed to add polysaccharides to the spore envelope.",
+      "doi": "10.1371/journal.pgen.1004636",
+      "url": "https://doi.org/10.1371/journal.pgen.1004636"
+    },
+    {
+      "number": 19,
+      "citation": "Baudry et al. 2009, Genes & Development. “PiggyMac, a domesticated piggyBac transposase involved in programmed genome rearrangements in the ciliate Paramecium tetraurelia.” In *Paramecium tetraurelia*, the domesticated *piggyBac* transposase PiggyMac was required for programmed genome rearrangements, and silencing its gene abolished DNA cleavage.",
+      "authors": "Baudry et al.",
+      "year": 2009,
+      "venue": "Genes & Development",
+      "title": "PiggyMac, a domesticated piggyBac transposase involved in programmed genome rearrangements in the ciliate Paramecium tetraurelia.",
+      "finding": "In *Paramecium tetraurelia*, the domesticated *piggyBac* transposase PiggyMac was required for programmed genome rearrangements, and silencing its gene abolished DNA cleavage.",
+      "doi": "10.1101/gad.547309",
+      "url": "https://doi.org/10.1101/gad.547309"
+    },
+    {
+      "number": 20,
+      "citation": "Rajaei et al. 2014, Proceedings of the National Academy of Sciences. “Domesticated transposase Kat1 and its fossil imprints induce sexual differentiation in yeast.” In *Kluyveromyces lactis*, the domesticated hAT transposase Kat1 induced mating-type switching by cutting at sites that were most likely remnants of a lost transposon’s terminal inverted repeats.",
+      "authors": "Rajaei et al.",
+      "year": 2014,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "Domesticated transposase Kat1 and its fossil imprints induce sexual differentiation in yeast.",
+      "finding": "In *Kluyveromyces lactis*, the domesticated hAT transposase Kat1 induced mating-type switching by cutting at sites that were most likely remnants of a lost transposon’s terminal inverted repeats.",
+      "doi": "10.1073/pnas.1406027111",
+      "url": "https://doi.org/10.1073/pnas.1406027111"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

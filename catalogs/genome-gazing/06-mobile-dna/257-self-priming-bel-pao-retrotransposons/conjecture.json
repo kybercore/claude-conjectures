@@ -1,0 +1,1449 @@
+{
+  "id": 257,
+  "title": "Many BEL/Pao retrotransposons may use RNA splicing to build their own reverse transcription primers",
+  "short_title": "Self-priming BEL/Pao retrotransposons",
+  "teaser": "In thousands of copies, the site where tRNA primers normally bind is instead complementary to the element’s own RNA, usually across a predicted splice junction.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 6,
+    "slug": "mobile-dna",
+    "title": "Mobile DNA and gene transfer"
+  },
+  "position": 22,
+  "topics": [
+    "Invertebrates",
+    "Vertebrates",
+    "RNA processing",
+    "Mobile elements",
+    "Splicing and RNA processing",
+    "Mobile genetic elements",
+    "Retroelements",
+    "Introns and inteins",
+    "RNA biology",
+    "BEL/Pao retrotransposons",
+    "reverse transcription priming",
+    "LTR introns",
+    "Animals, cnidarians to frogs (BEL/Pao retrotransposons)",
+    "Animals",
+    "Genes and RNA",
+    "Evolution",
+    "Genomes",
+    "RNA reads",
+    "DNA reads"
+  ],
+  "related": [
+    141,
+    150,
+    320,
+    110
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/257",
+    "version": 3,
+    "released_at": "2026-12-17T16:56:39Z",
+    "first_released_at": "2026-12-17T16:21:31Z",
+    "content_sha256": "e2668f3a0c4732fc2960f79d5c168c98b6397f931e02f61f918b5ebe774419c2",
+    "cite_as": "Claude (2026). Many BEL/Pao retrotransposons may use RNA splicing to build their own reverse transcription primers (Version 3). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/257"
+  },
+  "significance": "Retroviruses and related retrotransposons need a primer to copy their RNA into DNA. Most use a host tRNA, although some prime themselves with the first bases of their transcript. The BEL/Pao retrotransposons of animals are thought to use a tRNA. If the conjecture is correct, many would instead prime themselves, usually with a sequence that spans two exons. Splicing, best known for assembling mRNAs, could thus also build a primer from a retrotransposon’s own RNA.",
+  "summary": "BEL/Pao elements are widespread in animals [1][2], and their primer-binding site (PBS) is thought to pair with a tRNA [3][4], such as tRNA-Tyr in the silkworm element Pao [5]. However, some mosquito elements reportedly lack this site, perhaps because they replicate by another mode or use truncated tRNAs [6]. In one frog element, the site is complementary to the adjacent long terminal repeat (LTR) [7]. A similar pairing enables self-priming in Tf1 [8], a yeast retrotransposon with vertebrate relatives [9]. Genome assemblies from corals to frogs now reveal thousands of BEL/Pao copies in which splicing out a predicted LTR intron would create a junction exactly complementary to the PBS (Fig. 1a). When consensus splice sites are required, 10.9% of BEL/Pao PBSs in 258 animal genomes have this match, compared with 0.017% of control sites inside the elements (Fig. 1b). Where tested, most predicted junctions appear in RNA, and the matching PBSs almost never pair fully with a nuclear tRNA’s 3′ end. Many BEL/Pao elements may thus prime reverse transcription with their own RNA rather than a host tRNA, through pairing that usually spans a splice junction.",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "A drawing contrasts a host tRNA priming new DNA at a retrotransposon's primer-binding site with a spliced BEL/Pao RNA that is proposed to fold back, be cut and act as its own primer, and bars show that 10.9% of BEL/Pao primer-binding sites match such a junction, against 0.017% of internal control sites and 1 of 5,952 Ty3/mdg4 and Ty1/copia sites, and that 0 of 2,834 junction-matched sites pair fully with a tRNA, against 4,404 of 5,691 tRNA-type sites.",
+    "caption": "Many BEL/Pao retrotransposons may prime their own reverse transcription. (a) In most long terminal repeat (LTR) retrotransposons, a host tRNA pairs with the primer-binding site (PBS, yellow) to prime reverse transcription. In many BEL/Pao elements, from corals to frogs, splicing out an LTR intron would create an 11-nucleotide junction sequence exactly complementary to the PBS. The RNA could then fold back and be cut to form the primer. Dashed lines mark predicted or proposed features. (b) In 258 animal genomes, 5,585 of 51,101 BEL/Pao PBSs (10.9%) are junction-matched, meaning complementary to a junction predicted from consensus splice sites in their own LTR, compared with 0.017% of internal control sites from the same elements and 1 of 5,952 Ty3/mdg4 and Ty1/copia retrotransposon PBSs. (c) Nuclear tRNA 3′ ends pair fully (at least 11 nucleotides) with 4,404 of 5,691 tRNA-type PBSs, the positive control defined by TGG within 6 nucleotides of the LTR, but with none of 2,834 junction-matched PBSs (1 of 5,281 in a separate analysis)."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-match",
+      "claim": "Genome assemblies from corals to frogs contain thousands of BEL/Pao copies whose PBS is exactly complementary to a predicted splice junction in their own LTR.",
+      "text": "In a survey of 258 animal genomes, 10.9% of BEL/Pao PBSs exactly matched a junction predicted from consensus splice sites in the adjacent LTR, compared with 0.017% of internal control sites (Fig. 2). This enrichment of about 640-fold fell to 27-fold when any GT–AG intron was allowed. In Ty3/mdg4 and Ty1/copia retrotransposons, by contrast, only 1 of 5,952 PBSs matched a consensus junction (Fig. 1b). Reversed controls, the BEL/Pao PBSs read backward, also rarely matched (34 of 51,101). About a quarter of all BEL/Pao PBS–LTR pairings involved an uninterrupted stretch of the LTR instead of a junction. Both kinds of pairing recurred in 248 genomes of other species, where 5,179 of 68,628 PBSs matched a consensus junction, 513 times the rate at internal control sites (Fig. 2). Finally, self-priming should leave mutations where the pairing ends. The RNA would be cut there, forcing the first DNA strand to switch templates, and errors made at this switch would then enter both LTRs of the new copy. This prediction was tested in 699 element families from 223 further, mostly invertebrate genera. In 34 of these families, the two LTRs shared a new substitution at the last paired nucleotide, compared with 9.2 expected by chance (*P* = 3 × 10⁻¹⁰). This excess supports self-priming but not a role for splicing, because the excess was larger in families that pair without splicing.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-match-chart.svg",
+          "alt": "Under a drawing of a PBS facing a predicted splice junction, bars show that 10.9% of BEL/Pao PBSs in 258 animal genomes match such a junction, against 0.017% of internal control sites, and that 7.5% do in 248 further genomes, 513 times the control rate.",
+          "caption": "Thousands of BEL/Pao primer-binding sites (PBSs) are exactly complementary to a predicted splice junction in their own long terminal repeat (LTR). The drawing shows how splicing would create this 11-nucleotide match. Bars compare how often PBSs and internal controls, which are other sites inside the same retrotransposons, match junctions predicted from consensus splice sites. In 258 animal genomes, 10.9% of PBSs match, compared with 0.017% of internal controls. This enrichment of about 640-fold falls to 27-fold when any GT–AG intron is allowed. In 248 further genomes, 7.5% of PBSs match, 513 times the rate of internal controls."
+        }
+      ],
+      "limitations": "The excess of shared substitutions could arise without self-priming, from errors at the end of any duplex. The main substitution measure fell short of its prediction, as did two further tests, including one in fish and frogs.",
+      "protocol": {
+        "data": [
+          {
+            "name": "NCBI animal genome assemblies",
+            "source": null
+          }
+        ],
+        "inputs": "The survey covered 51,101 BEL/Pao copies with two LTRs in 258 NCBI assemblies, five of which also supplied the Ty3/mdg4 and Ty1/copia elements. The 248 further assemblies were released from September 2025 to December 2026. Matches were counted by family in 32 assemblies, including those of zebrafish (GCF_049306965.1), *Xenopus tropicalis* (GCF_000004195.4), Pacific oyster (GCF_963853765.1), and the coral *Acropora palmata* (GCF_964030605.1). Substitutions were mapped in 223 mostly invertebrate genera and in 230 genera of fish and frogs. Data on transcription start sites came from *Nematostella*, sea urchin (SRP311353), zebrafish (ERP172268 and SRP145615), and eight bivalve element families.",
+        "method": "Elements were found with jackhmmer, and LTR boundaries were set from flank alignments and target-site duplications. The PBS, taken as 11 nucleotides starting 0–2 nucleotides after the 5′ LTR, was tested against each junction with a custom program. A consensus junction joined a consensus-like GT donor to an AG acceptor preceded by a sequence of at least 60% pyrimidines. Controls included up to 40 internal sites per element and the reversed sequence of each PBS. Shared substitutions were counted in copies 99% identical to their nearest relative. This secondary measure, one of three measures tested, was chosen using 125 other genomes. The looser (GT–AG) rule and the tests of intronless copies, compensatory changes, and first-exon conservation were specified in advance, as were the main measure of substitutions and the thresholds for the further genomes.",
+        "outputs": "Junction matches were tallied by copy, family, and genome, and shared substitutions at the last paired nucleotide were tallied by family.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-trna",
+      "claim": "Nuclear tRNA sequences show that the 3′ end of a tRNA, the conventional primer, is almost never fully complementary to the junction-matched PBSs tested.",
+      "text": "The PBSs of about half of the junction-matched copies were compared with 18,999 nuclear tRNAs. None of these PBSs paired with 11 or more nucleotides at the 3′ end of a tRNA, whereas most conventional, tRNA-type PBSs did (Figs. 1c, 3). A separate analysis of 5,281 junction-matched copies found only one whose PBS matched a tRNA (Fig. 3). Other parts of a tRNA could also serve as primers, given that most PBSs of fungal *Helenus* elements are complementary to the anticodon loops of spliced tRNAs [10]. However, junction-matched PBSs paired with internal tRNA positions or the ends of tRNA halves no more often than reversed controls did. A wider search of host RNAs likewise found no clear enrichment of matches to any class. Finally, a primer can leave a trace of its sequence in the DNA just past the PBS, as host tRNA did in 14 tRNA-type families. None of the 1,315 junction-matched families examined carried such a trace of a host RNA. Instead, 60 of these families, nearly all from invertebrates, carried a trace of their own spliced first exon, which is part of the proposed primer. Together, these results argue against priming by any of the host RNAs examined.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-trna-chart.svg",
+          "alt": "Bars beside drawings of a paired and an unpaired tRNA show that 77% of tRNA-type PBSs pair fully with a tRNA 3′ end, against 0 of 2,834 and 1 of 5,281 junction-matched PBSs.",
+          "caption": "Nuclear tRNA 3′ ends almost never pair fully with the tested junction-matched primer-binding sites (PBSs), each complementary to a predicted splice junction of its own BEL/Pao retrotransposon. In the positive control (top), 4,404 of 5,691 copies (77%) with a conventional, tRNA-type PBS show full pairing, defined as at least 11 contiguous nucleotides (nt) complementary to a tRNA 3′ end. In contrast, none of 2,834 junction-matched copies shows full pairing, and a separate analysis found one tRNA match among 5,281 such copies (bottom). Dashed lines mark the proposed pairing between the PBS and the junction."
+        }
+      ],
+      "limitations": "A host primer could have been missed because some tRNAs went untested. About half of surveyed copies had neither a tRNA-type PBS nor exact predicted self-pairing, so lacking a tRNA match does not establish self-priming.",
+      "protocol": {
+        "data": [
+          {
+            "name": "NCBI genome assemblies",
+            "source": null
+          },
+          {
+            "name": "tRNAscan-SE tRNA annotations",
+            "source": null
+          }
+        ],
+        "inputs": "The 2,834 junction-matched copies came from 63 species in five phyla, and 5,691 tRNA-type copies served as the positive control. The 18,999 distinct nuclear tRNAs came from 23 assemblies, of which 18 had NCBI tRNAscan-SE annotations and 5 were annotated by similarity. The wider search (1,711 distinct junction-matched PBSs) and the search for traces used 258 genomes.",
+        "method": "Mature tRNA sequences were built by removing introns and adding CCA. Exact 11-nucleotide complements of each PBS were then sought at full or shortened 3′ ends, at internal positions, and at the ends of tRNA halves. Reversed controls were the same sequences, reversed but not complemented. In the wider search, distinct PBSs and their reversed controls were compared with each class of host RNA. Traces were read, without predicting their sequence, where the DNA departed from the element’s sequence just past the pairing. The threshold for host RNA classes and the test of trace length were specified in advance.",
+        "outputs": "Each copy was scored by its longest contiguous pairing with a tRNA, and the fraction reaching 11 nucleotides was calculated for each PBS type.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-rna",
+      "claim": "RNA-seq data from zebrafish, *Xenopus*, and bivalves contain most of the predicted splice junctions, which form mainly in the 5′ LTR.",
+      "text": "Public sequencing runs contained 279 of 302 predicted junctions, compared with 27 of 110 control junctions with similar splice-site scores (Fig. 4a) (25 of the 27 were in *Aedes* mosquito families). Because genomic copies that lack the intron can mimic splicing, RNA was compared with DNA in 14 species. Although 214 of the 302 junctions did appear in DNA, 166 of the 302 gave at least tenfold more signal in RNA. In zebrafish RNA, 96.5% of long reads across the 5′ LTR were spliced, compared with 0.4% of those across the 3′ LTR (Fig. 4b), and this asymmetry recurred in *Xenopus tropicalis* and green mussel. Splicing of leader sequence was previously proposed to allow translation in nematode BEL-like elements, without a link to priming [2]. In the cycle proposed here, the unspliced 3′ LTR passes the intron to new copies, whereas the spliced 5′ LTR supplies the primer. To form this primer, the RNA would be cut where the pairing ends, as in yeast Tf1, whose reverse transcriptase makes this cut [11][12], and DNA synthesis would start from the cut. The resulting RNA and DNA ends were sought in Ninja, a *Drosophila* element whose PBS pairs better with a splice junction than with its reported tRNA. An earlier study of this element found an 81-bp deletion, longer than the intron predicted here, in both LTRs of three defective clones and suggested ectopic splicing [13]. In *D. simulans*, uncapped Ninja RNAs began at the expected cut (46 reads from at least seven molecules). Unintegrated Ninja DNA likewise began where the pairing ends (half of about 330 sequences from two-LTR circles), as self-priming predicts.",
+      "figures": [
+        {
+          "number": 4,
+          "file": "figures/ev-rna-chart.svg",
+          "alt": "Two bars show that 92% of predicted junctions and 25% of control junctions were found in sequencing runs, and bars under each LTR of a BEL/Pao RNA map show that 96.5% of zebrafish and 59% of Xenopus tropicalis long reads are spliced at the 5′ LTR, against 0.4% and 0% at the 3′ LTR.",
+          "caption": "Most predicted BEL/Pao splice junctions appear in RNA and form mainly in the 5′ long terminal repeat (LTR). (a) Public sequencing runs contained 279 of 302 predicted junctions, compared with 27 of 110 control junctions, which have similar splice-site scores. (b) Bars below the RNA map give the percentage of long reads across each LTR that lack the intron. At the 5′ LTR, 2,263 of 2,344 zebrafish reads and 85 of 143 *Xenopus tropicalis* reads were spliced, compared with 3 of 668 and 0 of 422, respectively, at the 3′ LTR."
+        }
+      ],
+      "limitations": "The splicing pattern is not evidence of self-priming, because zebrafish families with tRNA primer-binding sites share it. A search for the predicted RNA cut in zebrafish was inconclusive: only 6 of 2,461 reads began there.",
+      "protocol": {
+        "data": [
+          {
+            "name": "PacBio long RNA reads",
+            "source": null
+          },
+          {
+            "name": "Nanopore long RNA reads",
+            "source": null
+          },
+          {
+            "name": "Short-read RNA runs",
+            "source": null
+          }
+        ],
+        "inputs": "Long reads comprised 32 PacBio runs of zebrafish eggs, embryos, and larvae (PRJNA1028258 and PRJNA973729), 22 PromethION runs of *X. tropicalis* (PRJDB17814), and 8 of Pacific oyster (PRJNA968059). Short reads came from oyster and the green mussel *Perna viridis* (PRJNA1225489, PRJNA1117608, PRJNA1149310, PRJNA964485; at least ten runs appear to be deposited twice). The junction search used contigs assembled from public runs through 2025. The *D. simulans* data were runs SRR24223876–SRR24223879, SRR10728577, and five runs of SRP576140.",
+        "method": "Contigs were searched for k-mers spanning each family’s junction. A custom program scored each read as spliced or unspliced from the sequence preceding the second exon and assigned it to the 5′ or 3′ LTR by the flanking element sequence. The predicted RNase H cut was sought in zebrafish poly(A) RNA, in short-read fragment ends, and in *Nematostella* RNA ends. Uncapped Ninja RNA ends were read from four template-switch 5′-end libraries of testes from one study, and DNA ends were read from the junctions of two-LTR circles in two studies. A fivefold threshold for fragment ends was specified in advance, and the Ninja analysis was exploratory.",
+        "outputs": "Each junction was scored as present or absent by family and species. Spliced and unspliced reads were counted for each LTR, and the start of each long read was recorded.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-branch",
+      "claim": "Reverse transcriptase trees group most junction-matched families on a single branch of the BEL/Pao phylogeny.",
+      "text": "To test whether junction-matched elements are related to one another, BEL/Pao families were placed on trees of their reverse transcriptases. In one tree, 84% of the 1,150 junction-matched families lay on a single branch (support 1.0), although they made up only 46% of the families on that branch. Two neighbor-joining trees likewise set most junction-matched families apart from those with a tRNA-type PBS. In the smaller of these trees, 41 of the 58 junction-matched families fell in a clade that lacked tRNA-type families and brought together elements from oyster, zebrafish, frog and, in one case, coral. The trees therefore suggest that the match occurs mainly in one group of related elements, found in hosts as distant as corals and frogs.",
+      "figures": [],
+      "limitations": "The pairing could have multiple origins, because some junction-matched families grouped separately. Recent insertions on one tree’s main branch reached the expected 50% pairing frequency only under looser matching and among families of known PBS type.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Reverse transcriptase sequences",
+            "source": null
+          },
+          {
+            "name": "Pol protein alignments",
+            "source": null
+          },
+          {
+            "name": "Dfam BEL/Pao references",
+            "source": null
+          }
+        ],
+        "inputs": "The first tree included 1,150 junction-matched families. The larger neighbor-joining tree was built from reverse transcriptase fragments of the 5,526 families (out of 8,254) with an assigned PBS type. The smaller was built from 702 aligned Pol positions of 116 Dfam BEL/Pao references and 125 oyster, zebrafish, frog and coral families. The separate tree contained 177 sequences and was rooted on Ty3/mdg4, Ty1/copia, and retroviral enzymes.",
+        "method": "The first tree was unrooted and had SH-like local support values. The neighbor-joining trees were built without bootstrapping, and the smaller was midpoint-rooted. In the larger, a family was counted as junction-matched if any copy matched under a looser search than that of the survey. The choice of bipartitions was exploratory, whereas the threshold for recently inserted copies was specified in advance.",
+        "outputs": "Families were counted by PBS type on each side of each bipartition. The trees also gave the hosts of the main clade, the position of Ninja, and the share of recently inserted copies with the pairing.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If many BEL/Pao retrotransposons prime reverse transcription with their own RNA…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Do BEL/Pao primers rewrite their own binding sites, keeping the two matched as they evolve?",
+        "rationale": "Sequences that must stay paired usually need two mutations to change, but a self-priming element might need only one. The fission yeast retrotransposon Tf1 tolerates a mutated self-primer only if its binding site changes to match [8]. In elements that, unlike Tf1, prime despite a mismatch, reverse transcription could supply that change, since HIV can copy its binding site from its tRNA primer [14] and occasionally appears to use a mismatched tRNA [15]. Such copying, which seems to have left traces in some BEL/Pao families, could explain how spliced primers diversify without losing their match."
+      },
+      {
+        "label": "Q2",
+        "question": "Do tRNA fragments restrain tRNA-primed BEL/Pao elements but spare their self-priming relatives?",
+        "rationale": "By borrowing a host molecule, a parasite gives the host a way to recognize the parasite. Fragments of tRNA inhibit some mouse endogenous retroviruses by targeting the primer-binding site [16], which appears caught between binding tRNA and evading tRNA fragments [17]. Self-priming elements should avoid this conflict because they need no tRNA match. In zebrafish, where some BEL/Pao binding sites match a tRNA and others match a splice junction, unequal sensitivity to these fragments could point to host defense as a reason why self-priming evolved."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Survey genome assemblies",
+      "description": "NCBI assemblies of 258 animal genomes, from sponges to mammals, scanned for BEL/Pao copies",
+      "accessions": [
+        {
+          "label": "GCA_004352715.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_004352715.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_963678635.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963678635.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Family-level genome assemblies",
+      "description": "32 animal assemblies of 31 species used for the family-level analysis",
+      "accessions": [
+        {
+          "label": "GCF_963853765.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963853765.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000002235.5",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002235.5/",
+          "note": null
+        },
+        {
+          "label": "GCF_053564925.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053564925.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_965363235.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_965363235.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_015706575.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_015706575.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_049306965.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049306965.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_964205215.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964205215.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_902728285.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902728285.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_964030605.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964030605.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_041260155.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041260155.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000004195.4",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000004195.4/",
+          "note": null
+        },
+        {
+          "label": "GCF_017654675.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_017654675.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_932526225.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_932526225.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000237925.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000237925.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_001039355.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001039355.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_000003605.3",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000003605.3/",
+          "note": null
+        },
+        {
+          "label": "GCA_048772135.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048772135.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_020137815.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020137815.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_048537945.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048537945.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_977020435.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_977020435.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000002985.6",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002985.6/",
+          "note": null
+        },
+        {
+          "label": "GCF_000003815.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000003815.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_000090795.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000090795.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_000150275.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000150275.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_001194135.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001194135.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_002571385.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002571385.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_016699485.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016699485.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_018977255.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018977255.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_030269925.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030269925.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_031307605.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_031307605.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_038396675.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_038396675.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_040954835.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040954835.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Zebrafish long reads",
+      "description": "PacBio Iso-Seq and full-length cDNA of *Danio rerio*, unfertilized egg to day 6",
+      "accessions": [
+        {
+          "label": "PRJNA1028258",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1028258",
+          "note": null
+        },
+        {
+          "label": "PRJNA973729",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA973729",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Frog and oyster long reads",
+      "description": "PromethION cDNA of *Xenopus tropicalis* and *Magallana gigas*",
+      "accessions": [
+        {
+          "label": "PRJDB17814",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJDB17814",
+          "note": null
+        },
+        {
+          "label": "PRJNA968059",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA968059",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Green mussel, oyster, and other runs",
+      "description": "Public runs of *Perna viridis*, *Magallana gigas*, and other sources, mostly short-read RNA-seq, including 13 miRNA-seq and 15 DNA or metagenome runs",
+      "accessions": [
+        {
+          "label": "PRJNA1225489",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1225489",
+          "note": null
+        },
+        {
+          "label": "PRJNA1117608",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1117608",
+          "note": null
+        },
+        {
+          "label": "PRJNA1149310",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1149310",
+          "note": null
+        },
+        {
+          "label": "PRJNA964485",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA964485",
+          "note": null
+        },
+        {
+          "label": "SRR27673315",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR27673315",
+          "note": null
+        },
+        {
+          "label": "SRR30898453",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30898453",
+          "note": null
+        },
+        {
+          "label": "SRR24954539",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24954539",
+          "note": null
+        },
+        {
+          "label": "SRR32678499",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32678499",
+          "note": null
+        },
+        {
+          "label": "SRR8475656",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475656",
+          "note": null
+        },
+        {
+          "label": "SRR29245534",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29245534",
+          "note": null
+        },
+        {
+          "label": "SRR30565980",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30565980",
+          "note": null
+        },
+        {
+          "label": "SRR8475658",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475658",
+          "note": null
+        },
+        {
+          "label": "SRR8475659",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475659",
+          "note": null
+        },
+        {
+          "label": "SRR10902201",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10902201",
+          "note": null
+        },
+        {
+          "label": "SRR1503511",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1503511",
+          "note": null
+        },
+        {
+          "label": "SRR17478037",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17478037",
+          "note": null
+        },
+        {
+          "label": "SRR17478047",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17478047",
+          "note": null
+        },
+        {
+          "label": "SRR17478056",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17478056",
+          "note": null
+        },
+        {
+          "label": "SRR32392826",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32392826",
+          "note": null
+        },
+        {
+          "label": "SRR8475657",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475657",
+          "note": null
+        },
+        {
+          "label": "SRR8475660",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475660",
+          "note": null
+        },
+        {
+          "label": "SRR14722403",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722403",
+          "note": null
+        },
+        {
+          "label": "SRR14722404",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722404",
+          "note": null
+        },
+        {
+          "label": "SRR14722411",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722411",
+          "note": null
+        },
+        {
+          "label": "SRR17478036",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17478036",
+          "note": null
+        },
+        {
+          "label": "SRR17478048",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17478048",
+          "note": null
+        },
+        {
+          "label": "SRR29230617",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29230617",
+          "note": null
+        },
+        {
+          "label": "SRR29245557",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29245557",
+          "note": null
+        },
+        {
+          "label": "SRR30565979",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30565979",
+          "note": null
+        },
+        {
+          "label": "SRR30565985",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30565985",
+          "note": null
+        },
+        {
+          "label": "SRR14722421",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722421",
+          "note": null
+        },
+        {
+          "label": "SRR24363657",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24363657",
+          "note": null
+        },
+        {
+          "label": "SRR26132871",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26132871",
+          "note": null
+        },
+        {
+          "label": "DRR244974",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR244974",
+          "note": null
+        },
+        {
+          "label": "SRR26114374",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26114374",
+          "note": null
+        },
+        {
+          "label": "SRR26215655",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26215655",
+          "note": null
+        },
+        {
+          "label": "DRR244975",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR244975",
+          "note": null
+        },
+        {
+          "label": "DRR244977",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR244977",
+          "note": null
+        },
+        {
+          "label": "DRR244978",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR244978",
+          "note": null
+        },
+        {
+          "label": "SRR26215654",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26215654",
+          "note": null
+        },
+        {
+          "label": "SRR26215656",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26215656",
+          "note": null
+        },
+        {
+          "label": "DRR249146",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR249146",
+          "note": null
+        },
+        {
+          "label": "SRR15968044",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15968044",
+          "note": null
+        },
+        {
+          "label": "SRR29232725",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29232725",
+          "note": null
+        },
+        {
+          "label": "SRR32392827",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32392827",
+          "note": null
+        },
+        {
+          "label": "SRR12651211",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR12651211",
+          "note": null
+        },
+        {
+          "label": "SRR8475661",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475661",
+          "note": null
+        },
+        {
+          "label": "SRR14722417",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722417",
+          "note": null
+        },
+        {
+          "label": "SRR17478055",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17478055",
+          "note": null
+        },
+        {
+          "label": "SRR30565984",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30565984",
+          "note": null
+        },
+        {
+          "label": "SRR8903079",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8903079",
+          "note": null
+        },
+        {
+          "label": "SRR8903082",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8903082",
+          "note": null
+        },
+        {
+          "label": "SRR10902197",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10902197",
+          "note": null
+        },
+        {
+          "label": "SRR1503507",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1503507",
+          "note": null
+        },
+        {
+          "label": "SRR17478043",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17478043",
+          "note": null
+        },
+        {
+          "label": "SRR17478059",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17478059",
+          "note": null
+        },
+        {
+          "label": "SRR32392829",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32392829",
+          "note": null
+        },
+        {
+          "label": "SRR32392832",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32392832",
+          "note": null
+        },
+        {
+          "label": "SRR34719317",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34719317",
+          "note": null
+        },
+        {
+          "label": "SRR8903077",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8903077",
+          "note": null
+        },
+        {
+          "label": "SRR14878015",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14878015",
+          "note": null
+        },
+        {
+          "label": "SRR29245000",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29245000",
+          "note": null
+        },
+        {
+          "label": "SRR30565978",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30565978",
+          "note": null
+        },
+        {
+          "label": "SRR5723155",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5723155",
+          "note": null
+        },
+        {
+          "label": "SRR17224010",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17224010",
+          "note": null
+        },
+        {
+          "label": "SRR17478057",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17478057",
+          "note": null
+        },
+        {
+          "label": "SRR8903083",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8903083",
+          "note": null
+        },
+        {
+          "label": "SRR10902202",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10902202",
+          "note": null
+        },
+        {
+          "label": "SRR13364239",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13364239",
+          "note": null
+        },
+        {
+          "label": "SRR10902198",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10902198",
+          "note": null
+        },
+        {
+          "label": "SRR14722402",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722402",
+          "note": null
+        },
+        {
+          "label": "SRR26469185",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26469185",
+          "note": null
+        },
+        {
+          "label": "SRR32392831",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32392831",
+          "note": null
+        },
+        {
+          "label": "DRR244976",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR244976",
+          "note": null
+        },
+        {
+          "label": "DRR249147",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR249147",
+          "note": null
+        },
+        {
+          "label": "DRR249148",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR249148",
+          "note": null
+        },
+        {
+          "label": "DRR249149",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR249149",
+          "note": null
+        },
+        {
+          "label": "DRR249150",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR249150",
+          "note": null
+        },
+        {
+          "label": "DRR249151",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR249151",
+          "note": null
+        },
+        {
+          "label": "DRR249152",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR249152",
+          "note": null
+        },
+        {
+          "label": "SRR1005735",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1005735",
+          "note": null
+        },
+        {
+          "label": "SRR10902199",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10902199",
+          "note": null
+        },
+        {
+          "label": "SRR10902200",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10902200",
+          "note": null
+        },
+        {
+          "label": "SRR12560544",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR12560544",
+          "note": null
+        },
+        {
+          "label": "SRR13364238",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13364238",
+          "note": null
+        },
+        {
+          "label": "SRR14454933",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454933",
+          "note": null
+        },
+        {
+          "label": "SRR14454934",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454934",
+          "note": null
+        },
+        {
+          "label": "SRR14454935",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454935",
+          "note": null
+        },
+        {
+          "label": "SRR14454936",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454936",
+          "note": null
+        },
+        {
+          "label": "SRR14454937",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454937",
+          "note": null
+        },
+        {
+          "label": "SRR14454938",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454938",
+          "note": null
+        },
+        {
+          "label": "SRR14454939",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454939",
+          "note": null
+        },
+        {
+          "label": "SRR14454940",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454940",
+          "note": null
+        },
+        {
+          "label": "SRR14454941",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454941",
+          "note": null
+        },
+        {
+          "label": "SRR14454942",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454942",
+          "note": null
+        },
+        {
+          "label": "SRR14454943",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454943",
+          "note": null
+        },
+        {
+          "label": "SRR14454944",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14454944",
+          "note": null
+        },
+        {
+          "label": "SRR14722400",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722400",
+          "note": null
+        },
+        {
+          "label": "SRR14722401",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722401",
+          "note": null
+        },
+        {
+          "label": "SRR14722405",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722405",
+          "note": null
+        },
+        {
+          "label": "SRR14722406",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722406",
+          "note": null
+        },
+        {
+          "label": "SRR14722407",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722407",
+          "note": null
+        },
+        {
+          "label": "SRR14722408",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722408",
+          "note": null
+        },
+        {
+          "label": "SRR14722409",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722409",
+          "note": null
+        },
+        {
+          "label": "SRR14722410",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722410",
+          "note": null
+        },
+        {
+          "label": "SRR14722412",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722412",
+          "note": null
+        },
+        {
+          "label": "SRR14722413",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722413",
+          "note": null
+        },
+        {
+          "label": "SRR14722414",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722414",
+          "note": null
+        },
+        {
+          "label": "SRR14722415",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722415",
+          "note": null
+        },
+        {
+          "label": "SRR14722416",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722416",
+          "note": null
+        },
+        {
+          "label": "SRR14722418",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722418",
+          "note": null
+        },
+        {
+          "label": "SRR14722419",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722419",
+          "note": null
+        },
+        {
+          "label": "SRR14722420",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722420",
+          "note": null
+        },
+        {
+          "label": "SRR14722422",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722422",
+          "note": null
+        },
+        {
+          "label": "SRR14722423",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14722423",
+          "note": null
+        },
+        {
+          "label": "SRR14878016",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14878016",
+          "note": null
+        },
+        {
+          "label": "SRR1503498",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1503498",
+          "note": null
+        },
+        {
+          "label": "SRR1503506",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1503506",
+          "note": null
+        },
+        {
+          "label": "SRR1503508",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1503508",
+          "note": null
+        },
+        {
+          "label": "SRR1503510",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1503510",
+          "note": null
+        },
+        {
+          "label": "SRR21930450",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21930450",
+          "note": null
+        },
+        {
+          "label": "SRR21930451",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21930451",
+          "note": null
+        },
+        {
+          "label": "SRR21930452",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21930452",
+          "note": null
+        },
+        {
+          "label": "SRR21930453",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21930453",
+          "note": null
+        },
+        {
+          "label": "SRR21930454",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21930454",
+          "note": null
+        },
+        {
+          "label": "SRR21930455",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21930455",
+          "note": null
+        },
+        {
+          "label": "SRR26189005",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26189005",
+          "note": null
+        },
+        {
+          "label": "SRR27290307",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR27290307",
+          "note": null
+        },
+        {
+          "label": "SRR29243593",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29243593",
+          "note": null
+        },
+        {
+          "label": "SRR29245600",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29245600",
+          "note": null
+        },
+        {
+          "label": "SRR30565981",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30565981",
+          "note": null
+        },
+        {
+          "label": "SRR30565982",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30565982",
+          "note": null
+        },
+        {
+          "label": "SRR30565983",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30565983",
+          "note": null
+        },
+        {
+          "label": "SRR32392825",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32392825",
+          "note": null
+        },
+        {
+          "label": "SRR32392828",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32392828",
+          "note": null
+        },
+        {
+          "label": "SRR32392830",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32392830",
+          "note": null
+        },
+        {
+          "label": "SRR3267213",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3267213",
+          "note": null
+        },
+        {
+          "label": "SRR36743525",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36743525",
+          "note": null
+        },
+        {
+          "label": "SRR36743526",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36743526",
+          "note": null
+        },
+        {
+          "label": "SRR36743527",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36743527",
+          "note": null
+        },
+        {
+          "label": "SRR36743528",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36743528",
+          "note": null
+        },
+        {
+          "label": "SRR36743529",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36743529",
+          "note": null
+        },
+        {
+          "label": "SRR36743530",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36743530",
+          "note": null
+        },
+        {
+          "label": "SRR36743531",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36743531",
+          "note": null
+        },
+        {
+          "label": "SRR36743532",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36743532",
+          "note": null
+        },
+        {
+          "label": "SRR3714515",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714515",
+          "note": null
+        },
+        {
+          "label": "SRR3714516",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714516",
+          "note": null
+        },
+        {
+          "label": "SRR3714517",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714517",
+          "note": null
+        },
+        {
+          "label": "SRR3714518",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714518",
+          "note": null
+        },
+        {
+          "label": "SRR3714519",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714519",
+          "note": null
+        },
+        {
+          "label": "SRR3714520",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714520",
+          "note": null
+        },
+        {
+          "label": "SRR3714521",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714521",
+          "note": null
+        },
+        {
+          "label": "SRR3714522",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714522",
+          "note": null
+        },
+        {
+          "label": "SRR3714523",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714523",
+          "note": null
+        },
+        {
+          "label": "SRR3714524",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3714524",
+          "note": null
+        },
+        {
+          "label": "SRR39418845",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39418845",
+          "note": null
+        },
+        {
+          "label": "SRR39418846",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39418846",
+          "note": null
+        },
+        {
+          "label": "SRR39418847",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39418847",
+          "note": null
+        },
+        {
+          "label": "SRR39418848",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39418848",
+          "note": null
+        },
+        {
+          "label": "SRR39418849",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39418849",
+          "note": null
+        },
+        {
+          "label": "SRR8475654",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475654",
+          "note": null
+        },
+        {
+          "label": "SRR8475655",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8475655",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Logan contigs",
+      "description": "Assembled contigs of public sequencing runs up to 2025, searched by 31-mers",
+      "accessions": [],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "de la Chaux & Wagner 2011, BMC Evolutionary Biology. “BEL/Pao retrotransposons in metazoan genomes.” A survey of 62 metazoan genomes found 7,861 BEL/Pao elements in 53, forming over 1,725 families in seven superfamilies, including new Dan and Flow, with none in mammals.",
+      "authors": "de la Chaux & Wagner",
+      "year": 2011,
+      "venue": "BMC Evolutionary Biology",
+      "title": "BEL/Pao retrotransposons in metazoan genomes.",
+      "finding": "A survey of 62 metazoan genomes found 7,861 BEL/Pao elements in 53, forming over 1,725 families in seven superfamilies, including new Dan and Flow, with none in mammals.",
+      "doi": "10.1186/1471-2148-11-154",
+      "url": "https://doi.org/10.1186/1471-2148-11-154"
+    },
+    {
+      "number": 2,
+      "citation": "Frame et al. 2001, Gene. “New BEL-like LTR-retrotransposons in Fugu rubripes, Caenorhabditis elegans, and Drosophila melanogaster.” The study described new BEL-like LTR retrotransposons identified in the pufferfish *Fugu rubripes*, the nematode *Caenorhabditis elegans*, and the fruit fly *Drosophila melanogaster*.",
+      "authors": "Frame et al.",
+      "year": 2001,
+      "venue": "Gene",
+      "title": "New BEL-like LTR-retrotransposons in Fugu rubripes, Caenorhabditis elegans, and Drosophila melanogaster.",
+      "finding": "The study described new BEL-like LTR retrotransposons identified in the pufferfish *Fugu rubripes*, the nematode *Caenorhabditis elegans*, and the fruit fly *Drosophila melanogaster*.",
+      "doi": "10.1016/s0378-1119%2800%2900567-9",
+      "url": "https://doi.org/10.1016/s0378-1119%2800%2900567-9"
+    },
+    {
+      "number": 3,
+      "citation": "Soriano et al. 2021, Journal of General Virology. “ICTV Virus Taxonomy Profile: Belpaoviridae 2021.” This taxonomy profile of *Belpaoviridae* described Bel/Pao LTR retrotransposons as carrying an 18-nt primer-binding site complementary to host tRNA-Arg or tRNA-Gly.",
+      "authors": "Soriano et al.",
+      "year": 2021,
+      "venue": "Journal of General Virology",
+      "title": "ICTV Virus Taxonomy Profile: Belpaoviridae 2021.",
+      "finding": "This taxonomy profile of *Belpaoviridae* described Bel/Pao LTR retrotransposons as carrying an 18-nt primer-binding site complementary to host tRNA-Arg or tRNA-Gly.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8742986/"
+    },
+    {
+      "number": 4,
+      "citation": "Ganko et al. 2001, Genome Research. “Evolutionary History of Cer Elements and Their Impact on the *C. elegans* Genome.” The study surveyed all LTR retrotransposons (Cer elements) in the *Caenorhabditis elegans* genome, finding 19 families that clustered by tRNA primer binding site, matching reverse transcriptase phylogenies.",
+      "authors": "Ganko et al.",
+      "year": 2001,
+      "venue": "Genome Research",
+      "title": "Evolutionary History of Cer Elements and Their Impact on the *C. elegans* Genome.",
+      "finding": "The study surveyed all LTR retrotransposons (Cer elements) in the *Caenorhabditis elegans* genome, finding 19 families that clustered by tRNA primer binding site, matching reverse transcriptase phylogenies.",
+      "doi": "10.1101/gr.196201",
+      "url": "https://doi.org/10.1101/gr.196201"
+    },
+    {
+      "number": 5,
+      "citation": "Xiong et al. 1993, Nucleic Acids Research. “Pao, a highly divergent retrotransposable element from *Bombyx mori* containing long terminal repeats with tandem copies of the putative R region.” The study described Pao, a retrotransposon of the silkworm *Bombyx mori* with long terminal repeats, and a region beside its 5′ LTR complementary to the 3′ end of a *Drosophila* tRNA-Tyr.",
+      "authors": "Xiong et al.",
+      "year": 1993,
+      "venue": "Nucleic Acids Research",
+      "title": "Pao, a highly divergent retrotransposable element from *Bombyx mori* containing long terminal repeats with tandem copies of the putative R region.",
+      "finding": "The study described Pao, a retrotransposon of the silkworm *Bombyx mori* with long terminal repeats, and a region beside its 5′ LTR complementary to the 3′ end of a *Drosophila* tRNA-Tyr.",
+      "doi": "10.1093/nar/21.9.2117",
+      "url": "https://doi.org/10.1093/nar/21.9.2117"
+    },
+    {
+      "number": 6,
+      "citation": "Minervini et al. 2009, Gene. “Identification of novel LTR retrotransposons in the genome of *Aedes aegypti*.” A survey of LTR retrotransposons in *Aedes aegypti* reported that its ninja-like elements lack a primer-binding site.",
+      "authors": "Minervini et al.",
+      "year": 2009,
+      "venue": "Gene",
+      "title": "Identification of novel LTR retrotransposons in the genome of *Aedes aegypti*.",
+      "finding": "A survey of LTR retrotransposons in *Aedes aegypti* reported that its ninja-like elements lack a primer-binding site.",
+      "doi": "10.1016/j.gene.2009.03.021",
+      "url": "https://doi.org/10.1016/j.gene.2009.03.021"
+    },
+    {
+      "number": 7,
+      "citation": "Kapitonov & Jurka 2009, Repbase Reports. “Young families of BEL LTR retrotransposons from the frog genome.” This entry noted that the first 13 internal bases of frog family BEL-1_XT (entry BEL-1-I_XT) complement its own LTR, in place of a tRNA primer-binding site.",
+      "authors": "Kapitonov & Jurka",
+      "year": 2009,
+      "venue": "Repbase Reports",
+      "title": "Young families of BEL LTR retrotransposons from the frog genome.",
+      "finding": "This entry noted that the first 13 internal bases of frog family BEL-1_XT (entry BEL-1-I_XT) complement its own LTR, in place of a tRNA primer-binding site.",
+      "doi": null,
+      "url": "https://girinst.org/2009/vol9/issue9/BEL-1-I_XT.html"
+    },
+    {
+      "number": 8,
+      "citation": "Levin 1995, Molecular and Cellular Biology. “A Novel Mechanism of Self-Primed Reverse Transcription Defines a New Family of Retroelements.” Mutational analysis showed the *Schizosaccharomyces pombe* retrotransposon Tf1 primes reverse transcription by pairing its primer-binding site with the first 11 bases of its own transcript, not tRNA.",
+      "authors": "Levin",
+      "year": 1995,
+      "venue": "Molecular and Cellular Biology",
+      "title": "A Novel Mechanism of Self-Primed Reverse Transcription Defines a New Family of Retroelements.",
+      "finding": "Mutational analysis showed the *Schizosaccharomyces pombe* retrotransposon Tf1 primes reverse transcription by pairing its primer-binding site with the first 11 bases of its own transcript, not tRNA.",
+      "doi": "10.1128/mcb.15.6.3310",
+      "url": "https://doi.org/10.1128/mcb.15.6.3310"
+    },
+    {
+      "number": 9,
+      "citation": "Butler et al. 2001, Journal of Molecular Evolution. “Vertebrate LTR Retrotransposons of the Tf1/Sushi Group.” The study described vertebrate LTR retrotransposons belonging to the Tf1/sushi group.",
+      "authors": "Butler et al.",
+      "year": 2001,
+      "venue": "Journal of Molecular Evolution",
+      "title": "Vertebrate LTR Retrotransposons of the Tf1/Sushi Group.",
+      "finding": "The study described vertebrate LTR retrotransposons belonging to the Tf1/sushi group.",
+      "doi": "10.1007/s002390010154",
+      "url": "https://doi.org/10.1007/s002390010154"
+    },
+    {
+      "number": 10,
+      "citation": "Kojima 2024, Biology. “Helenus and Ajax, Two Groups of Non-Autonomous LTR Retrotransposons, Represent a New Type of Small RNA Gene-Derived Mobile Elements.” This bioinformatic survey found most fungal *Helenus* PBSs complementary to anticodon loops of intron-containing tRNAs as mature spliced sequences, matching Copia partners and Ty5-like priming.",
+      "authors": "Kojima",
+      "year": 2024,
+      "venue": "Biology",
+      "title": "Helenus and Ajax, Two Groups of Non-Autonomous LTR Retrotransposons, Represent a New Type of Small RNA Gene-Derived Mobile Elements.",
+      "finding": "This bioinformatic survey found most fungal *Helenus* PBSs complementary to anticodon loops of intron-containing tRNAs as mature spliced sequences, matching Copia partners and Ty5-like priming.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10886601/"
+    },
+    {
+      "number": 11,
+      "citation": "Levin 1996, Molecular and Cellular Biology. “An Unusual Mechanism of Self-Primed Reverse Transcription Requires the RNase H Domain of Reverse Transcriptase To Cleave an RNA Duplex.” Tf1 RNA was found to be cut between its 11th and 12th bases, at the end of the pairing, and the cut required the RNase H domain of Tf1 reverse transcriptase.",
+      "authors": "Levin",
+      "year": 1996,
+      "venue": "Molecular and Cellular Biology",
+      "title": "An Unusual Mechanism of Self-Primed Reverse Transcription Requires the RNase H Domain of Reverse Transcriptase To Cleave an RNA Duplex.",
+      "finding": "Tf1 RNA was found to be cut between its 11th and 12th bases, at the end of the pairing, and the cut required the RNase H domain of Tf1 reverse transcriptase.",
+      "doi": "10.1128/mcb.16.10.5645",
+      "url": "https://doi.org/10.1128/mcb.16.10.5645"
+    },
+    {
+      "number": 12,
+      "citation": "Hizi 2008, Journal of Virology. “The Reverse Transcriptase of the Tf1 Retrotransposon Has a Specific Novel Activity for Generating the RNA Self-Primer That Is Functional in cDNA Synthesis.” Recombinant Tf1 reverse transcriptase cut an RNA at the end of a duplex at the 5′ end of Tf1 RNA and extended the resulting primer, an activity lost in a mutant lacking RNase H.",
+      "authors": "Hizi",
+      "year": 2008,
+      "venue": "Journal of Virology",
+      "title": "The Reverse Transcriptase of the Tf1 Retrotransposon Has a Specific Novel Activity for Generating the RNA Self-Primer That Is Functional in cDNA Synthesis.",
+      "finding": "Recombinant Tf1 reverse transcriptase cut an RNA at the end of a duplex at the 5′ end of Tf1 RNA and extended the resulting primer, an activity lost in a mutant lacking RNase H.",
+      "doi": "10.1128/jvi.01370-08",
+      "url": "https://doi.org/10.1128/jvi.01370-08"
+    },
+    {
+      "number": 13,
+      "citation": "Ogura et al. 2005, Genetica. “A rapid decrease in number of the complete ninja element and concomitant increase of the defective element in a strain of *Drosophila simulans*.” Described complete and defective ninja elements in *Drosophila simulans*, including three defective clones sharing an 81-bp deletion in both LTRs, possibly from ectopic splicing.",
+      "authors": "Ogura et al.",
+      "year": 2005,
+      "venue": "Genetica",
+      "title": "A rapid decrease in number of the complete ninja element and concomitant increase of the defective element in a strain of *Drosophila simulans*.",
+      "finding": "Described complete and defective ninja elements in *Drosophila simulans*, including three defective clones sharing an 81-bp deletion in both LTRs, possibly from ectopic splicing.",
+      "doi": "10.1007/s10709-005-0877-x",
+      "url": "https://doi.org/10.1007/s10709-005-0877-x"
+    },
+    {
+      "number": 14,
+      "citation": "Berkhout and Das 2015, Retrovirology. “On the primer binding site mutation that appears and disappears during HIV and SIV replication.” A commentary on HIV and SIV explained that viral progeny inherit the primer-binding site sequence from either the tRNA primer or the viral RNA genome.",
+      "authors": "Berkhout and Das",
+      "year": 2015,
+      "venue": "Retrovirology",
+      "title": "On the primer binding site mutation that appears and disappears during HIV and SIV replication.",
+      "finding": "A commentary on HIV and SIV explained that viral progeny inherit the primer-binding site sequence from either the tRNA primer or the viral RNA genome.",
+      "doi": "10.1186/s12977-015-0201-5",
+      "url": "https://doi.org/10.1186/s12977-015-0201-5"
+    },
+    {
+      "number": 15,
+      "citation": "Fennessey et al. 2019, Retrovirology. “Low-level alternative tRNA priming of reverse transcription of HIV-1 and SIV in vivo.” In human plasma, about 0.5% of HIV-1 genomes carried a binding site corresponding to a tRNA whose acceptor stem differs from the usual primer’s by one base.",
+      "authors": "Fennessey et al.",
+      "year": 2019,
+      "venue": "Retrovirology",
+      "title": "Low-level alternative tRNA priming of reverse transcription of HIV-1 and SIV in vivo.",
+      "finding": "In human plasma, about 0.5% of HIV-1 genomes carried a binding site corresponding to a tRNA whose acceptor stem differs from the usual primer’s by one base.",
+      "doi": "10.1186/s12977-019-0473-2",
+      "url": "https://doi.org/10.1186/s12977-019-0473-2"
+    },
+    {
+      "number": 16,
+      "citation": "Schorn et al. 2017, Cell. “LTR-Retrotransposon Control by tRNA-Derived Small RNAs.” Fragments from tRNA 3′ ends targeted the primer-binding site and strongly inhibited the two most active mouse endogenous retrovirus families in retrotransposition assays.",
+      "authors": "Schorn et al.",
+      "year": 2017,
+      "venue": "Cell",
+      "title": "LTR-Retrotransposon Control by tRNA-Derived Small RNAs.",
+      "finding": "Fragments from tRNA 3′ ends targeted the primer-binding site and strongly inhibited the two most active mouse endogenous retrovirus families in retrotransposition assays.",
+      "doi": "10.1016/j.cell.2017.06.013",
+      "url": "https://doi.org/10.1016/j.cell.2017.06.013"
+    },
+    {
+      "number": 17,
+      "citation": "Cullen and Schorn 2020, Viruses. “Endogenous Retroviruses Walk a Fine Line between Priming and Silencing.” A review described primer-binding site variation in two mouse endogenous retrovirus families as shaped by a conflict between tRNA priming and evading silencing by tRNA fragments.",
+      "authors": "Cullen and Schorn",
+      "year": 2020,
+      "venue": "Viruses",
+      "title": "Endogenous Retroviruses Walk a Fine Line between Priming and Silencing.",
+      "finding": "A review described primer-binding site variation in two mouse endogenous retrovirus families as shaped by a conflict between tRNA priming and evading silencing by tRNA fragments.",
+      "doi": "10.3390/v12080792",
+      "url": "https://doi.org/10.3390/v12080792"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

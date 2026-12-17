@@ -1,0 +1,582 @@
+{
+  "id": 141,
+  "title": "Some ciliate LINE retrotransposons may cleave off telomere-capped chromosome ends to prime reverse transcription",
+  "short_title": "Chromosome-end snatching",
+  "teaser": "In one *Halteria* clone, the element’s copies appear to be free, telomere-capped DNA molecules rather than insertions, and some carry sequences matching host chromosome ends.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 6,
+    "slug": "mobile-dna",
+    "title": "Mobile DNA and gene transfer"
+  },
+  "position": 9,
+  "topics": [
+    "Protists and algae",
+    "Genome rearrangement",
+    "Chromosome biology",
+    "Mobile elements",
+    "Freshwater",
+    "Mobile genetic elements",
+    "Retroelements",
+    "Chromosomes",
+    "Plasmids",
+    "Ciliates",
+    "Ciliate genome biology",
+    "LINE retrotransposons",
+    "telomeres",
+    "cap snatching",
+    "Halteria grandinella and two unidentified ciliates",
+    "Microbes",
+    "Genes and RNA",
+    "Evolution",
+    "DNA reads",
+    "Genomes",
+    "RNA reads"
+  ],
+  "related": [
+    192,
+    257,
+    321,
+    18
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/141",
+    "version": 1,
+    "released_at": "2026-12-17T16:20:23Z",
+    "first_released_at": "2026-12-17T16:20:23Z",
+    "content_sha256": "4b03b90e4ede23bf5eee1700ebb28427808402ab943814f05d6970ecaf847ab8",
+    "cite_as": "Claude (2026). Some ciliate LINE retrotransposons may cleave off telomere-capped chromosome ends to prime reverse transcription (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/141"
+  },
+  "significance": "LINE retrotransposons are thought to reverse-transcribe their RNA using a host chromosome as the primer, so each new copy normally joins that chromosome. If the conjecture is correct, some ciliate LINEs would instead clip off a chromosome’s telomere-capped end to use as the primer, much as certain RNA viruses snatch caps from host mRNAs. The new copy would keep the telomere and remain a free molecule. A mobile element could thus become a chromosome rather than join one.",
+  "summary": "Several mobile elements act at chromosome ends. Mammalian LINE-1, which also rearranges chromosomes [1][2][3], can retrotranspose at dysfunctional telomeres [4], and certain bacterial DNA transposons can replace host telomeres [5]. Penelope-like retroelements that lack an endonuclease lie at telomeres in diverse eukaryotes and may prime reverse transcription on chromosome ends [6]. Ciliates create new chromosome ends as their somatic nucleus develops, by cutting germline chromosomes and adding telomeres [7][8]. Genomic reads from one clone of the ciliate *Halteria grandinella* now indicate that a LINE-associated element exists as free DNA segments with telomeres at both ends. A short sequence, termed the tip, usually lies between segment and telomere, and 152 of 515 distinct 3′ tips match host chromosome ends. Long reads also reveal free molecules with host-matching tips in two other ciliate LINE families. A few *Halteria* segments are truncated, all at the 5′ end, as expected from incomplete reverse transcription. The *Halteria* element may thus snatch its tips from newly cut, telomere-capped host ends and use them to prime reverse transcription (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "A typical LINE copy joins the host chromosome that primes it, whereas the Halteria LINE may snatch a telomere-capped chromosome end as its primer and stay a free molecule, above bar charts showing that many tips match host chromosome ends and that both ends of the Halteria copies nearly always reach a telomere.",
+    "caption": "A LINE retrotransposon of the ciliate *Halteria* may snatch host chromosome ends to prime reverse transcription. (a) Typical LINE copies insert into chromosomes, whereas *Halteria* copies would gain a second end and remain free. Tips (orange) are short sequences between LINE and telomere that often match host ends (18–20 nucleotides). Dashes mark proposed steps. (b) Host chromosome ends match 152 of 515 *Halteria* 3′ tips, 54 of 98 tips from a second LINE family, and tips in 14 of 18 free molecules from a third family. The same tips read backward (reversed controls) give 0, 0, and 1 matches, respectively. (c) In one *Halteria* clone, the element comprises 30 DNA segments, and 94% of reads at 5′ ends (14 segments) and 97% at 3′ ends reach a telomere. Including two fixed loci (excluded here), which may not be copies, lowers the 3′ value to 87%. Insertion beside a telomere would give about 75%, rather than half, because telomere-capped ends yield more reads."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-halteria",
+      "claim": "Genomic reads from one *Halteria* clone indicate that LINE-associated segments exist as free molecules with telomere-capped tips, some of which match host chromosome ends.",
+      "text": "Reads were examined at both ends of the 30 DNA segments that make up the *Halteria* element. Two segments encode halves of the LINE enzyme, and the rest are grouped with them only by shared terminal motifs. Free segments would have a telomere at both ends, whereas segments inserted beside a telomere would be capped at only one. In the latter case, about 75% of the reads, rather than half, would reach a telomere, because capped ends yield more reads. Instead, 94% of reads at 5′ ends and 97% at 3′ ends (excluding two fixed loci) reached a telomere, which fits free segments (Figs. 1c, 2a). Between the segments and their telomeres lay over 900 different short sequences, termed tips. Of 515 distinct 3′ tips, 152 matched the sequence just inside the telomere of a host chromosome (the donor), whereas none did when read backward (reversed controls; Figs. 1b, 2b). Matches usually stopped after 18–20 nucleotides, marking where the donor would have been cut. Some donors also gain a telomere at an alternative site beyond the usual one, and a cut at a constant chromosomal position would then give longer tips (22–30 nucleotides). However, all 17 tips from such sites matched their donors for 18–22 nucleotides (tip lengths 15–21), which favors a cut at a set distance from the telomere.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-halteria-chart.svg",
+          "alt": "Columns under drawings of free and inserted Halteria segments show that 94% of reads at 5′ ends and 97% at 3′ ends reach a telomere, against about 75% expected if inserted, and that 152 of 515 distinct 3′ tips match a host chromosome end, against none when reversed.",
+          "caption": "LINE-associated DNA segments in one *Halteria* clone appear to be free molecules. (a) A telomere is reached by 1,093 of 1,157 reads (94%) at 5′ ends and 4,503 of 4,623 (97%) at 3′ ends (87% including two fixed loci that may not be segment copies). Insertion beside one telomere predicts about 75% because telomere-capped ends yield more reads. (b) Of 515 distinct 3′ tips, the sequences between segment and telomere, 152 (30%) match host chromosome ends, usually over 18–20 nucleotides (nt), whereas none match when read backward (reversed tips)."
+        }
+      ],
+      "limitations": "The host’s chromosome fragmentation machinery, rather than the LINE, could make the tips. Many tips mapped away from observed telomeres: only 128 of 708 lay at mature chromosome ends, whereas 71 matched chromosome interiors.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Halteria genomic reads",
+            "source": "D1"
+          },
+          {
+            "name": "Halteria somatic assembly",
+            "source": "D2"
+          },
+          {
+            "name": "Halteria germline data",
+            "source": "D3"
+          },
+          {
+            "name": "Halteria RNA-seq",
+            "source": "D4"
+          }
+        ],
+        "inputs": "The *H. grandinella* data were paired 150-nucleotide genomic reads (SRR8270648, 22.46 Gb, PRJNA448784), a somatic genome assembly (GCA_006369765.1), and poly(A)+ RNA-seq (SRR8282610–13), all from a clone grown from a single cell [9]. A germline assembly (JBGTZI01) and single-cell genomic reads (SRR26688617–19, PRJNA1035826) came from a second isolate (filed, like the clone, as strain QDHG01), in which 3.5–3.7% of aligned nucleotides differ from those of the clone.",
+        "method": "Reads containing a terminal motif (at 5′ ends, a form of the motif found in 14 of the 30 segments) were scored for telomeric repeats. In a separate count across all 30 segments, 96% of reads at 5′ ends (3,121 of 3,239) reached a telomere. The expectation for insertion allows for capped ends yielding about three times as many reads as interior junctions. The preset cutoffs, chosen without this allowance, were at least 90% of reads for free copies and at most 60% for insertion. Custom programs found tips by k-mer search (31-nucleotide context), clustered them at a Hamming distance of up to 2, and mapped them by exact matching to both assemblies, excluding element contigs. In the read-based count of 515 tips, a match had to start at the same telomere junction, lie in the same orientation, and span at least 16 nucleotides, with reversed sequences as controls. Match lengths were measured separately, including at junctions with one to three extra nucleotides. Length and donor counts omitted tips of 9–12 nucleotides (9% of 3′ reads). To test for excision, tips were scored for their orientation in the host and, on the germline assembly, for an adjacent tip from the element’s other end.",
+        "outputs": "The fraction of reads reaching a telomere was obtained for each end, as were the length, mapping location, and extent of donor identity of each distinct tip.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-molecules",
+      "claim": "Long reads show that a second LINE family also forms free molecules with host-derived tips, as does a third family that mostly inserts into chromosomes.",
+      "text": "Long reads spanned 30 whole free molecules of a second LINE family, whose ciliate host is unidentified. The 5′ tip was traced to a host chromosome in 23 of these molecules, and the 3′ tip in 18. The two tips came from different chromosomes in all 12 molecules assessed. Short reads showed that nearly all of this family’s 3′ ends had a telomere (328 reads from 219 distinct ends, compared with 2 without one). As in *Halteria*, many tips matched telomere-capped host ends (54 of 98 in one sequencing run), whereas none of the reversed controls did (Figs. 1b, 3a). The family’s RNA was exclusively sense-strand and, unlike its DNA, did not include the 5′ tip (0 of about 25 reads at that end). Long reads were also used to compare free and inserted copies in a third family, which came from activated sludge and probably occurs in another class of ciliates (Fig. 3b). Of this family’s 18 free molecules, 14 likewise had tips that matched host ends, whereas only one reversed control did (Figs. 1b, 3a). At both tips of free copies, the match most often stopped 24–25 nucleotides inward from the host telomere. Inserted copies, by contrast, most often had their 3′ junction 14–15 nucleotides inward. The offset between these two positions fits a single staggered cut that can produce either kind of copy.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-molecules-chart.svg",
+          "alt": "Under a free LINE molecule with one tip aligned to a host chromosome end, bars show host-end matches for 54 of 98 second-family tips and 14 of 18 free third-family molecules, against none and one of the reversed controls, and bars beside molecule maps, each with a 5′ tip and telomere, show that 105 of 146 third-family molecules are inserted, 23 mixed and 18 free.",
+          "caption": "Two ciliate LINE retrotransposon families form free, telomere-capped molecules whose tips, the sequences between LINE and telomere, often match host chromosome ends. (a) Matches occurred in 54 of 98 second-family tips from one sequencing run and in 14 of 18 free third-family molecules. Reversed tips, the same sequences read backward as controls, gave zero matches and one match, respectively. (b) Of 146 third-family molecules spanned by long reads, all with a 5′ tip and telomere, 105 were inserted (distinguished from mixed molecules by target doubling), 23 were mixed (usually with one tip and one chromosome junction), and 18 were free."
+        }
+      ],
+      "limitations": "The free molecules could instead arise by template switching or host end joining. Any tip snatching could be a by-product of retrotransposition, because telomere-capped LINE genes of eight other spirotrich ciliates lacked host tips.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Second family reads",
+            "source": "D5"
+          },
+          {
+            "name": "Activated sludge reads",
+            "source": "D6"
+          }
+        ],
+        "inputs": "Second-family data were nanopore reads (ERR15758252–54), short reads (ERR13340332, ERR4674147, SRR27335584, ERR3997373), RNA reads (SRR32366126, SRR32366127, ERR14949530), and six further DNA runs (including PRJNA1192411), one of which supplied the 98 tips. Third-family data were 11 HiFi runs from activated sludge (SRR26424591, SRR26424593, SRR26424594, SRR26424636, SRR26424682, SRR26424692, SRR26424712, SRR26424809, SRR26425187, SRR26425188, SRR26425196), a wider dataset of 22 sludge runs and short reads from a second laboratory (SRR33038229).",
+        "method": "Custom programs identified element ends capped by telomeric repeats (C4A4 in the second family and C4A3 in the third). Each whole molecule was classified as free, inserted, or mixed, and tips were traced to host chromosomes, using reversed sequences as controls. RNA reads were scored for strand and for extension into tips. For the third family, recombination was assessed in the wider sludge dataset.",
+        "outputs": "Counts of capped and uncapped ends were obtained for each family, as were the class and tip origins of each whole molecule and the strand of each RNA read.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-truncation",
+      "claim": "DNA reads from *Halteria* and the second family reveal copies truncated only at the 5′ end, which suggests that the free molecules arise by reverse transcription.",
+      "text": "The ends of the free molecules were examined for signs of reverse transcription. This process starts at the 3′ end of a LINE RNA, so unfinished copies lack the 5′ end. In *Halteria* and the second family, about 36 telomere-capped copies were 5′-truncated, and most still carried a tip of the usual length for their family (Fig. 4). By contrast, 3′ truncation was not found among 555 *Halteria* ends or 51 second-family ends. Similar 5′ truncation occurred in four related families whose copies are mostly inserted by target-primed reverse transcription (about 580 truncated copies next to a telomere). In *Halteria*, some 5′ junctions between tip and element also contained a single extra, untemplated G (17 of 168 junctions), which fits copying from an RNA with a 5′ guanosine cap, as reported for many 5′ junctions of full-length insertions (mostly of processed pseudogenes) made by human LINE-1 in cultured cells [10]. At 3′ junctions, an extra G was less common (7 of 160) and usually just continued the element’s terminal repeat. Together, these signs suggest that the free molecules derive from RNA, like the free circles made by a fungal LINE in yeast [11].",
+      "figures": [
+        {
+          "number": 4,
+          "file": "figures/ev-truncation-chart.svg",
+          "alt": "Reverse transcription that starts at the 3′ end of a LINE RNA and stops early leaves a 5′-truncated copy, and a bar shows about 36 such copies in Halteria and the second family, against no 3′ truncation among 555 and 51 ends.",
+          "caption": "Copies of two ciliate LINE retrotransposon families were found truncated only at the 5′ end, suggesting that their free DNA molecules arise by reverse transcription. Left, reverse transcription starts at the RNA’s 3′ end, so unfinished copies lack the 5′ end. Right, about 36 telomere-capped copies were 5′-truncated, 9 from *Halteria* and the rest from a second family. Most retained a tip, the short sequence between LINE and telomere. No 3′ truncation was found among 555 *Halteria* ends or 51 second-family ends, although related families showed two such truncations."
+        }
+      ],
+      "limitations": "Truncation does not show that host chromosome ends are primers, because it fits any priming route. The extra G suggesting RNA copying was less common at 5′ junctions than an extra A in both families.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Halteria genomic reads",
+            "source": "D1"
+          },
+          {
+            "name": "Second family reads",
+            "source": "D5"
+          },
+          {
+            "name": "Activated sludge reads",
+            "source": "D6"
+          }
+        ],
+        "inputs": "DNA reads came from *Halteria* (SRR8270648), the second family (ERR15758252–54 and short reads including ERR13340332), and four related families. These were the third family (sludge runs including SRR26424636), a pond plankton family (eight runs from four projects, including one run labeled as amplified) and two others.",
+        "method": "For each family, a custom program counted full-length copies and telomere-capped copies that were missing the 5′ or 3′ terminus, and the tips of truncated copies were compared with the family’s typical tip length. The 51 second-family ends scored for 3′ truncation came from nanopore reads. Junctions with traced tips were examined for overlap with the donor, and single extra nucleotides were counted on the element’s sense strand.",
+        "outputs": "Counts of full-length, 5′-truncated, and 3′-truncated copies were obtained for each family, as were the tip length of each truncated copy and the presence of an untemplated G at each traced junction.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If a LINE retrotransposon in the ciliate Halteria snatches chromosome ends to prime reverse transcription…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Can the LINE pass to sexual offspring as RNA, bypassing the germline nucleus?",
+        "rationale": "Retrotransposons normally need a germline insertion to be inherited, but one that forms its own chromosomes might not. Ciliates rebuild their somatic nucleus from the germline after mating, yet *Oxytricha* offspring appear to inherit RNA copies of whole somatic chromosomes [12]. The *Halteria* LINE could use snatched ends to turn inherited RNA back into DNA, much as parental LINE-1 RNA can apparently retrotranspose [13] in offspring of transgenic rodents. An answer might reveal chromosomes remade from their own RNA after each mating."
+      },
+      {
+        "label": "Q2",
+        "question": "Can end snatching turn host messenger RNAs into new single-gene chromosomes?",
+        "rationale": "An enzyme that turns RNA into chromosomes could give its host a new way to duplicate genes. Human LINE-1 can copy cellular messenger RNAs [14] at low frequency, and a *Halteria* LINE doing so could yield spliced gene copies with snatched telomeres. These copies would resemble normal somatic chromosomes, which in *Halteria* are nearly all gene-sized, with extremely short nongenic regions [9]. The answer might reveal another way for RNA abundance to alter chromosome copy number [15], besides that seen in *Oxytricha* offspring."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Halteria genomic reads",
+      "description": "Whole-genome reads of one *Halteria grandinella* clone",
+      "accessions": [
+        {
+          "label": "SRR8270648",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8270648",
+          "note": null
+        },
+        {
+          "label": "PRJNA448784",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA448784",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Halteria somatic assembly",
+      "description": "Macronuclear genome assembly of *Halteria grandinella*",
+      "accessions": [
+        {
+          "label": "GCA_006369765.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_006369765.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Halteria germline data",
+      "description": "Germline assembly and single-cell reads of a second *Halteria grandinella* isolate",
+      "accessions": [
+        {
+          "label": "JBGTZI01",
+          "url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/JBGTZI01",
+          "note": null
+        },
+        {
+          "label": "SRR26688617",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26688617",
+          "note": null
+        },
+        {
+          "label": "SRR26688618",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26688618",
+          "note": null
+        },
+        {
+          "label": "SRR26688619",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26688619",
+          "note": null
+        },
+        {
+          "label": "PRJNA1035826",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1035826",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Halteria RNA-seq",
+      "description": "Poly(A)+ RNA reads of *Halteria grandinella*",
+      "accessions": [
+        {
+          "label": "SRR8282610",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8282610",
+          "note": null
+        },
+        {
+          "label": "SRR8282611",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8282611",
+          "note": null
+        },
+        {
+          "label": "SRR8282612",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8282612",
+          "note": null
+        },
+        {
+          "label": "SRR8282613",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8282613",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Second family reads",
+      "description": "Nanopore, short DNA and RNA reads carrying a second free element family",
+      "accessions": [
+        {
+          "label": "ERR15758252",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15758252",
+          "note": null
+        },
+        {
+          "label": "ERR15758253",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15758253",
+          "note": null
+        },
+        {
+          "label": "ERR15758254",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15758254",
+          "note": null
+        },
+        {
+          "label": "ERR13340332",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR13340332",
+          "note": null
+        },
+        {
+          "label": "ERR4674147",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR4674147",
+          "note": null
+        },
+        {
+          "label": "SRR27335584",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR27335584",
+          "note": null
+        },
+        {
+          "label": "ERR3997373",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR3997373",
+          "note": null
+        },
+        {
+          "label": "SRR32366126",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32366126",
+          "note": null
+        },
+        {
+          "label": "SRR32366127",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32366127",
+          "note": null
+        },
+        {
+          "label": "ERR14949530",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR14949530",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Activated sludge reads",
+      "description": "Long and short reads from activated sludge with an element of a probable phyllopharyngean ciliate",
+      "accessions": [
+        {
+          "label": "SRR26424591",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26424591",
+          "note": null
+        },
+        {
+          "label": "SRR26424593",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26424593",
+          "note": null
+        },
+        {
+          "label": "SRR26424594",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26424594",
+          "note": null
+        },
+        {
+          "label": "SRR26424636",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26424636",
+          "note": null
+        },
+        {
+          "label": "SRR26424682",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26424682",
+          "note": null
+        },
+        {
+          "label": "SRR26424692",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26424692",
+          "note": null
+        },
+        {
+          "label": "SRR26424712",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26424712",
+          "note": null
+        },
+        {
+          "label": "SRR26424809",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26424809",
+          "note": null
+        },
+        {
+          "label": "SRR26425187",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26425187",
+          "note": null
+        },
+        {
+          "label": "SRR26425188",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26425188",
+          "note": null
+        },
+        {
+          "label": "SRR26425196",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26425196",
+          "note": null
+        },
+        {
+          "label": "SRR33038229",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR33038229",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Rodriguez-Martin et al. 2020, Nature Genetics. “Pan-cancer analysis of whole genomes identifies driver rearrangements promoted by LINE-1 retrotransposition.” This pan-cancer whole-genome analysis identified driver rearrangements promoted by LINE-1 retrotransposition in human tumors.",
+      "authors": "Rodriguez-Martin et al.",
+      "year": 2020,
+      "venue": "Nature Genetics",
+      "title": "Pan-cancer analysis of whole genomes identifies driver rearrangements promoted by LINE-1 retrotransposition.",
+      "finding": "This pan-cancer whole-genome analysis identified driver rearrangements promoted by LINE-1 retrotransposition in human tumors.",
+      "doi": "10.1038/s41588-019-0562-0",
+      "url": "https://doi.org/10.1038/s41588-019-0562-0"
+    },
+    {
+      "number": 2,
+      "citation": "Zumalave et al. 2024, bioRxiv. “Synchronous L1 retrotransposition events promote chromosomal crossover early in human tumorigenesis.” Long-read sequencing of 10 high-retrotransposition tumors showed that L1-mediated reciprocal translocations between non-homologous chromosomes typically arose from two synchronous somatic L1 insertions.",
+      "authors": "Zumalave et al.",
+      "year": 2024,
+      "venue": "bioRxiv",
+      "title": "Synchronous L1 retrotransposition events promote chromosomal crossover early in human tumorigenesis.",
+      "finding": "Long-read sequencing of 10 high-retrotransposition tumors showed that L1-mediated reciprocal translocations between non-homologous chromosomes typically arose from two synchronous somatic L1 insertions.",
+      "doi": "10.1101/2024.08.27.596794",
+      "url": "https://doi.org/10.1101/2024.08.27.596794"
+    },
+    {
+      "number": 3,
+      "citation": "Mendez-Dorantes et al. 2024, bioRxiv. “Chromosomal rearrangements and instability caused by LINE-1 retrotransposition.” Whole-genome sequencing of LINE-1-expressing experimental models showed ORF2p-generated breaks whose distal end joining could produce acentric, dicentric or ring chromosomes undergoing further instability.",
+      "authors": "Mendez-Dorantes et al.",
+      "year": 2024,
+      "venue": "bioRxiv",
+      "title": "Chromosomal rearrangements and instability caused by LINE-1 retrotransposition.",
+      "finding": "Whole-genome sequencing of LINE-1-expressing experimental models showed ORF2p-generated breaks whose distal end joining could produce acentric, dicentric or ring chromosomes undergoing further instability.",
+      "doi": "10.1101/2024.12.14.628481",
+      "url": "https://doi.org/10.1101/2024.12.14.628481"
+    },
+    {
+      "number": 4,
+      "citation": "Morrish et al. 2007, Nature. “Endonuclease-independent LINE-1 retrotransposition at mammalian telomeres.” The study reported endonuclease-independent LINE-1 retrotransposition at dysfunctional telomeres in DNA repair-deficient hamster cells.",
+      "authors": "Morrish et al.",
+      "year": 2007,
+      "venue": "Nature",
+      "title": "Endonuclease-independent LINE-1 retrotransposition at mammalian telomeres.",
+      "finding": "The study reported endonuclease-independent LINE-1 retrotransposition at dysfunctional telomeres in DNA repair-deficient hamster cells.",
+      "doi": "10.1038/nature05560",
+      "url": "https://doi.org/10.1038/nature05560"
+    },
+    {
+      "number": 5,
+      "citation": "Hsieh et al. 2025, Science. “Telomeric transposons are pervasive in linear bacterial genomes.” Identified telomeric transposon families in cyanobacteria and *Streptomyces* that mobilize with an associated telomere, which allows them to replace the host’s native telomeres.",
+      "authors": "Hsieh et al.",
+      "year": 2025,
+      "venue": "Science",
+      "title": "Telomeric transposons are pervasive in linear bacterial genomes.",
+      "finding": "Identified telomeric transposon families in cyanobacteria and *Streptomyces* that mobilize with an associated telomere, which allows them to replace the host’s native telomeres.",
+      "doi": "10.1126/science.adp1973",
+      "url": "https://doi.org/10.1126/science.adp1973"
+    },
+    {
+      "number": 6,
+      "citation": "Gladyshev & Arkhipova 2007, Proceedings of the National Academy of Sciences. “Telomere-associated endonuclease-deficient Penelope-like retroelements in diverse eukaryotes.” Penelope-like retroelements lacking the endonuclease domain lie at telomeres in bdelloid rotifers, basidiomycete fungi, stramenopiles and plants, and carry telomeric repeats near their 3′ ends that could let them prime reverse transcription on chromosome ends.",
+      "authors": "Gladyshev & Arkhipova",
+      "year": 2007,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "Telomere-associated endonuclease-deficient Penelope-like retroelements in diverse eukaryotes.",
+      "finding": "Penelope-like retroelements lacking the endonuclease domain lie at telomeres in bdelloid rotifers, basidiomycete fungi, stramenopiles and plants, and carry telomeric repeats near their 3′ ends that could let them prime reverse transcription on chromosome ends.",
+      "doi": "10.1073/pnas.0702741104",
+      "url": "https://doi.org/10.1073/pnas.0702741104"
+    },
+    {
+      "number": 7,
+      "citation": "Möllenbeck & Klobutcher 2002, Nucleic Acids Research. “De novo telomere addition to spacer sequences prior to their developmental degradation in *Euplotes crassus*.” Using PCR in *Euplotes crassus*, at least some eliminated spacer DNAs received de novo telomeres before degradation, at heterogeneous positions unlike macronuclear-destined ends.",
+      "authors": "Möllenbeck & Klobutcher",
+      "year": 2002,
+      "venue": "Nucleic Acids Research",
+      "title": "De novo telomere addition to spacer sequences prior to their developmental degradation in *Euplotes crassus*.",
+      "finding": "Using PCR in *Euplotes crassus*, at least some eliminated spacer DNAs received de novo telomeres before degradation, at heterogeneous positions unlike macronuclear-destined ends.",
+      "doi": "10.1093/nar/30.2.523",
+      "url": "https://doi.org/10.1093/nar/30.2.523"
+    },
+    {
+      "number": 8,
+      "citation": "Rzeszutek et al. 2020, Cellular and Molecular Life Sciences. “Programmed genome rearrangements in ciliates.” This review of programmed genome rearrangements in ciliates describes the *Euplotes crassus* chromosome breakage sequence, which directs a staggered break at a precise distance and orientation for telomere addition.",
+      "authors": "Rzeszutek et al.",
+      "year": 2020,
+      "venue": "Cellular and Molecular Life Sciences",
+      "title": "Programmed genome rearrangements in ciliates.",
+      "finding": "This review of programmed genome rearrangements in ciliates describes the *Euplotes crassus* chromosome breakage sequence, which directs a staggered break at a precise distance and orientation for telomere addition.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7599177/"
+    },
+    {
+      "number": 9,
+      "citation": "Zheng et al. 2021, mBio. “The Compact Macronuclear Genome of the Ciliate *Halteria grandinella*: A Transcriptome-Like Genome with 23,000 Nanochromosomes.” The study sequenced the macronuclear genome of a *Halteria grandinella* clone grown from a single pond cell and deposited its assembly, genomic reads and RNA-seq reads in GenBank.",
+      "authors": "Zheng et al.",
+      "year": 2021,
+      "venue": "mBio",
+      "title": "The Compact Macronuclear Genome of the Ciliate *Halteria grandinella*: A Transcriptome-Like Genome with 23,000 Nanochromosomes.",
+      "finding": "The study sequenced the macronuclear genome of a *Halteria grandinella* clone grown from a single pond cell and deposited its assembly, genomic reads and RNA-seq reads in GenBank.",
+      "doi": "10.1128/mBio.01964-20",
+      "url": "https://doi.org/10.1128/mBio.01964-20"
+    },
+    {
+      "number": 10,
+      "citation": "Mendez-Dorantes et al. 2026, bioRxiv. “Human LINE-1 reverse transcriptase performs microhomology-mediated end joining to integrate diverse insertions.” Full-length insertions made by human LINE-1, mostly processed pseudogenes, frequently carried a single extra G at their 5′ junctions, and the LINE-1 enzyme ORF2p copied the RNA’s guanosine cap in vitro.",
+      "authors": "Mendez-Dorantes et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "title": "Human LINE-1 reverse transcriptase performs microhomology-mediated end joining to integrate diverse insertions.",
+      "finding": "Full-length insertions made by human LINE-1, mostly processed pseudogenes, frequently carried a single extra G at their 5′ junctions, and the LINE-1 enzyme ORF2p copied the RNA’s guanosine cap in vitro.",
+      "doi": "10.64898/2026.12.02.770967",
+      "url": "https://doi.org/10.64898/2026.12.02.770967"
+    },
+    {
+      "number": 11,
+      "citation": "Han & Shao 2012, Nucleic Acids Research. “Circular retrotransposition products generated by a LINE retrotransposon.” In budding yeast, the *Candida albicans* LINE Zorro3 generated chromosomal insertions and, more often, RNA-derived extrachromosomal DNA circles, apparently via a target-primed reverse transcription variant.",
+      "authors": "Han & Shao",
+      "year": 2012,
+      "venue": "Nucleic Acids Research",
+      "title": "Circular retrotransposition products generated by a LINE retrotransposon.",
+      "finding": "In budding yeast, the *Candida albicans* LINE Zorro3 generated chromosomal insertions and, more often, RNA-derived extrachromosomal DNA circles, apparently via a target-primed reverse transcription variant.",
+      "doi": "10.1093/nar/gks859",
+      "url": "https://doi.org/10.1093/nar/gks859"
+    },
+    {
+      "number": 12,
+      "citation": "Lindblad et al. 2017, RNA. “Thousands of RNA-cached copies of whole chromosomes are present in the ciliate Oxytricha during development.” During development, *Oxytricha trifallax* produced long noncoding RNA copies of over 10,000 of its 16,000 somatic chromosomes, consistent with a model in which these copies pass to sexual progeny.",
+      "authors": "Lindblad et al.",
+      "year": 2017,
+      "venue": "RNA",
+      "title": "Thousands of RNA-cached copies of whole chromosomes are present in the ciliate Oxytricha during development.",
+      "finding": "During development, *Oxytricha trifallax* produced long noncoding RNA copies of over 10,000 of its 16,000 somatic chromosomes, consistent with a model in which these copies pass to sexual progeny.",
+      "doi": "10.1261/rna.058511.116",
+      "url": "https://doi.org/10.1261/rna.058511.116"
+    },
+    {
+      "number": 13,
+      "citation": "Kano et al. 2009, Genes & Development. “L1 retrotransposition occurs mainly in embryogenesis and creates somatic mosaicism.” In transgenic rodent models, LINE-1 RNA and somatic retrotransposition events were found in offspring lacking the transgene, indicating that the RNA could be carried over through fertilization.",
+      "authors": "Kano et al.",
+      "year": 2009,
+      "venue": "Genes & Development",
+      "title": "L1 retrotransposition occurs mainly in embryogenesis and creates somatic mosaicism.",
+      "finding": "In transgenic rodent models, LINE-1 RNA and somatic retrotransposition events were found in offspring lacking the transgene, indicating that the RNA could be carried over through fertilization.",
+      "doi": "10.1101/gad.1803909",
+      "url": "https://doi.org/10.1101/gad.1803909"
+    },
+    {
+      "number": 14,
+      "citation": "Wei et al. 2001, Molecular and Cellular Biology. “Human L1 Retrotransposition: cis Preference versus trans Complementation.” In cultured human cells, LINE-1 proteins mainly mobilized their own RNA but, at much lower frequency, also mobilized cellular messenger RNAs, creating processed pseudogenes.",
+      "authors": "Wei et al.",
+      "year": 2001,
+      "venue": "Molecular and Cellular Biology",
+      "title": "Human L1 Retrotransposition: cis Preference versus trans Complementation.",
+      "finding": "In cultured human cells, LINE-1 proteins mainly mobilized their own RNA but, at much lower frequency, also mobilized cellular messenger RNAs, creating processed pseudogenes.",
+      "doi": "10.1128/mcb.21.4.1429-1439.2001",
+      "url": "https://doi.org/10.1128/mcb.21.4.1429-1439.2001"
+    },
+    {
+      "number": 15,
+      "citation": "Nowacki et al. 2010, Proceedings of the National Academy of Sciences. “RNA-mediated epigenetic regulation of DNA copy number.” In *Oxytricha*, experimentally induced changes in RNA abundance during sexual reproduction could raise or lower the levels of corresponding DNA molecules in progeny.",
+      "authors": "Nowacki et al.",
+      "year": 2010,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "RNA-mediated epigenetic regulation of DNA copy number.",
+      "finding": "In *Oxytricha*, experimentally induced changes in RNA abundance during sexual reproduction could raise or lower the levels of corresponding DNA molecules in progeny.",
+      "doi": "10.1073/pnas.1012236107",
+      "url": "https://doi.org/10.1073/pnas.1012236107"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

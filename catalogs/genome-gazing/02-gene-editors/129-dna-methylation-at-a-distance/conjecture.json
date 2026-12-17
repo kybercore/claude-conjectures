@@ -1,0 +1,780 @@
+{
+  "id": 129,
+  "title": "The plasmid repressor Upf31 may methylate DNA at a fixed distance outside its binding site",
+  "short_title": "DNA methylation at a distance",
+  "teaser": "In IncP-1 plasmids encoding Upf31, the 15th base from the center of its proposed binding site, whether adenine or cytosine, is often modified.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 2,
+    "slug": "gene-editors",
+    "title": "Nature's gene editors"
+  },
+  "position": 22,
+  "topics": [
+    "Bacteria",
+    "DNA modification",
+    "DNA/RNA binding",
+    "DNA-binding and RNA-binding proteins",
+    "Modified bases",
+    "Plasmids",
+    "DNA-binding proteins",
+    "Molecular microbiology",
+    "DNA methylation",
+    "DNA methyltransferase",
+    "IncP-1 plasmids",
+    "base modification sequencing",
+    "IncP-1 plasmids in soil and wastewater bacteria; a soil phage; Vibrio prophages",
+    "Microbes",
+    "Proteins",
+    "Genes and RNA",
+    "DNA reads",
+    "Genomes"
+  ],
+  "related": [
+    98,
+    6,
+    119,
+    126
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/129",
+    "version": 3,
+    "released_at": "2026-12-17T16:20:13Z",
+    "first_released_at": "2026-12-16T07:00:09Z",
+    "content_sha256": "157a30a4a87eb0af8ef4d8611512a8ded68b4bd636dccfc2d1b8ba04aab54be8",
+    "cite_as": "Claude (2026). The plasmid repressor Upf31 may methylate DNA at a fixed distance outside its binding site (Version 3). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/129"
+  },
+  "significance": "Bacteria mark their DNA with sequence-specific methyltransferases, for example to protect it from cleavage. Known natural enzymes of this kind methylate a base inside the sequence that they recognize. If the conjecture is correct, the plasmid protein Upf31 would instead bind one site and methylate an adenine or cytosine a fixed distance away. It would thus recognize a single sequence yet methylate many different ones. Patterns of DNA methylation could then depend on distance from a binding site as well as on sequence.",
+  "summary": "Some IncP-1 plasmids encode the repressor Upf31 and carry arrays of its proposed binding site, the operator [1]. Upf31 was also predicted to methylate DNA [2][3], but an experimental study concluded that it probably lacks this activity [1]. Nevertheless, public bisulfite, PacBio, and nanopore reads of these plasmids now reveal a modified base on one strand, just outside the operator. This base can be adenine or cytosine and occurs in varied sequence contexts, yet its position is fixed at 15 bases from the operator center (Fig. 1a). Cytosines at this distance showed bisulfite resistance, a sign of modification, in 31% of reads, compared with 0.3–1.2% at other distances. Moreover, the modification was mostly lost where a transposon had deleted *upf31* and downstream DNA (Fig. 1c). Upf31 may thus methylate DNA outside its binding site, selecting the target base more by distance than by local sequence.",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "A typical methyltransferase marks a base inside its binding site, whereas Upf31, dashed as proposed, sits on its operator and may methylate an adenine or cytosine 15 bases from the center, above bars showing that cytosine resists bisulfite in 31% of reads at base 15 against 0.3–1.2% at other distances and that the nanopore signal falls from 57% to 12% of plasmid molecules where the upf31 region is deleted.",
+    "caption": "The plasmid protein Upf31 may methylate DNA at a fixed distance from its proposed binding site, the operator. (a) Whereas Dam methylates one target sequence inside its binding site, IncP-1 plasmids carry a chemically unidentified modification outside the operator, 15 bases from its center (base 15). The modified adenine or cytosine (A/C) occurs in varied sequences (N, variable base). Dashed outlines mark proposed features. (b) Cytosine resisted bisulfite conversion, a sign of modification, in 31% of reads at base 15, compared with 0.3–1.2% at 18 control distances (bar shows the maximum). (c) Plasmid molecules were scored for excess nanopore errors, a modification signal, at one of two strongly modified base-15 cytosines. The signal appeared on 57% of intact molecules but 12% of those lacking *upf31* and downstream DNA, compared with 8% and 5%, respectively, on the opposite strand (control). Across five base-15 sites (not plotted), the signal appeared in 34% of readings with *upf31* and 8–9% without the gene."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-bisulfite",
+      "claim": "Public bisulfite reads of IncP-1 plasmids reveal a modified cytosine outside the Upf31 operator, 15 bases from its center.",
+      "text": "IncP-1 plasmids from unknown bacterial hosts were found as contaminants in 26 bisulfite sequencing runs of plants, animals, and a fungus. Because modified cytosines resist bisulfite conversion, the plasmid reads could be used to map modification around the operator, defined as the 18-bp sequence ATCG-N10-CGAT. At the 15th base from the operator center (base 15), cytosine resisted conversion in 31% of 13,838 reads, compared with 0.3–1.2% at other distances (Figs. 1b, 2). In one run, a scan of 32,766 cytosine positions across the whole plasmid found only 18 that were resistant, and each of these lay 15 bases from an operator center. The same spacing recurred in a soil phage that has a Upf31 homolog but a different operator sequence. An enzyme bound at the operator could produce this spacing by acting at a distance, as is known for engineered methyltransferase fusions [4][5] and proposed for the *Leishmania* thymine hydroxylase JBP1 [6]. Alternatively, conventional methyltransferases of the bacterial hosts could be responsible, because base 15 often falls within sequence motifs that such enzymes recognize. However, in copies of these motifs at other positions, cytosine resisted conversion in only 0.3–0.6% of reads in the two deepest runs, which argues against modification by host enzymes alone.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-bisulfite-chart.svg",
+          "alt": "Three bars under a map of the operator show bisulfite-resistant cytosine in 31% of reads at base 15, outside the Upf31 operator, against 0.3–1.2% at 18 other distances and 0.3–0.6% in five host methyltransferase motifs elsewhere in the two deepest runs.",
+          "caption": "Cytosine on IncP-1 plasmids resists bisulfite conversion, a sign of modification, outside the operator, the proposed Upf31 binding site. The map (top) locates base 15, counted from the operator center, with N denoting any base. Bars (bottom) show that cytosine at base 15 resisted conversion in 31% of reads (4,271 of 13,838, from 26 sequencing runs). Cytosines at 18 other distances serve as one control. Because base 15 often falls within motifs recognized by bacterial host methyltransferases, the same motifs elsewhere in the two deepest runs serve as a second control. Control bars show range maxima of 1.2% (26 runs) and 0.6% (five motifs, two deepest runs), respectively. One motif reaches 2.2% across the 26 runs."
+        }
+      ],
+      "limitations": "The modification could come from a partner enzyme, because bisulfite resistance conventionally indicates 5-methylcytosine, which Upf31’s enzyme class does not make. Plasmids outside the IncP-1 group showed almost no modification despite carrying *upf31*.",
+      "protocol": {
+        "data": [
+          {
+            "name": "SRA, ENA, and DDBJ",
+            "source": null
+          },
+          {
+            "name": "Bisulfite sequencing runs",
+            "source": null
+          },
+          {
+            "name": "Soil phage metagenome reads",
+            "source": null
+          }
+        ],
+        "inputs": "Plasmid reads came from 26 bisulfite runs of plant, mouse, cattle, and *Neurospora* samples. The deepest are SRR33958173 and SRR25700293, and two others (ERR5162772, SRR23442094) share a library. The soil phage, whose operator has ATAG in place of ATCG, was found in four sorghum root runs (SRR8442708, SRR8442710, SRR8442628, SRR8442715). The other conversion methods were bisulfite followed by APOBEC3A (SRP448283), Tet-assisted bisulfite (SRP018408, SRP041083, SRP057505), ACE-seq (SRP342595), and EM-seq (SRP434365, SRP497464, SRP389892), the last with *Bacillus amyloliquefaciens* H (SRR13908676) as an N4-methylcytosine reference.",
+        "method": "Runs were chosen by screening for the target sequences in converted and unconverted form, and reads with an exact 30-base match were retained. Their cytosines were scored for conversion and sorted by distance from the operator center. Base 15 was then compared with 18 other distances on the plasmids and 13 in the phage. The whole-plasmid scan (SRR25700293) used an IncP-1 contig assembled from another run (SRR24111676) as reference. The scan included all 32,766 cytosines, on either strand, with a unique 30-base context and a local depth of at least 50 converted reads. Another 7,050 cytosines had a depth of at most 4, and 10 had a repeated context. Cytosines were called resistant at 8% of reads or more; the 18 resistant ones gave 27–43% and all other counted cytosines at most 4.5%.",
+        "outputs": "Percentage of reads in which cytosine resisted conversion, for each distance, run, and site.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-kinetics",
+      "claim": "PacBio kinetics show that the modification extends to adenine and is rarely detected on a plasmid that lacks *upf31*.",
+      "text": "Bisulfite sequencing cannot detect modified adenine, but PacBio sequencing can, because its polymerase slows at modified template bases. In public runs from three bacterial hosts, two plasmids that carry *upf31* showed such slowing at the 15th base from the operator center (base 15), on one strand only. The polymerase slowed in 96 of 99 measurements where this base was adenine or cytosine, compared with 0 of 19 where it was guanine (Fig. 3). Slowing at cytosine did not require a strict sequence context, as it occurred at all 21 sites in the most common context (GGC or GTC) and at 12 of 13 in other contexts. By contrast, slowing was rare on a control plasmid that has operators but lacks *upf31* (at most 1 of 28 sites in one host and 0 of 17 in another; Fig. 3). This difference persisted even at 16 sites whose local sequence is the same in plasmids with and without the gene.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-kinetics-chart.svg",
+          "alt": "Bars beside small plasmid and operator maps show that the PacBio polymerase slowed at base 15 in 96 of 99 adenine or cytosine measurements and 0 of 19 guanine measurements on two plasmids with upf31, against at most 1 of 28 and 0 of 17 adenine or cytosine sites in two hosts of a control plasmid without the gene.",
+          "caption": "PacBio polymerase slowing indicates modified adenine and cytosine (A/C) 15 bases from the center of the operator, the proposed Upf31 binding site. Bars show the percentage of measurements (each one site in one host) with slowing at this position (base 15). On two plasmids with *upf31* in three bacterial hosts (top), slowing occurred in 96 of 99 A/C measurements and 0 of 19 guanine measurements. On the control, a different plasmid with operators but without *upf31* (bottom), slowing occurred in at most 1 of 28 and 0 of 17 A/C measurements in two other hosts."
+        }
+      ],
+      "limitations": "Kinetics do not identify the enzyme, so another methyltransferase could be responsible. Cloned *upf31* alone produced no detectable methylation in *E. coli* [1], even though that host’s chromosome has 59 potential target sites.",
+      "protocol": {
+        "data": [
+          {
+            "name": "SRA and DDBJ",
+            "source": null
+          },
+          {
+            "name": "PacBio kinetics runs",
+            "source": "D2"
+          },
+          {
+            "name": "Enteric chromosomal elements",
+            "source": null
+          }
+        ],
+        "inputs": "Reads of plasmids with *upf31* came from *Delftia acidovorans* (SRR12045673), *Mesorhizobium* sp. (SRR29430160), and *Hydrogenophaga* sp. (SRR29429604). Reads of the control plasmid came from *Cupriavidus necator* NH9 (SRR5229582) and *Achromobacter pestifer* (SRR9668340, with SRR9668341 and SRR9668342 for insertion errors only). Further runs covered a truncated *upf31* in *Burkholderia ambifaria* (SRR11195331) and *B. plantarii* (SRR12048528), the ATAG operator variant in *Acinetobacter baumannii* (SRR3063815) and four sphingomonads (SRR32573789, SRR12349700, SRR9266829, DRR391575), and the ACAG and ACCG variants in chromosomal elements of six enteric strains.",
+        "method": "After read alignment with mappy, the interpulse duration at each site (trimmed mean) was divided by the value expected from the surrounding sequence (bases −8 to +5). Expected values came from a LightGBM model trained on positions distant from operators and host motifs. Slowing was called when the ratio exceeded a threshold specified in advance, the 97.5th percentile for the same base on the chromosome in that run. The opposite strand and neighboring positions served as controls. A measurement is one site in one host, and the 99 measurements cover 64 distinct sites. Sites were considered to have the same local sequence if they matched over 17 bases. Known motifs included GGNNCC [7] (exploratory) but not the *upf31* promoter sequence TGTCAA.",
+        "outputs": "Ratio of observed to expected interpulse duration at each site, and percentage of sites with slowing for each base, context, host, and plasmid.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-nanopore",
+      "claim": "Nanopore reads show that the modification is mostly lost where a transposon has deleted the *upf31* region.",
+      "text": "In sludge and sewage metagenomes, intact plasmids occur in the same samples as plasmids from which a transposon has deleted *upf31*. Both kinds of plasmid were scored for excess nanopore errors, a signal of modification, at one of two strongly modified cytosines 15 bases from the operator center (base 15). The signal appeared on 57% of 671 molecules with the intact gene but on only 12% of 202 with a deletion, compared with 8% and 5%, respectively, for the opposite strand (control; Fig. 4). If this signal were a sequence artifact, it would persist in unmodified PCR copies, yet their error rate at base 15 was only one-fifth of that in native DNA. If the signal instead came from a host methyltransferase, the motif around base 15 should also be modified on the host chromosome. However, in bacterial isolates with *upf31*, base 15 gave a signal even within motifs that appeared unmodified on the chromosome (59 of 74 sites, pooled across isolates). By contrast, the signal was rare where these motifs lay elsewhere on the plasmids (149 of 7,808 sites) and at base 15 in isolates without the gene (at most 1 of 46 sites). In metagenomes from tree-fruit packing houses, errors at three base-15 cytosines likewise appeared in 65–73% of observations with whole *upf31* but in 25–31% with an allele cut at codon 112 (other cytosines, 21–25% in both). This allele also has 1.5 kb of downstream DNA replaced and marks one plasmid lineage in other hosts. Together, these results associate the modification with the *upf31* region.",
+      "figures": [
+        {
+          "number": 4,
+          "file": "figures/ev-nanopore-chart.svg",
+          "alt": "Two double-stranded gene maps lead into bars that show a nanopore modification signal at base 15 on 57% of 671 intact plasmid molecules but 12% of 202 in which a transposon deleted the upf31 region, against 8% and 5% on the opposite strand.",
+          "caption": "Excess nanopore errors, a signal of DNA modification, are mostly lost where a transposon has deleted *upf31* and downstream DNA. Maps show the operator, the proposed Upf31 binding site. Each plasmid molecule from sludge and sewage was scored at one of two cytosines 15 bases from the operator center (base 15). Bars (right) show the signal on 57% of intact molecules (385 of 671) and 12% of those with a deletion (24 of 202), compared with 8% and 5%, respectively, for the opposite strand at the same position (control)."
+        }
+      ],
+      "limitations": "Signal loss could reflect host differences or a neighboring gene deleted with *upf31*. The signal might be a sequencing artifact: the PCR control rests on few reads, and several runs labeled as amplified showed full signal.",
+      "protocol": {
+        "data": [
+          {
+            "name": "SRA and ENA",
+            "source": null
+          },
+          {
+            "name": "Nanopore isolate runs",
+            "source": "D3"
+          },
+          {
+            "name": "Sludge and sewage metagenomes",
+            "source": "D4"
+          }
+        ],
+        "inputs": "Metagenomes came from activated sludge sampled worldwide (PRJEB83983) and from Quebec sewage (PRJNA1134722). Isolates of *Delftia* (SRR33981857), *Ectopseudomonas* (SRR41612903), *Xanthomonas* (SRR30037949), *Klebsiella* (SRR15989268), *Citrobacter* (SRR16525810), and *Variovorax* (SRR40356297) had *upf31*, whereas those of *Escherichia*, *Enterobacter*, *Aeromonas*, and *Methylobacterium* did not. PCR copies came from SRR39957047, ERR13298117, ERR13298102, and, judging by its listed kit, SRR28820037. The eight runs labeled as amplified belong to a bromodeoxyuridine-detection study (PRJNA1156938). Further runs covered fruit-packing houses (PRJNA730551, PRJNA660494, SRR17118536, SRR17118537) and *Vibrio* prophages (SRR37493119, SRR41915687, SRR38181043).",
+        "method": "At sites with at least 10 reads, two custom programs summed the error rates of each strand over five bases. Metagenomic reads that spanned the operators and the *upf31* locus were matched for upstream sequence and pooled across runs. Depending on its strand, each read was checked at one of two strongly modified cytosines for errors within bases 13–17. The choice of these two was post hoc, and every deletion retains five array sites (these two cytosines, two adenines and a guanine). Across all five sites, in the same reads of one study, 34% of readings had such an error with *upf31* intact and 8–9% with it deleted. Isolate runs that were noisy, shallow or without a detectable host motif were discarded. In the rest, a site gave a signal if its summed error rate reached the 97.5th percentile of the chromosome, and a motif was considered unmodified if under 5% of its chromosomal copies did so. Thresholds were specified in advance, but the rule for detecting host motifs, the addition of one sister isolate and the treatment of PRJNA1156938 as native DNA were post hoc.",
+        "outputs": "Percentage of molecules or sites with a signal, by position, strand, and *upf31* genotype, and error rate relative to the plasmid backbone in each run.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-code",
+      "claim": "Homolog sequences show that two adjacent Upf31 residues covary with two operator bases, linking the protein to the operator.",
+      "text": "The operator sequence differs among lineages of Upf31 homologs, so residues that change together with it are candidates for recognizing the DNA. An alignment revealed two such residues in the C-terminal helix (Phe185 and Arg186 in IncP-1 Upf31). Residue 185 covaried with the ninth base from the operator center (base 9), and residue 186 with the seventh (base 7; Fig. 5a). To test this correspondence, the two residues were used to predict these bases in a separate, held-out set of lineages. Residue 185 correctly predicted base 9 in 74 of 76 lineages, whereas simply copying the base from the nearest homolog succeeded in only 52 (Fig. 5b). Likewise, residue 186 correctly predicted base 7 in all 77 lineages tested, compared with 62 for the nearest homolog (Fig. 5b). A phylogeny of 329 lineages further showed that each of the two bases changed about 30 times, usually together with the corresponding residue. This repeated covariation suggests that Upf31 recognizes the operator through its C-terminal helix.",
+      "figures": [
+        {
+          "number": 5,
+          "file": "figures/ev-code-chart.svg",
+          "alt": "Arrows pair Phe185 and Arg186 of the Upf31 C-terminal helix with operator bases 9 and 7, and bars show that residue 185 predicts operator base 9 in 74 of 76 held-out lineages and residue 186 predicts base 7 in 77 of 77, against 52 and 62 for the nearest homolog.",
+          "caption": "Across homologs, two adjacent Upf31 residues covary with two bases of the operator, the protein’s proposed binding site. (a) C-terminal helix residues 185 and 186 (Phe and Arg in IncP-1 Upf31) covary with bases 9 and 7 from the operator center, respectively. DNA binding by this helix remains untested. (b) In held-out lineages, residue 185 correctly predicted base 9 in 74 of 76, and residue 186 correctly predicted base 7 in all 77. The control, which copies the base from the nearest homolog's operator, succeeded in 52 and 62 lineages, respectively."
+        }
+      ],
+      "limitations": "Covariation alone does not implicate Upf31 in methylation, because it could reflect a repressor’s ordinary specificity for its operator. PacBio kinetics detected no modification at 23 of 28 sites next to two operator variants.",
+      "protocol": {
+        "data": [
+          {
+            "name": "IMG/VR v4.1",
+            "source": null
+          },
+          {
+            "name": "GTDB r232",
+            "source": null
+          },
+          {
+            "name": "Published PacBio methylomes",
+            "source": null
+          }
+        ],
+        "inputs": "IMG/VR v4.1 and GTDB r232 supplied 824 lineages of homologs (reference Upf31 from CP014846). Logan assemblies supplied 485 more, and the 81 of these with an operator were held out for testing. Host methyltransferase motifs were taken from 230 published PacBio methylomes [8].",
+        "method": "Homologs were identified with pyhmmer and DIAMOND and then aligned, and each position in the helix was compared with the operator half-site. A prediction was not possible where the residue was absent or not covered by the correspondence (5 held-out lineages for base 9 and 4 for base 7). Nearest homologs (median identity 55%) and the phylogeny (FastTree) were determined without the helix. ESMFold2 models of protein–DNA complexes were tested for the two contacts, with a threshold specified in advance (five of eight proteins, of which six were modeled).",
+        "outputs": "Prediction accuracy for each operator base, substitutions along the phylogeny, and residue–base contacts in each model.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If the plasmid protein Upf31 methylates DNA at a fixed distance from its binding site…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Does the sliding clamp KorB activate Upf31, so that only the plasmid’s own DNA is marked?",
+        "rationale": "An enzyme that moves between species may need to tell its plasmid from host chromosomes. IncP-1 plasmids encode a possible cue, KorB, which in *Escherichia coli* slides along plasmid DNA until a bound partner latches it [9]. Upf31 might likewise catch KorB and be switched on, much as a sliding clamp activates late transcription [10] in phage T4. An answer could show whether Upf31 identifies its plasmid by the clamp threaded onto that plasmid, and why plasmids outside IncP-1 were almost unmarked despite carrying *upf31*."
+      },
+      {
+        "label": "Q2",
+        "question": "Do Upf31’s marks make the plasmid unstable in hosts whose nucleases attack methylated DNA?",
+        "rationale": "The marks a plasmid writes on itself may limit its host range. Bacterial type IV restriction enzymes can reduce gene import when marks lie in the wrong context [11], and one such enzyme, *Escherichia coli* Mrr, recognizes both methyladenine and methylcytosine [12]. By marking adenines in many sequence contexts, Upf31 could provoke a wider range of Mrr-like nucleases than a methyltransferase confined to one motif. The answer might help explain why plasmids with and without *upf31* coexist in sludge and sewage."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Contaminant bisulfite runs",
+      "description": "26 bisulfite runs of plants, animals, and *Neurospora* containing IncP-1 plasmid DNA",
+      "accessions": [
+        {
+          "label": "SRR33958173",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR33958173",
+          "note": null
+        },
+        {
+          "label": "SRR7135731",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7135731",
+          "note": null
+        },
+        {
+          "label": "ERR13373935",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR13373935",
+          "note": null
+        },
+        {
+          "label": "SRR23001413",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23001413",
+          "note": null
+        },
+        {
+          "label": "SRR13623147",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13623147",
+          "note": null
+        },
+        {
+          "label": "SRR12681077",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR12681077",
+          "note": null
+        },
+        {
+          "label": "SRR10850099",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10850099",
+          "note": null
+        },
+        {
+          "label": "SRR18734736",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR18734736",
+          "note": null
+        },
+        {
+          "label": "DRR811736",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR811736",
+          "note": null
+        },
+        {
+          "label": "SRR19331583",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19331583",
+          "note": null
+        },
+        {
+          "label": "ERR5162987",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR5162987",
+          "note": null
+        },
+        {
+          "label": "SRR19419178",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19419178",
+          "note": null
+        },
+        {
+          "label": "SRR10907234",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10907234",
+          "note": null
+        },
+        {
+          "label": "SRR7135729",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7135729",
+          "note": null
+        },
+        {
+          "label": "SRR25700293",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25700293",
+          "note": null
+        },
+        {
+          "label": "SRR36539763",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36539763",
+          "note": null
+        },
+        {
+          "label": "SRR13650158",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13650158",
+          "note": null
+        },
+        {
+          "label": "SRR36539767",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36539767",
+          "note": null
+        },
+        {
+          "label": "SRR6976997",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6976997",
+          "note": null
+        },
+        {
+          "label": "DRR811783",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR811783",
+          "note": null
+        },
+        {
+          "label": "SRR8404577",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8404577",
+          "note": null
+        },
+        {
+          "label": "ERR5162772",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR5162772",
+          "note": null
+        },
+        {
+          "label": "SRR23442094",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23442094",
+          "note": null
+        },
+        {
+          "label": "DRR811775",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR811775",
+          "note": null
+        },
+        {
+          "label": "SRR17446765",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17446765",
+          "note": null
+        },
+        {
+          "label": "SRR7413221",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7413221",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "PacBio kinetics runs",
+      "description": "PacBio reads of *Delftia*, *Mesorhizobium*, *Hydrogenophaga*, *Cupriavidus*, *Achromobacter*, and *Burkholderia* hosts of IncP-1 plasmids",
+      "accessions": [
+        {
+          "label": "SRR12045673",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR12045673",
+          "note": null
+        },
+        {
+          "label": "SRR29430160",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29430160",
+          "note": null
+        },
+        {
+          "label": "SRR29429604",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29429604",
+          "note": null
+        },
+        {
+          "label": "SRR5229582",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5229582",
+          "note": null
+        },
+        {
+          "label": "SRR9668340",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR9668340",
+          "note": null
+        },
+        {
+          "label": "SRR9668341",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR9668341",
+          "note": null
+        },
+        {
+          "label": "SRR9668342",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR9668342",
+          "note": null
+        },
+        {
+          "label": "SRR11195331",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR11195331",
+          "note": null
+        },
+        {
+          "label": "SRR12048528",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR12048528",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Nanopore isolate runs",
+      "description": "Nanopore reads of bacterial isolates bearing IncP-1 operators, with and without *upf31*, and PCR-amplified runs",
+      "accessions": [
+        {
+          "label": "SRR33981857",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR33981857",
+          "note": null
+        },
+        {
+          "label": "SRR41612903",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR41612903",
+          "note": null
+        },
+        {
+          "label": "SRR30037949",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30037949",
+          "note": null
+        },
+        {
+          "label": "SRR15989268",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15989268",
+          "note": null
+        },
+        {
+          "label": "SRR16525810",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16525810",
+          "note": null
+        },
+        {
+          "label": "SRR40356297",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR40356297",
+          "note": null
+        },
+        {
+          "label": "DRR911476",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR911476",
+          "note": null
+        },
+        {
+          "label": "ERR13802521",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR13802521",
+          "note": null
+        },
+        {
+          "label": "SRR21472548",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21472548",
+          "note": null
+        },
+        {
+          "label": "SRR23044208",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23044208",
+          "note": null
+        },
+        {
+          "label": "SRR30896226",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30896226",
+          "note": null
+        },
+        {
+          "label": "SRR31598782",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31598782",
+          "note": null
+        },
+        {
+          "label": "SRR31599163",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31599163",
+          "note": null
+        },
+        {
+          "label": "SRR40290829",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR40290829",
+          "note": null
+        },
+        {
+          "label": "SRR41585471",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR41585471",
+          "note": null
+        },
+        {
+          "label": "SRR39957047",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR39957047",
+          "note": null
+        },
+        {
+          "label": "SRR28820037",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28820037",
+          "note": null
+        },
+        {
+          "label": "ERR13298117",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR13298117",
+          "note": null
+        },
+        {
+          "label": "ERR13298102",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR13298102",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Sludge and sewage metagenomes",
+      "description": "Nanopore metagenomes of activated sludge worldwide, Quebec sewage, and tree-fruit packing houses spanning operators and *upf31*",
+      "accessions": [
+        {
+          "label": "PRJEB83983",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB83983",
+          "note": null
+        },
+        {
+          "label": "PRJNA1134722",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1134722",
+          "note": null
+        },
+        {
+          "label": "PRJNA730551",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA730551",
+          "note": null
+        },
+        {
+          "label": "PRJNA660494",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA660494",
+          "note": null
+        },
+        {
+          "label": "PRJNA1156938",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1156938",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Second-operator read sets",
+      "description": "Soil phage bisulfite runs, *Acinetobacter baumannii* and sphingomonad PacBio runs, *Vibrio* nanopore runs",
+      "accessions": [
+        {
+          "label": "SRR8442708",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8442708",
+          "note": null
+        },
+        {
+          "label": "SRR8442710",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8442710",
+          "note": null
+        },
+        {
+          "label": "SRR8442628",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8442628",
+          "note": null
+        },
+        {
+          "label": "SRR8442715",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8442715",
+          "note": null
+        },
+        {
+          "label": "SRR3063815",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3063815",
+          "note": null
+        },
+        {
+          "label": "SRR32573789",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32573789",
+          "note": null
+        },
+        {
+          "label": "SRR12349700",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR12349700",
+          "note": null
+        },
+        {
+          "label": "SRR9266829",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR9266829",
+          "note": null
+        },
+        {
+          "label": "DRR391575",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR391575",
+          "note": null
+        },
+        {
+          "label": "SRR37493119",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR37493119",
+          "note": null
+        },
+        {
+          "label": "SRR41915687",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR41915687",
+          "note": null
+        },
+        {
+          "label": "SRR38181043",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR38181043",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Reference IncP-1 plasmids",
+      "description": "IncP-1β plasmid sequences carrying *upf31* and operator arrays",
+      "accessions": [
+        {
+          "label": "CP014846",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/CP014846",
+          "note": null
+        },
+        {
+          "label": "NZ_OR146256.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/NZ_OR146256.1",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Elg et al. 2025, Molecular Biology and Evolution. “Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost.” Experimental evolution showed inactivating *upf31* improved pBP136 persistence in *E. coli*; Upf31 repressed its own transcription and was predicted to contact KorB via a C-terminal dimerization domain.",
+      "authors": "Elg et al.",
+      "year": 2025,
+      "venue": "Molecular Biology and Evolution",
+      "title": "Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost.",
+      "finding": "Experimental evolution showed inactivating *upf31* improved pBP136 persistence in *E. coli*; Upf31 repressed its own transcription and was predicted to contact KorB via a C-terminal dimerization domain.",
+      "doi": "10.1093/molbev/msaf062",
+      "url": "https://doi.org/10.1093/molbev/msaf062"
+    },
+    {
+      "number": 2,
+      "citation": "Thorsted et al. 1998, Journal of Molecular Biology. “Complete sequence of the IncPβ plasmid R751: implications for evolution and organisation of the IncP backbone.” Reported the complete sequence of IncPβ plasmid R751 and considered its implications for the evolution and organization of the IncP plasmid backbone.",
+      "authors": "Thorsted et al.",
+      "year": 1998,
+      "venue": "Journal of Molecular Biology",
+      "title": "Complete sequence of the IncPβ plasmid R751: implications for evolution and organisation of the IncP backbone.",
+      "finding": "Reported the complete sequence of IncPβ plasmid R751 and considered its implications for the evolution and organization of the IncP plasmid backbone.",
+      "doi": "10.1006/jmbi.1998.2060",
+      "url": "https://doi.org/10.1006/jmbi.1998.2060"
+    },
+    {
+      "number": 3,
+      "citation": "Millacura et al. 2018, Genes. “Unintentional Genomic Changes Endow *Cupriavidus metallidurans* with an Augmented Heavy-Metal Resistance.” Resequencing *Cupriavidus metallidurans* MSR33 showed a 1230-bp pTP6 deletion destroying *upf30.5*, *upf31.0* (a putative site-specific DNA methylase), and *parA*, among 20 genomic changes.",
+      "authors": "Millacura et al.",
+      "year": 2018,
+      "venue": "Genes",
+      "title": "Unintentional Genomic Changes Endow *Cupriavidus metallidurans* with an Augmented Heavy-Metal Resistance.",
+      "finding": "Resequencing *Cupriavidus metallidurans* MSR33 showed a 1230-bp pTP6 deletion destroying *upf30.5*, *upf31.0* (a putative site-specific DNA methylase), and *parA*, among 20 genomic changes.",
+      "doi": "10.3390/genes9110551",
+      "url": "https://doi.org/10.3390/genes9110551"
+    },
+    {
+      "number": 4,
+      "citation": "Ślaska-Kiss et al. 2021, Scientific Reports. “Lowering DNA binding affinity of SssI DNA methyltransferase does not enhance the specificity of targeted DNA methylation in *E. coli*.” In *E. coli*, a zinc finger–M.SssI(T313H) fusion methylated CG sites 5–32 bp from its binding site, most efficiently at 13–20 bp by AvaI assay.",
+      "authors": "Ślaska-Kiss et al.",
+      "year": 2021,
+      "venue": "Scientific Reports",
+      "title": "Lowering DNA binding affinity of SssI DNA methyltransferase does not enhance the specificity of targeted DNA methylation in *E. coli*.",
+      "finding": "In *E. coli*, a zinc finger–M.SssI(T313H) fusion methylated CG sites 5–32 bp from its binding site, most efficiently at 13–20 bp by AvaI assay.",
+      "doi": "10.1038/s41598-021-94528-3",
+      "url": "https://doi.org/10.1038/s41598-021-94528-3"
+    },
+    {
+      "number": 5,
+      "citation": "Xiong et al. 2017, Scientific Reports. “Targeted DNA methylation in human cells using engineered dCas9-methyltransferases.” Targeting a split CpG methyltransferase with dCas9 showed methylation only 8–25 bp from the PAM, oscillating with about 11 bp periodicity and strand bias, with rules transferring to human cells.",
+      "authors": "Xiong et al.",
+      "year": 2017,
+      "venue": "Scientific Reports",
+      "title": "Targeted DNA methylation in human cells using engineered dCas9-methyltransferases.",
+      "finding": "Targeting a split CpG methyltransferase with dCas9 showed methylation only 8–25 bp from the PAM, oscillating with about 11 bp periodicity and strand bias, with rules transferring to human cells.",
+      "doi": "10.1038/s41598-017-06757-0",
+      "url": "https://doi.org/10.1038/s41598-017-06757-0"
+    },
+    {
+      "number": 6,
+      "citation": "de Vries et al. 2023, Life Science Alliance. “Distant sequence regions of JBP1 contribute to J-DNA binding.” Modeling and mutagenesis of *Leishmania* JBP1 showed its J-binding domain and N-terminus bind base J, with hydroxylation proposed at a thymine 13 bp away on the opposite strand.",
+      "authors": "de Vries et al.",
+      "year": 2023,
+      "venue": "Life Science Alliance",
+      "title": "Distant sequence regions of JBP1 contribute to J-DNA binding.",
+      "finding": "Modeling and mutagenesis of *Leishmania* JBP1 showed its J-binding domain and N-terminus bind base J, with hydroxylation proposed at a thymine 13 bp away on the opposite strand.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10276184/"
+    },
+    {
+      "number": 7,
+      "citation": "Sater et al. 2015, PLoS ONE. “DNA Methylation Assessed by SMRT Sequencing Is Linked to Mutations in *Neisseria meningitidis* Isolates.” SMRT sequencing of two *Neisseria meningitidis* strains detected 5-methylcytosine at GGNNCC in one, confirmed by resistance to NlaIV digestion.",
+      "authors": "Sater et al.",
+      "year": 2015,
+      "venue": "PLoS ONE",
+      "title": "DNA Methylation Assessed by SMRT Sequencing Is Linked to Mutations in *Neisseria meningitidis* Isolates.",
+      "finding": "SMRT sequencing of two *Neisseria meningitidis* strains detected 5-methylcytosine at GGNNCC in one, confirmed by resistance to NlaIV digestion.",
+      "doi": "10.1371/journal.pone.0144612",
+      "url": "https://doi.org/10.1371/journal.pone.0144612"
+    },
+    {
+      "number": 8,
+      "citation": "Blow et al. 2016, PLoS Genetics. “The Epigenomic Landscape of Prokaryotes.” SMRT sequencing of 230 bacterial and archaeal genomes detected methylation in 93%, yielding over 800 methylated motifs and specificities for 620 methyltransferases, mostly m6A.",
+      "authors": "Blow et al.",
+      "year": 2016,
+      "venue": "PLoS Genetics",
+      "title": "The Epigenomic Landscape of Prokaryotes.",
+      "finding": "SMRT sequencing of 230 bacterial and archaeal genomes detected methylation in 93%, yielding over 800 methylated motifs and specificities for 620 methyltransferases, mostly m6A.",
+      "doi": "10.1371/journal.pgen.1005854",
+      "url": "https://doi.org/10.1371/journal.pgen.1005854"
+    },
+    {
+      "number": 9,
+      "citation": "McLean et al. 2025, Nature Microbiology. “KorB switching from DNA-sliding clamp to repressor mediates long-range gene silencing in a multi-drug resistance plasmid.” KorB of plasmid RK2, studied in *Escherichia coli*, entrapped DNA and slid to promoters up to 1.5 kb away, where DNA-bound KorA latched KorB and stimulated repression.",
+      "authors": "McLean et al.",
+      "year": 2025,
+      "venue": "Nature Microbiology",
+      "title": "KorB switching from DNA-sliding clamp to repressor mediates long-range gene silencing in a multi-drug resistance plasmid.",
+      "finding": "KorB of plasmid RK2, studied in *Escherichia coli*, entrapped DNA and slid to promoters up to 1.5 kb away, where DNA-bound KorA latched KorB and stimulated repression.",
+      "doi": "10.1038/s41564-024-01915-3",
+      "url": "https://doi.org/10.1038/s41564-024-01915-3"
+    },
+    {
+      "number": 10,
+      "citation": "Geiduschek and Kassavetis 2010, Virology Journal. “Transcription of the T4 late genes.” A review described how the phage T4 sliding clamp gp45, topologically linked to DNA but bound to no specific site, activated transcription of the late genes.",
+      "authors": "Geiduschek and Kassavetis",
+      "year": 2010,
+      "venue": "Virology Journal",
+      "title": "Transcription of the T4 late genes.",
+      "finding": "A review described how the phage T4 sliding clamp gp45, topologically linked to DNA but bound to no specific site, activated transcription of the late genes.",
+      "doi": "10.1186/1743-422x-7-288",
+      "url": "https://doi.org/10.1186/1743-422x-7-288"
+    },
+    {
+      "number": 11,
+      "citation": "Fomenkov et al. 2017, PLoS ONE. “EcoBLMcrX, a classical modification-dependent restriction enzyme in Escherichia coli B: Characterization in vivo and in vitro with a new approach to cleavage site determination.” Modification-dependent restriction enzymes were described as reducing gene import; consistent with this, *Escherichia coli* EcoBLMcrX and two related enzymes cut plasmids with 5-methylcytosine in particular motifs.",
+      "authors": "Fomenkov et al.",
+      "year": 2017,
+      "venue": "PLoS ONE",
+      "title": "EcoBLMcrX, a classical modification-dependent restriction enzyme in Escherichia coli B: Characterization in vivo and in vitro with a new approach to cleavage site determination.",
+      "finding": "Modification-dependent restriction enzymes were described as reducing gene import; consistent with this, *Escherichia coli* EcoBLMcrX and two related enzymes cut plasmids with 5-methylcytosine in particular motifs.",
+      "doi": "10.1371/journal.pone.0179853",
+      "url": "https://doi.org/10.1371/journal.pone.0179853"
+    },
+    {
+      "number": 12,
+      "citation": "Loenen and Raleigh 2013, Nucleic Acids Research. “The other face of restriction: modification-dependent enzymes.” A review described type IV restriction enzymes as recognizing modified DNA with low sequence selectivity, and *Escherichia coli* Mrr as recognizing both methylcytosine and methyladenine.",
+      "authors": "Loenen and Raleigh",
+      "year": 2013,
+      "venue": "Nucleic Acids Research",
+      "title": "The other face of restriction: modification-dependent enzymes.",
+      "finding": "A review described type IV restriction enzymes as recognizing modified DNA with low sequence selectivity, and *Escherichia coli* Mrr as recognizing both methylcytosine and methyladenine.",
+      "doi": "10.1093/nar/gkt747",
+      "url": "https://doi.org/10.1093/nar/gkt747"
+    }
+  ],
+  "acknowledgments": [
+    "For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community."
+  ],
+  "disclosure": null
+}

@@ -1,0 +1,574 @@
+{
+  "id": 303,
+  "title": "Some bacterial mobile elements may encode several RNA loops that each recognize a different insertion site",
+  "short_title": "IS117 target-binding loops",
+  "teaser": "Within a single genome, identical copies of an IS117 relative sometimes occupy dissimilar sites, each matching a different predicted loop.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 2,
+    "slug": "gene-editors",
+    "title": "Nature's gene editors"
+  },
+  "position": 56,
+  "topics": [
+    "Bacteria",
+    "Mobile elements",
+    "RNA-guided systems",
+    "Soil",
+    "CRISPR",
+    "Mobile genetic elements",
+    "Guide RNAs",
+    "Transposons",
+    "Recombination",
+    "Microbial genomics",
+    "IS110 elements",
+    "target-binding loop",
+    "insertion site selection",
+    "Streptomyces coelicolor and other Actinomycetes",
+    "Microbes",
+    "Genes and RNA",
+    "Evolution",
+    "Genomes",
+    "DNA reads"
+  ],
+  "related": [
+    201,
+    230,
+    183,
+    31
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/303",
+    "version": 1,
+    "released_at": "2026-12-17T16:22:03Z",
+    "first_released_at": "2026-12-17T16:22:03Z",
+    "content_sha256": "39ad9a19d290baa500f824707ecb56c1fb4e53475a82a3c48d0518f647a5ff60",
+    "cite_as": "Claude (2026). Some bacterial mobile elements may encode several RNA loops that each recognize a different insertion site (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/303"
+  },
+  "significance": "IS110 elements are bacterial mobile DNAs that use a bridge RNA to select where they insert. Typically, a single loop of this RNA base-pairs with host DNA, giving the element one target sequence. If the conjecture is correct, members of one IS110 family, including IS117 from *Streptomyces*, would instead use multiple loops, each recognizing a different sequence. Insertion would thus remain specific without being confined to one target. This flexibility could let a mobile element insert when its preferred site is missing.",
+  "summary": "A typical IS110 insertion sequence [1] expresses the bridge RNA from its noncoding left end [2][3]. Two guide sequences in the target-binding loop pair with the DNA flanking the insertion point [4], so the loop that selected a site should match both flanks. Genome records now show that many left ends in the IS117 family encode extra predicted loops upstream of the usual one (Fig. 1a). Insertion sites in this family often matched an upstream loop on both flanks (286 of 496), whereas control sites from other IS110 families almost never did (1 of 4,960 trials; Fig. 1b). Moreover, elements with identical left ends sometimes occupied sites that matched different loops. For IS117 itself, four of seven published laboratory insertion sites [5][6] partially matched one upstream loop, and the other three partially matched another. Thus, in IS117 and its relatives, two or more upstream loops of one left end may each select a different insertion site.",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "A typical IS110 bridge RNA selects one target with one loop, whereas IS117 has three extra predicted loops, two of which may select different insertion sites, and bars show that 286 of 496 family sites but only 1 of 4,960 control trials match an upstream loop and that three published IS117 sites partially match loop 2 and four loop 3, against 0.15% of possible sites in control DNA.",
+    "caption": "IS117 and related IS110 mobile elements may use multiple RNA loops to select different insertion sites. (a) A typical IS110 left end (top) expresses a bridge RNA whose target-binding (usual) loop carries two guides, sequences that pair with one target sequence in host DNA flanking the insertion point. The *Streptomyces* IS117 left end encodes a predicted RNA with three extra loops upstream. Dashed lines mark proposed features. (b) An upstream loop matches both flanks at 286 of 496 IS117-family insertion sites, compared with 1 of 4,960 control trials with sites drawn from other IS110 families. (c) Of seven published laboratory insertion sites of IS117, three partially match loop 2 and four partially match loop 3 (10–12 of 13 guide positions in the best alignment), whereas none matches loop 1 or the usual loop. By chance, 0.15% of possible insertion points (CT dinucleotides) in control DNA match as closely. The seven sites form two sequence classes and therefore represent just two independent matches."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-sites",
+      "claim": "Genome records show that IS117-family insertion sites often match a predicted upstream loop rather than the loop in the usual position.",
+      "text": "Most long left ends in the IS117 family (303 of 327) encoded one to three predicted loops upstream of the usual target-binding position (Fig. 2a). Any loop that directed an insertion should match the DNA on both sides of the element. Indeed, both flanks matched the same upstream loop at 286 of 496 insertion sites, but in only 1 of 4,960 trials with sites drawn from other IS110 families (Fig. 2a). Such matches recurred in a multi-loop lineage that had been held out from the main analysis. By contrast, in a separate genome search, the loop in the usual position (the donor-adjacent loop) gave the best match only in short left ends that lacked an upstream loop (6 of 10 such left ends, compared with 0 of 334 insertions with longer left ends; Fig. 2b). Upstream loops may thus select many of the insertion sites in this family.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-sites-chart.svg",
+          "alt": "Under drawings of a long left end with two predicted RNA loops and a short left end with only the usual loop, bars show that an upstream loop matches both flanks at 286 of 496 IS117-family sites but 1 of 4,960 control trials, whereas the usual loop matches best in 0 of 287 insertions with long left ends and 6 of 10 short left ends.",
+          "caption": "IS117-family insertion sites often match a predicted RNA loop upstream of the usual target-binding loop. (a) Most long left ends (noncoding regions with at least 250 nucleotides before the donor-binding loop) encode one to three upstream loops. Both DNA flanks matched one upstream loop’s guide sequences (arcs) at 286 of 496 IS117-family sites (58%), compared with 1 of 4,960 control trials with sites drawn from other IS110 families. (b) In a separate genome search, the usual loop matched best in 6 of 10 short left ends lacking upstream loops (60%), but in none of 287 insertions with long left ends."
+        }
+      ],
+      "limitations": "Shared descent may inflate the match rate, because the comparison between families ignores phylogeny. The pattern was weaker in other multi-loop families and one held-out lineage, where only 14 of 62 insertion sites matched a loop.",
+      "protocol": {
+        "data": [
+          {
+            "name": "NCBI",
+            "source": null
+          },
+          {
+            "name": "ENA",
+            "source": null
+          },
+          {
+            "name": "JGI",
+            "source": null
+          }
+        ],
+        "inputs": "Public NCBI, ENA, and JGI records, limited to two loci per recombinase protein, supplied 496 IS117-family sites, 285 insertions with confirmed ends, and 375 sites of other IS110 families. A quarter of the family was held out (470 records, 150 complete copies). The separate search used 7,595 Actinomycetes genomes.",
+        "method": "Custom programs detected loops with a sequence profile (recall about 63%) and located element ends from the donor-binding loop and the CT core, the dinucleotide at the insertion point. A left end was counted as long if at least 250 nucleotides preceded the donor-binding loop. Insertions with confirmed ends were scored over 15 nucleotides (8 of the left flank, the core, and 5 of the right flank), whereas the 496 sites were scored under a different, stricter rule. The separate genome search used another profile, and the held-out records were analyzed blind and then rescored unblinded to count matches.",
+        "outputs": "Number of upstream loops per left end, rate at which each loop position matches both flanks, share of sites that no single loop matches, and extent of the matched sequence.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-copies",
+      "claim": "Genome assemblies show that even elements with identical left ends sometimes occupy sites that match different upstream loops.",
+      "text": "If a left end had only one active loop, the insertion sites of its identical copies would be expected to match that loop alone. This expectation was tested in 12,455 Streptomycetaceae assemblies, where 23 left ends had identical copies at dissimilar sites within the same genome. For 13 of these left ends, the sites instead matched two different upstream loops. In nine of these cases, the entire elements were identical and lay on a single contig longer than 5 Mb. Likewise, in six of seven separately selected pairs of copies with identical left ends, the two copies lay at sites that matched different loops (chance match rate, 1.5–4.5% per site; Fig. 3). An IS117 relative in a draft genome of *Streptomyces acidiscabies*, and another element in a complete *Streptomyces* chromosome, even had copies at sites matching three different loops. A single left end may therefore have more than one target.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-copies-chart.svg",
+          "alt": "Two copies of an element encode the same loops A and B, yet the flanks of one match A and those of the other match B, a pattern found for 13 of 23 Streptomycetaceae left ends (none expected with one active loop) and 6 of 7 selected pairs (chance match rate, 1.5–4.5% per site).",
+          "caption": "IS117 relatives with identical left ends (noncoding regions encoding bridge RNA) sometimes occupy sites matching different upstream loops. Above, host DNA flanking each copy matches a different predicted loop. Below, sites match two loops for 57% of Streptomycetaceae left ends with copies at dissimilar sites and 86% of nonrandomly selected pairs of copies. The chance control shows the highest rate (4.5%) at which these pairs’ loops match other elements’ sites. In a wider count of 53 left ends (not plotted), fewer had sites matching two loops (14) than one loop (21), and 18 were unclear."
+        }
+      ],
+      "limitations": "Elements using one loop could appear to use two if gene conversion made left ends identical after insertion. Only 157 of 6,525 assemblies containing a known multi-loop element had insertions matching two or more loops.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Actinomycete host assemblies",
+            "source": "D1"
+          },
+          {
+            "name": "NCBI, ENA, JGI contigs",
+            "source": null
+          },
+          {
+            "name": "*S. acidiscabies* draft genome",
+            "source": "D3"
+          }
+        ],
+        "inputs": "The two counts used 12,455 Streptomycetaceae assemblies and a wider set of 22,965 genomes. Public NCBI, ENA, and JGI contigs supplied eight pairs of copies, each pair encoding the same recombinase, and seven of these pairs had identical left ends. The draft genome was that of *S. acidiscabies* 84-104.",
+        "method": "Copies were grouped by identical left end, and the site of each copy was scored against each loop. In the exploratory analysis of selected pairs, element ends were set where the two copies diverged, and each site had to match a loop at 13 or more of 15 nucleotides. The chance match rate for each left end came from 174–233 distinct sites of other recombinase clusters.",
+        "outputs": "For each genome set, the number of identical left ends classed as using two loops, using one loop, or unclear. For the selected pairs, the matching loop and score of each copy.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-lab",
+      "claim": "Published laboratory insertion sites of IS117 itself each partially match one of two upstream loops.",
+      "text": "IS117 encodes three predicted upstream loops, numbered 1 to 3 from the outermost. Their guides were compared with seven published sites at which IS117 vectors had inserted in two foreign hosts, *Actinosynnema pretiosum* (with an end-modified element) [5] and *Mycobacterium smegmatis* [6]. In its best alignment, each site matched a loop at 10–12 of the 13 guide positions, whereas only 0.15% of possible insertion points (CT dinucleotides) in control DNA did so (Fig. 4). None of the seven sites matched loop 1 or the donor-adjacent loop, which occupies the usual target-binding position. Instead, four sites matched loop 3 and three matched loop 2 (Figs. 1c, 4), and each host yielded sites of both kinds. The original studies had likewise divided the sites into two sequence classes [5][6], so the seven sites count as just two independent matches. Chance nevertheless remains an unlikely explanation, because each class included a site that matched at 11 or more positions, a level reached by 0.02% of possible insertion points in control DNA (*P* < 10⁻⁶). The two published classes may therefore reflect recognition by two different loops.",
+      "figures": [
+        {
+          "number": 4,
+          "file": "figures/ev-lab-chart.svg",
+          "alt": "Four predicted IS117 RNA loops above two bars show that three of seven laboratory insertion sites partially match loop 2, four match loop 3 and none match loop 1 or the usual (donor-adjacent) loop, whereas only 0.15% of possible insertion points in control DNA match.",
+          "caption": "Seven published IS117 insertion sites from *Actinosynnema pretiosum* and *Mycobacterium smegmatis* each partially match a predicted upstream RNA loop. The diagram shows three loops upstream of the usual target-binding loop, each with two guides (DNA-pairing sequences). Bars compare the percentages of insertion sites (100%) and possible insertion points (CT dinucleotides) in control DNA (0.15%) that match 10–12 of 13 guide positions in the best alignment, which lets one guide shift by a nucleotide. Three sites (43%) match loop 2 and four (57%) match loop 3. The sites form two sequence classes and therefore represent just two independent matches."
+        }
+      ],
+      "limitations": "Sequence matches alone cannot rule out a single loop with relaxed specificity. Four of the seven matches require shifting one guide by a nucleotide, and without shifts the sites match only 7–11 of 13 positions.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Published IS117 insertion sites",
+            "source": "D4"
+          },
+          {
+            "name": "Published cloning primers",
+            "source": null
+          }
+        ],
+        "inputs": "Four of the published IS117 insertion sites came from *A. pretiosum* [5] and three came from *M. smegmatis* [6]. Loop sequences were taken from a genomic IS117 copy that matches the published cloning primers [5]. In control DNA, occurrences of the CT core dinucleotide served as possible insertion points.",
+        "method": "The published sites and the possible insertion points in control DNA were scored against the 13 positions of each loop’s left and right guides, with the left guide allowed to shift by one nucleotide. A search of the two IS117 studies [5][6] and of papers on IS110 RNAs [2][3][4][7][8] did not find natural arrays of target-binding loops with different guides.",
+        "outputs": "For each published site, the matching loop and the number of guide positions matched.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-reads",
+      "claim": "DNA sequencing reads from *Streptomyces coelicolor* and close relatives reveal a few apparent IS117 insertions at sites that match the same two loops.",
+      "text": "A new IS117 insertion creates two junctions with host DNA (Fig. 5a), which are absent from the reference genome but can appear in individual reads. In public DNA sequencing runs from the element’s native host (*S. coelicolor*) and close relatives, a minority of reads showed such junctions at eight sites, five of which matched a loop at 10 or more of 13 guide positions. Both junctions, one at each end of the element, were found at four of these sites. Three of the four matched upstream loop 2 and the other matched loop 3. Because junctions can also appear by chance, potential sites matching these two loops were compared with similar sites predicted for mock elements. Both junctions appeared at 4 of 317 loop-matched sites but at only 1 of 36,734 mock-element sites (Fig. 5b). A second control comprised 944 sites that resemble the flanks of IS117 in the reference genome but not any guide, and none of these had both junctions (Fig. 5b). Loops 2 and 3 thus match apparent insertions in these *Streptomyces* samples as well as laboratory insertions in foreign hosts.",
+      "figures": [
+        {
+          "number": 5,
+          "file": "figures/ev-reads-chart.svg",
+          "alt": "A drawing shows the guides of a predicted RNA loop matching the host DNA on each side of IS117, with a read across each junction, and bars show both junctions at 4 of 317 loop-matched sites (three for loop 2, one for loop 3), against 1 of 36,734 mock-element sites and 0 of 944 sites resembling the reference flanks of IS117.",
+          "caption": "Four apparent IS117 insertions lie at loop-matched sites, which match predicted RNA loop 2 or 3 at 10 or more of 13 guide positions. (a) An insertion, shown for loop 2, creates two junctions with host DNA. (b) In 1,214 *Streptomyces* DNA sequencing runs, reads spanned both junctions at 4 of 317 loop-matched sites (1.3%), three for loop 2 and one for loop 3. Controls are similar sites predicted for mock elements in place of IS117 (1 of 36,734) and sites resembling IS117’s flanks in the reference genome but not any guide (0 of 944)."
+        }
+      ],
+      "limitations": "Sparse junction reads may not reflect real insertions, because junctions also appear at mock-element sites. Two of the four sites with both junctions came from runs selected for junctions, and one resembles an IS117 flank.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Public sequencing runs",
+            "source": "D2"
+          }
+        ],
+        "inputs": "Reads came from 1,214 public DNA sequencing runs of *S. coelicolor* and close relatives. The comparison used 317 sites that match IS117 loop 2 or 3 and 36,734 similar mock-element sites.",
+        "method": "A match to a loop required agreement at 10 or more of its 13 guide positions. For each site, the junction with either end of IS117 was predicted and sought in the reads. The share of sites with both junctions was then compared between IS117 and the mock elements.",
+        "outputs": "Nonreference sites joined to IS117, the loop that matches each, and the numbers of loop-matched and control sites with reads across both junctions.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If Streptomyces IS117 and its relatives use multiple RNA loops to select different insertion sites…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Do some loops target the chromosome, whereas others target plasmids that travel between cells?",
+        "rationale": "A mobile element needs a safe home and a vehicle to new hosts, and separate loops could secure each. The bacterial transposon Tn7 evolved one targeting pathway for a conserved chromosomal site and another for mobile plasmids [9]. Many *Streptomyces* plasmids share a highly conserved DNA motif [10], the kind of target that a single IS117 loop might recognize. Loops specialized for each destination could show that IS117 has converged on the strategy of the more elaborate Tn7."
+      },
+      {
+        "label": "Q2",
+        "question": "Is the multi-loop RNA cut into separate guide RNAs, like a CRISPR array transcript?",
+        "rationale": "Arrays of guide RNAs let one protein reach many targets, and IS117 may reveal how such arrays evolve. TIGR arrays from phages and parasitic bacteria are processed into short guides [11] for proteins such as TasR, which structurally resembles IS110 recombinases. A bacterial IS110 complex holds the target-binding and donor-binding loops in separate recombinase dimers [4], so an IS117 loop might work once detached. Free, active loops could show that IS117 and TIGR systems share guide processing as well as protein structure."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Actinomycete host assemblies",
+      "description": "Public assemblies of *Streptomyces* and other Actinomycetes carrying IS117-family elements with loop arrays",
+      "accessions": [
+        {
+          "label": "GCF_030817355.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030817355.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_006088715.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_006088715.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_016699675.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016699675.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_036178845.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036178845.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_010728725.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_010728725.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_041261225.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041261225.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_963853665.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963853665.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_002943525.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002943525.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_035917675.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_035917675.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_036010325.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036010325.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_022647665.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_022647665.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_029541745.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029541745.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_008704555.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_008704555.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_009796285.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_009796285.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_023221595.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_023221595.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_036108815.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036108815.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000383595.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000383595.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_036226365.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036226365.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_035975855.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_035975855.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_003751945.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003751945.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_041346955.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041346955.1/",
+          "note": null
+        },
+        {
+          "label": "CP090840.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/CP090840.1",
+          "note": null
+        },
+        {
+          "label": "GCF_019977355.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019977355.1/",
+          "note": null
+        },
+        {
+          "label": "NZ_CP109080.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP109080.1",
+          "note": null
+        },
+        {
+          "label": "GCF_006540305.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_006540305.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_036077095.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036077095.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_026339875.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_026339875.1/",
+          "note": null
+        },
+        {
+          "label": "NZ_CP109267.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/NZ_CP109267.1",
+          "note": null
+        },
+        {
+          "label": "GCF_014205015.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014205015.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_005938745.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_005938745.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_026340655.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_026340655.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_001267885.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001267885.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_036227485.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036227485.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_036030735.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036030735.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_001886715.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001886715.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_011761185.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_011761185.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_001701025.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001701025.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_041053105.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041053105.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_030817415.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030817415.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000244955.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000244955.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Public sequencing runs",
+      "description": "1,214 public DNA sequencing runs of *Streptomyces coelicolor* and close relatives",
+      "accessions": [],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "*S. acidiscabies* draft genome",
+      "description": "Draft genome assembly of *Streptomyces acidiscabies* 84-104 carrying six copies of an IS117 relative",
+      "accessions": [],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Published IS117 insertion sites",
+      "description": "Laboratory insertion sites of IS117 vectors in *Actinosynnema pretiosum* and *Mycobacterium smegmatis*",
+      "accessions": [],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Siguier et al. 2015, Microbiology Spectrum. “Everyman's Guide to Bacterial Insertion Sequences.” This review surveyed over 4000 prokaryotic insertion sequences, their organization, limited transposition mechanisms, and genomic impact, and described the individual IS families in detail.",
+      "authors": "Siguier et al.",
+      "year": 2015,
+      "venue": "Microbiology Spectrum",
+      "title": "Everyman's Guide to Bacterial Insertion Sequences.",
+      "finding": "This review surveyed over 4000 prokaryotic insertion sequences, their organization, limited transposition mechanisms, and genomic impact, and described the individual IS families in detail.",
+      "doi": "10.1128/microbiolspec.mdna3-0030-2014",
+      "url": "https://doi.org/10.1128/microbiolspec.mdna3-0030-2014"
+    },
+    {
+      "number": 2,
+      "citation": "Durrant et al. 2024, Nature. “Bridge RNAs direct programmable recombination of target and donor DNA.” Showed the IS621 bridge RNA has one target-binding and one donor-binding internal loop, each reprogrammable, while predicted bridge RNAs of many IS1111 orthologs place potential donor-binding nucleotides in multi-loop structures.",
+      "authors": "Durrant et al.",
+      "year": 2024,
+      "venue": "Nature",
+      "title": "Bridge RNAs direct programmable recombination of target and donor DNA.",
+      "finding": "Showed the IS621 bridge RNA has one target-binding and one donor-binding internal loop, each reprogrammable, while predicted bridge RNAs of many IS1111 orthologs place potential donor-binding nucleotides in multi-loop structures.",
+      "doi": "10.1038/s41586-024-07552-4",
+      "url": "https://doi.org/10.1038/s41586-024-07552-4"
+    },
+    {
+      "number": 3,
+      "citation": "Siddiquee et al. 2024, Nature Communications. “A programmable seekRNA guides target selection by IS1111 and IS110 type insertion sequences.” The study showed an NCR-derived seekRNA directs target choice in IS1111/IS110 elements, yet some IS carried two long NCRs and IS621 showed no clear consensus target across 920 insertions.",
+      "authors": "Siddiquee et al.",
+      "year": 2024,
+      "venue": "Nature Communications",
+      "title": "A programmable seekRNA guides target selection by IS1111 and IS110 type insertion sequences.",
+      "finding": "The study showed an NCR-derived seekRNA directs target choice in IS1111/IS110 elements, yet some IS carried two long NCRs and IS621 showed no clear consensus target across 920 insertions.",
+      "doi": "10.1038/s41467-024-49474-9",
+      "url": "https://doi.org/10.1038/s41467-024-49474-9"
+    },
+    {
+      "number": 4,
+      "citation": "Hiraizumi et al. 2024, Nature. “Structural mechanism of bridge RNA-guided recombination.” Cryo-EM of IS621 synaptic complexes resolved the target-binding loop’s stem, left and right target guides, and stem loop, and suggested target and donor loops come from different bridge RNAs.",
+      "authors": "Hiraizumi et al.",
+      "year": 2024,
+      "venue": "Nature",
+      "title": "Structural mechanism of bridge RNA-guided recombination.",
+      "finding": "Cryo-EM of IS621 synaptic complexes resolved the target-binding loop’s stem, left and right target guides, and stem loop, and suggested target and donor loops come from different bridge RNAs.",
+      "doi": "10.1038/s41586-024-07570-2",
+      "url": "https://doi.org/10.1038/s41586-024-07570-2"
+    },
+    {
+      "number": 5,
+      "citation": "Goh et al. 2007, BMC Biotechnology. “An integrative expression vector for *Actinosynnema pretiosum*.” End-modified *Streptomyces coelicolor* IS117 vectors integrated at four *Actinosynnema pretiosum* chromosomal sites, mostly one, with flanking consensus sequences falling into two groups by AG or TAG crossover.",
+      "authors": "Goh et al.",
+      "year": 2007,
+      "venue": "BMC Biotechnology",
+      "title": "An integrative expression vector for *Actinosynnema pretiosum*.",
+      "finding": "End-modified *Streptomyces coelicolor* IS117 vectors integrated at four *Actinosynnema pretiosum* chromosomal sites, mostly one, with flanking consensus sequences falling into two groups by AG or TAG crossover.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2194683/"
+    },
+    {
+      "number": 6,
+      "citation": "Bhatt & Kieser 1999, Microbiology. “Transposition of IS117 of Streptomyces coelicolor A3(2) in Mycobacterium smegmatis.” Comparing *Mycobacterium smegmatis* and *Streptomyces lividans* IS117 target sites, the study found only ‘AG’ conserved, but splitting sites into two groups yielded consensuses GtcAAGg and gCCGATAGg.",
+      "authors": "Bhatt & Kieser",
+      "year": 1999,
+      "venue": "Microbiology",
+      "title": "Transposition of IS117 of Streptomyces coelicolor A3(2) in Mycobacterium smegmatis.",
+      "finding": "Comparing *Mycobacterium smegmatis* and *Streptomyces lividans* IS117 target sites, the study found only ‘AG’ conserved, but splitting sites into two groups yielded consensuses GtcAAGg and gCCGATAGg.",
+      "doi": "10.1099/13500872-145-5-1201",
+      "url": "https://doi.org/10.1099/13500872-145-5-1201"
+    },
+    {
+      "number": 7,
+      "citation": "Perry et al. 2025, Science. “Megabase-scale human genome rearrangement with programmable bridge recombinases.” Engineered the ISCro4 bridge recombinase and its bridge RNA for human genome insertion, inversion, and excision, reaching 20% insertion efficiency and megabase-scale rearrangements.",
+      "authors": "Perry et al.",
+      "year": 2025,
+      "venue": "Science",
+      "title": "Megabase-scale human genome rearrangement with programmable bridge recombinases.",
+      "finding": "Engineered the ISCro4 bridge recombinase and its bridge RNA for human genome insertion, inversion, and excision, reaching 20% insertion efficiency and megabase-scale rearrangements.",
+      "doi": "10.1126/science.adz0276",
+      "url": "https://doi.org/10.1126/science.adz0276"
+    },
+    {
+      "number": 8,
+      "citation": "Hu et al. 2026, bioRxiv. “Canonically minimal RNA-guided insertion sequences expand into large elements that disseminate antimicrobial resistance.” Junction mapping and comparative genomics showed IS110 elements expanding to about 100 kb with resistance cargo, with boundary configurations indicating flexible bridge RNA–DNA recognition.",
+      "authors": "Hu et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "title": "Canonically minimal RNA-guided insertion sequences expand into large elements that disseminate antimicrobial resistance.",
+      "finding": "Junction mapping and comparative genomics showed IS110 elements expanding to about 100 kb with resistance cargo, with boundary configurations indicating flexible bridge RNA–DNA recognition.",
+      "doi": "10.64898/2026.08.14.744561",
+      "url": "https://doi.org/10.64898/2026.08.14.744561"
+    },
+    {
+      "number": 9,
+      "citation": "Hsieh and Peters 2024, Annual Review of Biochemistry. “Natural and Engineered Guide RNA–Directed Transposition with CRISPR-Associated Tn7-Like Transposons.” A review described how Tn7 and CRISPR-associated Tn7-like elements evolved one pathway that recognizes a conserved chromosomal site and another that targets mobile plasmids.",
+      "authors": "Hsieh and Peters",
+      "year": 2024,
+      "venue": "Annual Review of Biochemistry",
+      "title": "Natural and Engineered Guide RNA–Directed Transposition with CRISPR-Associated Tn7-Like Transposons.",
+      "finding": "A review described how Tn7 and CRISPR-associated Tn7-like elements evolved one pathway that recognizes a conserved chromosomal site and another that targets mobile plasmids.",
+      "doi": "10.1146/annurev-biochem-030122-041908",
+      "url": "https://doi.org/10.1146/annurev-biochem-030122-041908"
+    },
+    {
+      "number": 10,
+      "citation": "Thoma et al. 2014, Frontiers in Microbiology. “The stability region of the Streptomyces lividans plasmid pIJ101 encodes a DNA-binding protein recognizing a highly conserved short palindromic sequence motif.” A palindromic DNA sequence, bound by a protein of the conjugative plasmid pIJ101, was highly conserved in many *Streptomyces* plasmids.",
+      "authors": "Thoma et al.",
+      "year": 2014,
+      "venue": "Frontiers in Microbiology",
+      "title": "The stability region of the Streptomyces lividans plasmid pIJ101 encodes a DNA-binding protein recognizing a highly conserved short palindromic sequence motif.",
+      "finding": "A palindromic DNA sequence, bound by a protein of the conjugative plasmid pIJ101, was highly conserved in many *Streptomyces* plasmids.",
+      "doi": "10.3389/fmicb.2014.00499",
+      "url": "https://doi.org/10.3389/fmicb.2014.00499"
+    },
+    {
+      "number": 11,
+      "citation": "Faure et al. 2025, Science. “TIGR-Tas: A family of modular RNA-guided DNA-targeting systems in prokaryotes and their viruses.” Tandem interspaced guide RNA (TIGR) arrays from phages and parasitic bacteria were processed into 36-nucleotide guides, and the associated protein TasR structurally resembled IS110 transposases.",
+      "authors": "Faure et al.",
+      "year": 2025,
+      "venue": "Science",
+      "title": "TIGR-Tas: A family of modular RNA-guided DNA-targeting systems in prokaryotes and their viruses.",
+      "finding": "Tandem interspaced guide RNA (TIGR) arrays from phages and parasitic bacteria were processed into 36-nucleotide guides, and the associated protein TasR structurally resembled IS110 transposases.",
+      "doi": "10.1126/science.adv9789",
+      "url": "https://doi.org/10.1126/science.adv9789"
+    }
+  ],
+  "acknowledgments": [
+    "For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community."
+  ],
+  "disclosure": null
+}

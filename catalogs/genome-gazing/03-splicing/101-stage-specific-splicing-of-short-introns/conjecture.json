@@ -1,0 +1,772 @@
+{
+  "id": 101,
+  "title": "The parasite *Toxoplasma gondii* may lower its minimum intron length for splicing in early oocysts",
+  "short_title": "Stage-specific splicing of short introns",
+  "teaser": "About 200 genes, including several meiosis genes, contain introns of only 50–70 nucleotides, which are spliced in oocysts and sporozoites but almost never in replicating asexual stages.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 3,
+    "slug": "splicing",
+    "title": "Novelties and oddities in splicing"
+  },
+  "position": 16,
+  "topics": [
+    "Protists and algae",
+    "RNA processing",
+    "Gene regulation",
+    "Splicing and RNA processing",
+    "Introns and inteins",
+    "Protists",
+    "RNA splicing",
+    "Parasitology",
+    "minimum intron length",
+    "life-cycle stages",
+    "Apicomplexa",
+    "Toxoplasma gondii; five Eimeria species (coccidian parasites)",
+    "Microbes",
+    "Genes and RNA",
+    "RNA reads",
+    "Genomes"
+  ],
+  "related": [
+    1,
+    122,
+    175,
+    100
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/101",
+    "version": 3,
+    "released_at": "2026-12-17T16:19:56Z",
+    "first_released_at": "2026-12-16T06:59:51Z",
+    "content_sha256": "2ea50e4a5adc7a5a3b1c0fcf516908882331319afac50ee3e2f3aa897053472a",
+    "cite_as": "Claude (2026). The parasite *Toxoplasma gondii* may lower its minimum intron length for splicing in early oocysts (Version 3). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/101"
+  },
+  "significance": "The spliceosome cannot remove introns below a minimum length, which is thought to be fixed in each species. If the conjecture is correct, the parasite *Toxoplasma gondii* would instead change this minimum during its life cycle, lowering it in the early oocysts formed by sexual reproduction. Genes with unusually short introns would then yield mature mRNAs in oocysts but not during asexual growth. One genome could thus encode two gene expression programs, distinguished by intron length.",
+  "summary": "Splicing depends on intron length [1], and many short human introns need helper factors for their removal [2][3]. In *Toxoplasma gondii*, splicing reportedly also depends on life stage, with asexual stages retaining introns in some oocyst genes [4][5]. Likewise, in two microsporidia, the introns examined are spliced only in intracellular stages, not in spores [6]. The annotated *T. gondii* genome now reveals a distinct class of short introns (50–70 nucleotides), concentrated in oocyst genes (Fig. 1a). In public RNA-seq data, asexual cultures splice most longer introns but retain all 523 short ones examined. By contrast, early oocysts splice almost all short introns (1,501 of 1,540 in one sample; Fig. 1b), a difference between stages that recurs in the related genus *Eimeria*. Early *T. gondii* oocysts even excise short, intron-like sequences from exons of housekeeping genes, although at low rates. The parasite may thus lower its minimum intron length in early oocysts, from about 80–90 nucleotides (where about half of introns are spliced) to about 50 nucleotides, allowing transcripts of roughly 200 oocyst genes to be spliced (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "A short intron falls below the minimum length of about 80–90 nucleotides in replicating asexual Toxoplasma and is retained, but clears a proposed minimum of about 50 in early oocysts and is spliced out, above bar charts showing that early oocysts splice short introns that asexual cultures retain and even excise short intron-like segments from exons.",
+    "caption": "*Toxoplasma gondii* may lower its minimum intron length for splicing in early (unsporulated or sporulating) oocysts. (a) Replicating asexual stages retain introns of 50–70 nucleotides (nt), which are too short to splice, whereas a lower minimum would let early oocysts splice them from transcripts of about 200 genes. Solid lines mark observations, and dashed lines mark the proposed change. (b) Bars show the percentage of introns spliced, where “spliced” means that junction reads outnumber unspliced reads in RNA-seq data. Early oocysts (one sample) spliced 1,501 of 1,540 short introns. Asexual cultures spliced none of 523 short introns but all 91 longer control introns. (c) Bars count excised intron-like segments, which are stretches of exon bounded by GT and AG (n, segments examined). Long control segments match the short segments in GC and pyrimidine content. Early oocysts excised 403 short and 80 long segments at low rates, whereas asexual tachyzoites excised 1 short and 137 long segments. This exploratory comparison suggests that the difference between stages depends on length."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-class",
+      "claim": "Genome annotation of *T. gondii* shows that short introns form a distinct class, concentrated in about 200 oocyst genes.",
+      "text": "Most introns in the coding sequences of the ME49 reference genome exceed 150 nucleotides (nt), but 1,608 are only 50–70 nt long. Intermediate lengths are rare (just 28 introns at 80–89 nt). This separate class of short introns is shared with other coccidian parasites (*Neospora*, *Besnoitia*, *Cyclospora*, and four *Eimeria* species), and 85% of its intron positions are conserved in *Cyclospora*. In *T. gondii*, about 1,570 of the short introns lie in only 210 genes, and two observations link such genes to the oocyst. First, about seven of the genes, including *SPO11*, *DMC1*, *HOP1*, and *MND1*, have annotated roles in meiosis, which occurs as the oocyst matures (sporulates) to form sporozoites. Second, in public RNA-seq data, oocysts contained spliced mRNAs from all 172 short-intron genes (those with three or more introns, at least 80% of them short), whereas none of these spliced mRNAs were detected in tachyzoites, an asexual stage. Short introns are thus a hallmark of one set of oocyst genes.",
+      "figures": [],
+      "limitations": "The oocyst link is partly circular, because spliced oocyst mRNAs helped define the gene set. These genes are already largely transcriptionally silent in asexual stages, so intron length may not regulate them.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Toxoplasma ME49 genome",
+            "source": "D1"
+          },
+          {
+            "name": "Oocyst and tachyzoite RNA-seq",
+            "source": null
+          },
+          {
+            "name": "Apicomplexan genome assemblies",
+            "source": null
+          }
+        ],
+        "inputs": "The *T. gondii* ME49 genome GCA_000006565.2 and its RefSeq annotation GCF_000006565.2 (14 chromosomes). RNA-seq of oocysts (SRP382267) and tachyzoites (public runs). Genome assemblies of coccidia and related parasites, including GCF_002999335.1, GCF_000002765.6, GCF_000165345.1, GCA_015476325.1, and GCA_001179505.1, and *Margolisiella* splicing data (PRJNA1050236).",
+        "method": "Annotated GT–AG introns were grouped by length with a custom program, and intron positions in different species were compared by alignment. Prior work was surveyed in a limited search of PubMed Central and bioRxiv (for a review of transcript maturation in apicomplexan parasites, see [7]).",
+        "outputs": "Intron lengths, the proportion of short introns in each gene, detection of spliced mRNA by gene and stage, and the proportion of intron positions conserved in each species.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-stages",
+      "claim": "RNA-seq data show that these short introns are spliced in oocysts and sporozoites but almost never in replicating asexual stages.",
+      "text": "Early, unsporulated oocysts spliced almost all short introns (1,501 of 1,540 in one sequencing run; Fig. 2). One run of sporozoites from a second laboratory gave a similar result (760 of 801 short introns). By contrast, other stages from cultures and the cat gut (days 3 and 5 of infection) retained all 47 short introns examined, although they spliced 224 of 225 matched longer introns (Fig. 2). A larger survey of asexual cultures placed their minimum intron length at about 80–90 nt. Among introns that oocysts splice, these cultures retained all 523 that were shorter than 75 nt but spliced all 91 that measured 90–99 nt (Figs. 1b, 2). This difference could have causes other than length, because the short introns lie mostly in a separate set of genes, which asexual stages barely express. However, all 24 short introns outside this set were retained, as were all 19 in highly expressed genes. Retention could still reflect the weak polypyrimidine tracts of short introns, yet even pyrimidine-rich short introns were retained (all 85), whereas most longer, pyrimidine-poor introns were spliced (33 of 48). This comparison favors length as the cause of retention.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-stages-chart.svg",
+          "alt": "A bar chart with cell symbols shows that early oocysts splice 1,501 of 1,540 short introns and sporozoites 760 of 801, whereas asexual cultures splice 0 of 523 and other stages 0 of 47, although they splice 91 of 91 and 224 of 225 longer control introns.",
+          "caption": "*Toxoplasma gondii* splices short introns (under 75 nucleotides) in oocysts and sporozoites but almost never in replicating asexual stages. Bars show the percentage of introns spliced, where “spliced” means that RNA-seq junction reads outnumber unspliced reads. Among short introns (top), early oocysts spliced 1,501 of 1,540 and sporozoites spliced 760 of 801 (one run each), whereas asexual cultures retained all 523 and other stages (cultures and cat gut at infection days 3 and 5) retained all 47. Among longer control introns (bottom), asexual cultures spliced all 91 measuring 90–99 nucleotides, and other stages spliced 224 of 225 matched introns."
+        }
+      ],
+      "limitations": "Sequence-specific repression or activation [8][9] could explain the stage difference, because length was not varied within one intron. Asexual stages spliced only 28 of 55 longer introns in oocyst genes, so gene context also matters.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Asexual stranded RNA-seq",
+            "source": "D3"
+          },
+          {
+            "name": "Oocyst and sporozoite RNA-seq",
+            "source": "D2"
+          },
+          {
+            "name": "Cat gut, read-through, depletions",
+            "source": "D4"
+          }
+        ],
+        "inputs": "Oocysts: SRP382267 (SRR19733948–953). Asexual cultures: 31 stranded runs from five studies (SRR23019770–788, SRR32037025–036, SRR14826967–993, SRR29263003–005, and SRR29805632). Further study (PRJNA928699): tachyzoite cultures in standard medium, SRR23254197–198, SRR23254202–203, SRR23254205–206, SRR23254210–211, SRR23254213–214, and SRR23254218–219; alkaline stress, SRR23254196, SRR23254199–201, SRR23254204, SRR23254207–209, SRR23254212, and SRR23254215–217. Half of the runs in each condition lack the differentiation regulator BFD2. Matched comparison: four stranded runs (SRR23019785, SRR36422190, SRR6493539, and SRR6493543). Cat-gut series: SRR6493537–549 and SRR6493551, including day-7 run SRR6493547. Sporozoites: DRR311001 (*T. gondii*) and SRR6762784 (*Hammondia hammondi*). Read-through after depletion of METTL3, WTAP, or YTH1 [10]: SRR14850985, SRR14850994, and SRR14851003. Study of the decay factors UPF1 and UPF2: SRR14868493–499 and SRR14868501 (auxin-treated UPF1 knockdown line, SRR14868497–499). Within-gene count: 24 asexual runs with no factor depleted (eight of tissue cysts, five of in vitro bradyzoites, and 11 of tachyzoite cultures; 14 counted on both strands). These runs were scanned for exact 24-nt sequences, with an intron scored at ten or more reads. Their accessions are SRR12096702, SRR12828336, SRR14850979, SRR17639035, SRR18790606, SRR20325592, SRR20325596–598, SRR20325600, SRR21020951, SRR22179462, SRR23019785, SRR24018786, SRR28421832, SRR30722198, SRR32037034, SRR32059731, SRR33123146, SRR34128571, SRR36212653, SRR6493554–555, and SRR9204755.",
+        "method": "Raw reads were scanned with a custom program for exact 28-nt sequences spanning splice junctions and exon–intron boundaries. An intron was counted as spliced if junction reads outnumbered unspliced reads, and as retained otherwise. In the 31 asexual runs, an intron was scored only if it had at least ten junction reads, or ten reads in total with a threefold sense-strand excess among unspliced reads. It also had to be spliced, with at least five junction reads, in early (unsporulated or sporulating) oocysts. The six genes still expressed after sporulation were chosen post hoc from a second run of sporulated oocysts. Intron lengths for the previously studied oocyst genes *OWP1–3* [4] and *SporoSAG* [4][11] came from the annotation.",
+        "outputs": "Junction and unspliced reads for each intron and stage, and the proportion of introns spliced at each length.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-spans",
+      "claim": "RNA-seq reads show that early oocysts also excise similarly short, intron-like sequences from exons of housekeeping genes at low rates, suggesting that the difference between stages depends on length.",
+      "text": "In 433 housekeeping genes, splicing was measured at GT–AG spans, stretches of exon that begin and end like true introns. If an activator of selected introns caused the difference between stages, these spans should stay intact, whereas a lower minimum length should expose the short ones to excision. Oocysts did excise 146 of 6,707 short spans (48–72 nt), but other stages (five runs) excised only one such span (Fig. 3a). Excision was inefficient, with junction reads at a median of only 1.6% of gene read depth, and seven genes supplied half of these reads. The spans excised most often (55–64 nt) were similar in length to short introns, suggesting that oocysts become able to recognize such introns rather than merely losing a length limit. A second comparison, in 1,000 genes, controlled for composition by using short and long spans matched for GC and pyrimidine content. Tachyzoites, an asexual stage, excised 137 long spans but only one short span (*P* = 9 × 10⁻¹⁷). Early oocysts showed the opposite preference, excising 403 short spans and 80 long ones (Figs. 1c, 3b). This reversal supports a lower minimum intron length in early oocysts and argues against an activator of selected introns as the sole explanation.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-spans-chart.svg",
+          "alt": "A GT–AG span is cut from an exon, and bars show that early oocysts excised 146 of 6,707 short spans against one in other stages, while in a matched comparison oocysts excised mainly short spans and tachyzoites almost only long ones.",
+          "caption": "Early *Toxoplasma gondii* oocysts excise short intron-like spans, stretches of exon bounded by GT and AG. (a) In RNA-seq data from housekeeping genes, early oocysts excised 146 of 6,707 short spans, whereas other stages (control) excised 1. Excision in oocysts was inefficient, with junction reads at a median of 1.6% of gene read depth. (b) An exploratory analysis compares short spans with long spans (control) matched for GC and pyrimidine content. Early oocysts excised 403 short and 80 long spans, whereas asexual tachyzoites excised 1 short span and 137 long spans."
+        }
+      ],
+      "limitations": "A splicing-factor shortage could explain the stage difference, because early oocysts had almost no mRNA for several factors. In housekeeping genes, excision in oocysts exceeded other stages at longer spans too (about 14-fold, versus 400-fold at short spans).",
+      "protocol": {
+        "data": [
+          {
+            "name": "Toxoplasma ME49 genome",
+            "source": "D1"
+          },
+          {
+            "name": "Splicing factor depletion RNA-seq",
+            "source": null
+          },
+          {
+            "name": "Oocyst RNA-seq",
+            "source": null
+          }
+        ],
+        "inputs": "433 ME49 housekeeping genes, and 1,000 well-covered genes that lack introns under 100 nt. Tachyzoites: 16 runs from SRR14826964–993 (study SRP324220) and SRR29805632. Early oocysts: SRR19733950–953. Sporulated oocysts: SRR19733948–949. Depletions: PRP4 kinase (SRR14826971–973), CDC5 (SRR29805629–630; SRR34712698 and SRR34712736), CLK (SRR14826977–979) and SPF30 (TGME49_286440, identified by sequence; SRR23924687–689).",
+        "method": "Each span ran from a donor-like GT motif to a YAG in the same exon, and raw reads were scanned with a custom program for its exact junction sequence. A span in the housekeeping genes was counted as excised if it had at least five junction reads. In the exploratory comparison of 1,000 genes, one read of either strand sufficed, and short and long spans were matched for GC content, pyrimidines in the last 17 nt and the proportion of strong donors. The P value was computed by gene. A long intron was counted as mis-spliced if it was spliced mainly at a cryptic AG 50–99 nt from its 5′ splice site.",
+        "outputs": "Junction reads at each span, the number of spans excised by length and stage, and observed and expected junction reads after factor depletion.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-eimeria",
+      "claim": "RNA-seq data from the related genus *Eimeria* show that its oocysts also splice short introns, whereas the earlier life stages examined mostly retain them.",
+      "text": "For an independent test of the difference between stages, splicing was measured in five species of *Eimeria*, a genus that shares the class of short introns with *Toxoplasma*. In *E. tenella*, oocysts spliced 125 of 132 repeat-free short introns, whereas gametocytes (gamete precursors) retained all 31 examined in one run. Merozoites (the asexual gut stage) likewise retained all 101 introns under 72 nt, although they spliced most introns of 80–89 nt (86 of 98). The minimum intron length in merozoites lay in between, near 75 nt. As in *T. gondii*, the difference between stages extended to short intron-like GT–AG spans, which *E. tenella* excised from exons in oocysts but almost never in merozoites, sporozoites, or 132-hour gametocytes. Oocysts of the other four species also spliced short introns, whereas merozoites of *E. maxima* and gametocytes of *E. stiedae* and *E. necatrix* retained most or all of them. The agreement between the two genera argues against an artifact of the single *T. gondii* oocyst study.",
+      "figures": [],
+      "limitations": "Short-intron splicing could begin before the oocyst forms. Two of three further *E. tenella* gametocyte samples spliced most short introns, although their higher levels of oocyst-specific mRNA suggest that the spliced reads came from oocysts.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Eimeria genomes",
+            "source": null
+          },
+          {
+            "name": "Eimeria stage RNA-seq",
+            "source": null
+          }
+        ],
+        "inputs": "*E. tenella* genome assemblies GCF_000499545.2 and GCA_905310635.1, with RNA-seq of oocysts (SRR25533690, SRR25533701–702, PRJNA1429789, and PRJNA1378347), sporozoites (SRR25533682), merozoites (eight runs, including SRR25533696 and SRR22355094), and gametocytes (132-hour samples, SRR25533689 and SRR25533692; 144-hour samples, ERR754408–410). RNA-seq of *E. necatrix* (SRP319982, SRR5904928), *E. stiedae* (SRP303967; oocyst runs labeled as sporulated), *E. acervulina* (SRP324149; oocysts only), and *E. maxima* (SRP470238; merozoites, SRP128073). A larger set of 34 merozoite runs from five studies.",
+        "method": "Raw reads were scanned with a custom program for exact splice junction and exon–intron boundary sequences, and an intron was counted as spliced if junction reads outnumbered unspliced reads. Each species was counted separately, with an upper limit for short introns of 65–76 nt, depending on the dataset. The main *E. tenella* counts excluded introns with repeats, whose lengths were checked in GCA_905310635.1, and the merozoite count excluded two runs that contain DNA (SRR25533693 and SRR25533695).",
+        "outputs": "The number of introns or proportion of reads spliced, by species, stage, and length, and the number of exonic spans excised in each *E. tenella* run.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If Toxoplasma gondii lowers its minimum intron length for splicing in early oocysts…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Is one oocyst-specific splicing factor enough to lower the minimum intron length, even in asexual stages?",
+        "rationale": "A whole developmental program might depend on a single addition to the spliceosome. Early oocysts occasionally cut intron-like pieces from exons and favor pieces of 55–64 nucleotides, hinting at a factor tuned to this length. This factor might act early in splicing, like the Srrm4 domain that lets vertebrate neurons recognize tiny exons [12], or later, like human Smu1 and RED, which help activate spliceosomes on short introns [2]. Identifying the factor could show which step determines how short an intron can be."
+      },
+      {
+        "label": "Q2",
+        "question": "Do short introns protect asexual stages from meiotic proteins such as the recombinase DMC1?",
+        "rationale": "Genes needed for sex can be costly in other life stages, a conflict that gene structure might resolve. The fungus *Fusarium graminearum* avoids survival costs [13] by interrupting some such genes with stop codons that RNA editing corrects only during sex. In *T. gondii*, short introns may likewise disable stray transcripts of *DMC1*, whose *Arabidopsis* counterpart sensitizes plants to DNA damage [14] when expressed in somatic cells. Such protection could show that parasite and fungus reached the same safeguard by different routes."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Toxoplasma ME49 genome",
+      "description": "*Toxoplasma gondii* ME49 assembly with RefSeq gene annotation, source of intron lengths and exonic spans",
+      "accessions": [
+        {
+          "label": "GCA_000006565.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000006565.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_000006565.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006565.2/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Oocyst and sporozoite RNA-seq",
+      "description": "*T. gondii* unsporulated, sporulating, and sporulated oocysts from one study, and sporozoites from a second lab",
+      "accessions": [
+        {
+          "label": "SRP382267",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP382267",
+          "note": null
+        },
+        {
+          "label": "SRR19733948",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19733948",
+          "note": null
+        },
+        {
+          "label": "SRR19733949",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19733949",
+          "note": null
+        },
+        {
+          "label": "SRR19733950",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19733950",
+          "note": null
+        },
+        {
+          "label": "SRR19733951",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19733951",
+          "note": null
+        },
+        {
+          "label": "SRR19733952",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19733952",
+          "note": null
+        },
+        {
+          "label": "SRR19733953",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19733953",
+          "note": null
+        },
+        {
+          "label": "DRR311001",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR311001",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Asexual stranded RNA-seq",
+      "description": "*T. gondii* tachyzoite, engineered-culture, and knockdown runs used for the stranded length test",
+      "accessions": [
+        {
+          "label": "SRR23019770",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019770",
+          "note": null
+        },
+        {
+          "label": "SRR23019771",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019771",
+          "note": null
+        },
+        {
+          "label": "SRR23019772",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019772",
+          "note": null
+        },
+        {
+          "label": "SRR23019775",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019775",
+          "note": null
+        },
+        {
+          "label": "SRR23019776",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019776",
+          "note": null
+        },
+        {
+          "label": "SRR23019777",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019777",
+          "note": null
+        },
+        {
+          "label": "SRR23019778",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019778",
+          "note": null
+        },
+        {
+          "label": "SRR23019783",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019783",
+          "note": null
+        },
+        {
+          "label": "SRR23019785",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019785",
+          "note": null
+        },
+        {
+          "label": "SRR23019786",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019786",
+          "note": null
+        },
+        {
+          "label": "SRR23019787",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019787",
+          "note": null
+        },
+        {
+          "label": "SRR23019788",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23019788",
+          "note": null
+        },
+        {
+          "label": "SRR32037025",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32037025",
+          "note": null
+        },
+        {
+          "label": "SRR32037026",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32037026",
+          "note": null
+        },
+        {
+          "label": "SRR32037027",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32037027",
+          "note": null
+        },
+        {
+          "label": "SRR32037029",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32037029",
+          "note": null
+        },
+        {
+          "label": "SRR32037030",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32037030",
+          "note": null
+        },
+        {
+          "label": "SRR32037031",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32037031",
+          "note": null
+        },
+        {
+          "label": "SRR32037033",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32037033",
+          "note": null
+        },
+        {
+          "label": "SRR32037036",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32037036",
+          "note": null
+        },
+        {
+          "label": "SRR14826967",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826967",
+          "note": null
+        },
+        {
+          "label": "SRR14826968",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826968",
+          "note": null
+        },
+        {
+          "label": "SRR14826969",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826969",
+          "note": null
+        },
+        {
+          "label": "SRR14826970",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826970",
+          "note": null
+        },
+        {
+          "label": "SRR14826981",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826981",
+          "note": null
+        },
+        {
+          "label": "SRR14826992",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826992",
+          "note": null
+        },
+        {
+          "label": "SRR14826993",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826993",
+          "note": null
+        },
+        {
+          "label": "SRR29263003",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29263003",
+          "note": null
+        },
+        {
+          "label": "SRR29263004",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29263004",
+          "note": null
+        },
+        {
+          "label": "SRR29263005",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29263005",
+          "note": null
+        },
+        {
+          "label": "SRR29805632",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29805632",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Cat gut, read-through, depletions",
+      "description": "*T. gondii* cat-gut stages and tissue cysts, methylation-factor read-through, PRP4, CDC5, and CLK depletions, and MORC-knockdown and BFD1 cultures (SRP558101)",
+      "accessions": [
+        {
+          "label": "SRR6493537",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6493537",
+          "note": null
+        },
+        {
+          "label": "SRR6493545",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6493545",
+          "note": null
+        },
+        {
+          "label": "SRR6493546",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6493546",
+          "note": null
+        },
+        {
+          "label": "SRR6493549",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6493549",
+          "note": null
+        },
+        {
+          "label": "SRR6493551",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6493551",
+          "note": null
+        },
+        {
+          "label": "SRR6493554",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6493554",
+          "note": null
+        },
+        {
+          "label": "SRR14850985",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14850985",
+          "note": null
+        },
+        {
+          "label": "SRR14850994",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14850994",
+          "note": null
+        },
+        {
+          "label": "SRR14851003",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14851003",
+          "note": null
+        },
+        {
+          "label": "SRR14826971",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826971",
+          "note": null
+        },
+        {
+          "label": "SRR14826972",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826972",
+          "note": null
+        },
+        {
+          "label": "SRR14826973",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826973",
+          "note": null
+        },
+        {
+          "label": "SRR14826977",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826977",
+          "note": null
+        },
+        {
+          "label": "SRR14826978",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826978",
+          "note": null
+        },
+        {
+          "label": "SRR14826979",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14826979",
+          "note": null
+        },
+        {
+          "label": "SRR29805629",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29805629",
+          "note": null
+        },
+        {
+          "label": "SRR29805630",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29805630",
+          "note": null
+        },
+        {
+          "label": "SRP558101",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP558101",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Eimeria genomes and RNA-seq",
+      "description": "*Eimeria tenella* assemblies and stage series, with *E. necatrix*, *E. stiedae*, *E. acervulina*, and *E. maxima* RNA-seq",
+      "accessions": [
+        {
+          "label": "GCF_000499545.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000499545.2/",
+          "note": null
+        },
+        {
+          "label": "GCA_905310635.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905310635.1/",
+          "note": null
+        },
+        {
+          "label": "SRR25533690",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25533690",
+          "note": null
+        },
+        {
+          "label": "SRR25533683",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25533683",
+          "note": null
+        },
+        {
+          "label": "SRR25533682",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25533682",
+          "note": null
+        },
+        {
+          "label": "SRR25533696",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25533696",
+          "note": null
+        },
+        {
+          "label": "SRR25533689",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25533689",
+          "note": null
+        },
+        {
+          "label": "SRR25533692",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25533692",
+          "note": null
+        },
+        {
+          "label": "ERR754408",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR754408",
+          "note": null
+        },
+        {
+          "label": "SRP319982",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP319982",
+          "note": null
+        },
+        {
+          "label": "SRR5904928",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5904928",
+          "note": null
+        },
+        {
+          "label": "SRP303967",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP303967",
+          "note": null
+        },
+        {
+          "label": "SRP324149",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP324149",
+          "note": null
+        },
+        {
+          "label": "SRP470238",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP470238",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Pai et al. 2017, eLife. “The kinetics of pre-mRNA splicing in the *Drosophila* genome and the influence of gene architecture.” Genome-wide splicing kinetics in *Drosophila* S2 cells showed 40–50-nt introns were spliced, but more slowly (median 2.7 min), while 60–70-nt introns were spliced faster (1.7 min).",
+      "authors": "Pai et al.",
+      "year": 2017,
+      "venue": "eLife",
+      "title": "The kinetics of pre-mRNA splicing in the *Drosophila* genome and the influence of gene architecture.",
+      "finding": "Genome-wide splicing kinetics in *Drosophila* S2 cells showed 40–50-nt introns were spliced, but more slowly (median 2.7 min), while 60–70-nt introns were spliced faster (1.7 min).",
+      "doi": "10.7554/elife.32537",
+      "url": "https://doi.org/10.7554/elife.32537"
+    },
+    {
+      "number": 2,
+      "citation": "Keiper et al. 2019, Nature Communications. “Smu1 and RED are required for activation of spliceosomal B complexes assembled on short introns.” In HeLa cells and extracts, Smu1 and RED depletion caused retention of mostly short constitutive introns and blocked B-complex activation when 5′SS–branch site distance was about 56 nt.",
+      "authors": "Keiper et al.",
+      "year": 2019,
+      "venue": "Nature Communications",
+      "title": "Smu1 and RED are required for activation of spliceosomal B complexes assembled on short introns.",
+      "finding": "In HeLa cells and extracts, Smu1 and RED depletion caused retention of mostly short constitutive introns and blocked B-complex activation when 5′SS–branch site distance was about 56 nt.",
+      "doi": "10.1038/s41467-019-11293-8",
+      "url": "https://doi.org/10.1038/s41467-019-11293-8"
+    },
+    {
+      "number": 3,
+      "citation": "Fukumura et al. 2021, Nature Communications. “SPF45/RBM17-dependent, but not U2AF-dependent, splicing in a distinct subset of human short introns.” In human cells, SPF45 knockdown impaired splicing of many short introns whose truncated polypyrimidine tracts poorly bound U2AF65, with SPF45 instead binding SF3b155.",
+      "authors": "Fukumura et al.",
+      "year": 2021,
+      "venue": "Nature Communications",
+      "title": "SPF45/RBM17-dependent, but not U2AF-dependent, splicing in a distinct subset of human short introns.",
+      "finding": "In human cells, SPF45 knockdown impaired splicing of many short introns whose truncated polypyrimidine tracts poorly bound U2AF65, with SPF45 instead binding SF3b155.",
+      "doi": "10.1038/s41467-021-24879-y",
+      "url": "https://doi.org/10.1038/s41467-021-24879-y"
+    },
+    {
+      "number": 4,
+      "citation": "Possenti et al. 2013, BMC Genomics. “Global proteomic analysis of the oocyst/sporozoite of *Toxoplasma gondii* reveals commitment to a host-independent lifestyle.” Proteomic analysis of *Toxoplasma gondii* oocysts found stage-specific proteins and noted tachyzoites retained introns in *OWP1-3* and *SporoSAG* transcripts, proposing splicing inhibition as stage control.",
+      "authors": "Possenti et al.",
+      "year": 2013,
+      "venue": "BMC Genomics",
+      "title": "Global proteomic analysis of the oocyst/sporozoite of *Toxoplasma gondii* reveals commitment to a host-independent lifestyle.",
+      "finding": "Proteomic analysis of *Toxoplasma gondii* oocysts found stage-specific proteins and noted tachyzoites retained introns in *OWP1-3* and *SporoSAG* transcripts, proposing splicing inhibition as stage control.",
+      "doi": "10.1186/1471-2164-14-183",
+      "url": "https://doi.org/10.1186/1471-2164-14-183"
+    },
+    {
+      "number": 5,
+      "citation": "Álvarez García et al. 2021, Microorganisms. “Identification of Oocyst-Driven *Toxoplasma gondii* Infections in Humans and Animals through Stage-Specific Serology—Current Status and Future Perspectives.” This review noted that intron retention is widely observed in oocyst- and sporozoite-specific genes, not fully spliced in tachyzoites or bradyzoites.",
+      "authors": "Álvarez García et al.",
+      "year": 2021,
+      "venue": "Microorganisms",
+      "title": "Identification of Oocyst-Driven *Toxoplasma gondii* Infections in Humans and Animals through Stage-Specific Serology—Current Status and Future Perspectives.",
+      "finding": "This review noted that intron retention is widely observed in oocyst- and sporozoite-specific genes, not fully spliced in tachyzoites or bradyzoites.",
+      "doi": "10.3390/microorganisms9112346",
+      "url": "https://doi.org/10.3390/microorganisms9112346"
+    },
+    {
+      "number": 6,
+      "citation": "Gill et al. 2010, Molecular Biology and Evolution. “Splicing and Transcription Differ between Spore and Intracellular Life Stages in the Parasitic Microsporidia.” In the microsporidia *Encephalitozoon cuniculi* and *Antonospora locustae*, transcripts of the genes examined were spliced only in the intracellular stage, not in spores.",
+      "authors": "Gill et al.",
+      "year": 2010,
+      "venue": "Molecular Biology and Evolution",
+      "title": "Splicing and Transcription Differ between Spore and Intracellular Life Stages in the Parasitic Microsporidia.",
+      "finding": "In the microsporidia *Encephalitozoon cuniculi* and *Antonospora locustae*, transcripts of the genes examined were spliced only in the intracellular stage, not in spores.",
+      "doi": "10.1093/molbev/msq050",
+      "url": "https://doi.org/10.1093/molbev/msq050"
+    },
+    {
+      "number": 7,
+      "citation": "Suvorova & White 2014, Current Opinion in Microbiology. “Transcript maturation in apicomplexan parasites.” This review addressed transcript maturation in apicomplexan parasites.",
+      "authors": "Suvorova & White",
+      "year": 2014,
+      "venue": "Current Opinion in Microbiology",
+      "title": "Transcript maturation in apicomplexan parasites.",
+      "finding": "This review addressed transcript maturation in apicomplexan parasites.",
+      "doi": "10.1016/j.mib.2014.05.012",
+      "url": "https://doi.org/10.1016/j.mib.2014.05.012"
+    },
+    {
+      "number": 8,
+      "citation": "Guan et al. 2024, Nature Communications. “An axonemal intron splicing program sustains *Plasmodium* male development.” In *Plasmodium yoelii*, male-specific RBPm1 activated splicing of 30 introns in 26 axonemal genes; tested targets spanned 193–353 bp and shared no length, GC, or motif features.",
+      "authors": "Guan et al.",
+      "year": 2024,
+      "venue": "Nature Communications",
+      "title": "An axonemal intron splicing program sustains *Plasmodium* male development.",
+      "finding": "In *Plasmodium yoelii*, male-specific RBPm1 activated splicing of 30 introns in 26 axonemal genes; tested targets spanned 193–353 bp and shared no length, GC, or motif features.",
+      "doi": "10.1038/s41467-024-49002-9",
+      "url": "https://doi.org/10.1038/s41467-024-49002-9"
+    },
+    {
+      "number": 9,
+      "citation": "Engebrecht et al. 1991, Cell. “Meiosis-specific RNA splicing in yeast.” In budding yeast, the intron of *MER2* is spliced efficiently only in meiosis, when the *MER1* gene is expressed.",
+      "authors": "Engebrecht et al.",
+      "year": 1991,
+      "venue": "Cell",
+      "title": "Meiosis-specific RNA splicing in yeast.",
+      "finding": "In budding yeast, the intron of *MER2* is spliced efficiently only in meiosis, when the *MER1* gene is expressed.",
+      "doi": "10.1016/0092-8674%2891%2990047-3",
+      "url": "https://doi.org/10.1016/0092-8674%2891%2990047-3"
+    },
+    {
+      "number": 10,
+      "citation": "Holmes et al. 2021, PLoS Pathogens. “m6A RNA methylation facilitates pre-mRNA 3’-end formation and is essential for viability of *Toxoplasma gondii*.” Auxin depletion of METTL3, WTAP, or YTH1 in *Toxoplasma gondii* produced RNAseq data showing widespread 3′-end read-through, lengthened transcripts, and chimeric transcripts spanning adjacent genes.",
+      "authors": "Holmes et al.",
+      "year": 2021,
+      "venue": "PLoS Pathogens",
+      "title": "m6A RNA methylation facilitates pre-mRNA 3’-end formation and is essential for viability of *Toxoplasma gondii*.",
+      "finding": "Auxin depletion of METTL3, WTAP, or YTH1 in *Toxoplasma gondii* produced RNAseq data showing widespread 3′-end read-through, lengthened transcripts, and chimeric transcripts spanning adjacent genes.",
+      "doi": "10.1371/journal.ppat.1009335",
+      "url": "https://doi.org/10.1371/journal.ppat.1009335"
+    },
+    {
+      "number": 11,
+      "citation": "Warschkau et al. 2024, FEMS Microbes. “Proteomic identification of a *Toxoplasma gondii* sporozoite-specific antigen using HDAC3 inhibitor-treated tachyzoites as surrogate.” In *Toxoplasma gondii* tachyzoites, *SporoSAG* cDNA was amplified only after apicidin treatment, as a product smaller than the intron-containing genomic one.",
+      "authors": "Warschkau et al.",
+      "year": 2024,
+      "venue": "FEMS Microbes",
+      "title": "Proteomic identification of a *Toxoplasma gondii* sporozoite-specific antigen using HDAC3 inhibitor-treated tachyzoites as surrogate.",
+      "finding": "In *Toxoplasma gondii* tachyzoites, *SporoSAG* cDNA was amplified only after apicidin treatment, as a product smaller than the intron-containing genomic one.",
+      "doi": "10.1093/femsmc/xtae034",
+      "url": "https://doi.org/10.1093/femsmc/xtae034"
+    },
+    {
+      "number": 12,
+      "citation": "Torres-Méndez et al. 2019, Nature Ecology & Evolution. “A novel protein domain in an ancestral splicing factor drove the evolution of neural microexons.” One protein domain, found in the vertebrate neuronal regulator Srrm4, was necessary and sufficient for microexon splicing and interacted with the earliest components required for exon recognition.",
+      "authors": "Torres-Méndez et al.",
+      "year": 2019,
+      "venue": "Nature Ecology & Evolution",
+      "title": "A novel protein domain in an ancestral splicing factor drove the evolution of neural microexons.",
+      "finding": "One protein domain, found in the vertebrate neuronal regulator Srrm4, was necessary and sufficient for microexon splicing and interacted with the earliest components required for exon recognition.",
+      "doi": "10.1038/s41559-019-0813-6",
+      "url": "https://doi.org/10.1038/s41559-019-0813-6"
+    },
+    {
+      "number": 13,
+      "citation": "Qi et al. 2024, Science Advances. “Adaptive advantages of restorative RNA editing in fungi for resolving survival-reproduction trade-offs.” In *Fusarium graminearum*, premature stop codons corrected by RNA editing during sexual reproduction were selectively favored over ancestral codons, and the editing eliminated survival costs of reproduction.",
+      "authors": "Qi et al.",
+      "year": 2024,
+      "venue": "Science Advances",
+      "title": "Adaptive advantages of restorative RNA editing in fungi for resolving survival-reproduction trade-offs.",
+      "finding": "In *Fusarium graminearum*, premature stop codons corrected by RNA editing during sexual reproduction were selectively favored over ancestral codons, and the editing eliminated survival costs of reproduction.",
+      "doi": "10.1126/sciadv.adk6130",
+      "url": "https://doi.org/10.1126/sciadv.adk6130"
+    },
+    {
+      "number": 14,
+      "citation": "Ines et al. 2022, PLoS Genetics. “DMC1 attenuates RAD51-mediated recombination in Arabidopsis.” In *Arabidopsis*, ectopic expression of the meiosis-specific protein DMC1 in somatic cells made plants hypersensitive to DNA damage and impaired RAD51-dependent homologous recombination.",
+      "authors": "Ines et al.",
+      "year": 2022,
+      "venue": "PLoS Genetics",
+      "title": "DMC1 attenuates RAD51-mediated recombination in Arabidopsis.",
+      "finding": "In *Arabidopsis*, ectopic expression of the meiosis-specific protein DMC1 in somatic cells made plants hypersensitive to DNA damage and impaired RAD51-dependent homologous recombination.",
+      "doi": "10.1371/journal.pgen.1010322",
+      "url": "https://doi.org/10.1371/journal.pgen.1010322"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

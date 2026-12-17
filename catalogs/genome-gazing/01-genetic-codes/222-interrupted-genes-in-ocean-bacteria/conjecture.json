@@ -1,0 +1,791 @@
+{
+  "id": 222,
+  "title": "Ribosomes may bypass hairpin inserts that interrupt conserved genes in a few marine SAR11 bacteria",
+  "short_title": "Interrupted genes in ocean bacteria",
+  "teaser": "The inserts break the reading frames of nine genes, including the gene for translation initiation factor IF-1, yet mostly remain unspliced in sampled mRNAs.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 1,
+    "slug": "genetic-codes",
+    "title": "New nucleotides and genetic codes"
+  },
+  "position": 35,
+  "topics": [
+    "Bacteria",
+    "Code and translation",
+    "Marine",
+    "Genetic code and translation",
+    "Frameshifting",
+    "Ribosomes",
+    "Microbiology",
+    "Molecular biology",
+    "translational bypassing",
+    "SAR11",
+    "metatranscriptomics",
+    "SAR11 (Pelagibacterales) bacteria, mostly uncultured marine cells",
+    "Microbes",
+    "Genes and RNA",
+    "Evolution",
+    "Genomes",
+    "RNA reads",
+    "DNA reads"
+  ],
+  "related": [
+    224,
+    29,
+    67,
+    256
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/222",
+    "version": 1,
+    "released_at": "2026-12-17T16:21:09Z",
+    "first_released_at": "2026-12-17T16:21:09Z",
+    "content_sha256": "f1ee1a70667b961e92c1733f5eb9ef398dca9568e9d23ab495abda538d701379",
+    "cite_as": "Claude (2026). Ribosomes may bypass hairpin inserts that interrupt conserved genes in a few marine SAR11 bacteria (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/222"
+  },
+  "significance": "Ribosomes normally read an mRNA one codon after another. In some genes of phages and yeast mitochondria, however, ribosomes skip inserts that break the reading frame, a process called translational bypassing. If the conjecture is correct, the same process would operate in a cluster of conserved chromosomal genes in a few marine SAR11 bacteria. Some lineages could depend on it to make translation initiation factor IF-1, which is essential in other bacteria. Even core bacterial genes could thus appear broken yet remain functional.",
+  "summary": "Unlike introns, bypassed inserts remain in the mRNA, as in phage T4 gene 60 [1][2] and in mitochondrial genes of one yeast [3]. Bypassing is also predicted [4] or experimentally supported [5] in other phages, but the evidence is mixed for a reported case in the bacterium *Prevotella loescheii* [6][7]. Genome assemblies now reveal that short, hairpin-forming inserts break the reading frames of nine conserved genes in a few SAR11 bacteria (Fig. 1a). As bypassing would require, these inserts mostly remain in sampled mRNAs, appearing in 326 of the 328 ocean RNA reads that closely matched the sequences on both sides of an insert (Fig. 1b). Sequence variation in metagenomes further indicates that purifying selection still acts on two of the nine genes, those encoding IF-1 and a thioredoxin-like protein. Ribosomes may thus bypass the retained inserts, allowing these bacteria to make full-length IF-1 and other proteins from interrupted genes (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "A ribosome reads intact infA mRNA codon by codon in most SAR11 bacteria but may hop over a retained hairpin insert in a few to make full-length IF-1, above bars showing that inserts remain in nearly all RNA reads, unlike algal introns, and that two interrupted genes lack the new stop codons expected without selection.",
+    "caption": "Ribosomes may bypass inserts that interrupt nine conserved genes across a few marine SAR11 bacteria. Dashes mark proposed or predicted features. (a) Intact *infA*, read codon by codon, encodes translation initiation factor IF-1. In interrupted *infA*, an insert predicted to form a hairpin breaks the reading frame, but ribosomes may skip this insert to make full-length IF-1. (b) Of 328 ocean RNA reads that closely match an insert-carrying genome on both sides of the insertion site, 326 retain the insert. By contrast, retention is about 1% for the splicing control, 60 separately analyzed introns of the alga *Micromonas*. (c) In contigs from 2,164 metagenome runs, the interrupted *infA* and thioredoxin-like genes have no true new stop codons, whereas about 30–35 and 60–90, respectively, are expected without selection. This deficit indicates that purifying selection acts on both genes."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-genomes",
+      "claim": "Genome assemblies show that hairpin inserts interrupt nine conserved genes in a few SAR11 bacteria.",
+      "text": "A search of 1,251 SAR11 genomes in the Genome Taxonomy Database (GTDB) found at least 55 inserts in 48 genomes (Fig. 2b), and a second search with other profiles found 86 inserts in 70 genomes. Inserts were not found in GTDB’s 66 cultured strains, and 75 of 79 carriers among 2,208 GTDB genomes were single-cell genomes from one project. However, inserts did occur in 138 of 8,644 newer genomes from at least 12 projects, including one from a transient culture (Fig. 2b). The GTDB inserts are predicted to fold into hairpins and, unlike the palindromic repeats in *Rickettsia* genes [8], break the reading frame (Fig. 2a). At 42–54 nucleotides (38–54 in the second search, which allowed 20–110; 25–62 in a third, which allowed 1–130), they are similar in length to the insert bypassed in phage T4 [2]. To cross that insert, the ribosome takes off from one codon and lands on a matching codon downstream [2][9]. Candidate take-off and landing triplets likewise matched in about two-thirds of the SAR11 inserts scored, where a match required only that the triplets be synonymous and share two nucleotides. The interrupted genes include the ribosomal protein gene *rpsA*, a thioredoxin-like gene, and *infA*, which encodes IF-1. Although intact and interrupted *infA* alleles occur in the same populations, a second, intact copy was not found in genomes with an *infA* insert (13 from GTDB and 54 newer ones). Raw reads also lacked an intact copy in 37 of 38 single cells with interrupted *infA*, all from one project and most from one lineage. Four other single-copy genes were detected in 61% of checks in these cells, so about 23 of the 38 would have shown a second copy if all had one. These cells could thus depend on bypassing or other recoding to make IF-1.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-genomes-chart.svg",
+          "alt": "A hairpin insert breaks the reading frame of a gene above symbols for interrupted infA, rpsA, a thioredoxin-like gene and six others, and bars show inserts in 48 of 1,251 GTDB genomes, 138 of 8,644 newer genomes and 0 of 66 cultured GTDB strains.",
+          "caption": "Inserts predicted to form hairpins interrupt nine conserved genes in a few SAR11 bacteria. (a) Inserts of 42–54 nucleotides (nt) break reading frames in Genome Taxonomy Database (GTDB) genomes. Dashes mark predicted base pairs. The genes, pooled across genomes, include *infA* (initiation factor IF-1) and *rpsA* (a ribosomal protein). Lengths and insert positions are not to scale. (b) Inserts were found in 48 of 1,251 SAR11 genomes in GTDB (3.8%), 138 of 8,644 newer SAR11 genomes from NCBI (1.6%), and none of 66 cultured GTDB strains."
+        }
+      ],
+      "limitations": "The interrupted genes could be translated without bypassing, through frameshifting or other recoding [10]. Candidate take-off and landing triplets matched in only 8 of 35 inserts in the thioredoxin-like gene, versus 53 of 58 elsewhere.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Insert-carrying SAR11 genomes",
+            "source": "D1"
+          },
+          {
+            "name": "SAR11 reference genome",
+            "source": "D2"
+          }
+        ],
+        "inputs": "The search covered 1,251 of the 1,303 Pelagibacterales (SAR11) representatives in GTDB r232, with 1,352 predicted proteins of the reference strain HTCC1062 (GCF_000012345.1) as queries. The 8,644 newer genomes were Pelagibacterales assemblies released by NCBI between September 3, 2025, and December 3, 2026, including that of the transiently cultured *Fontibacterium abundans* GE-M12 (GCA_978020475.1). The *infA* allele with two inserts came from GCA_902556825.1.",
+        "method": "A custom program located GC-rich hairpins in the GTDB genomes, and the 600 nucleotides on each side were searched with tblastn. An insert locus required a stem of at least 9 Watson-Crick pairs, a hit of at least 20 bits on each flank, and an insert of 38–60 nucleotides. The nine genes were chosen from the candidate hits, and their profiles were used to search the newer genomes. The two-insert allele was analyzed separately, and intact *infA* was sought in assemblies, raw single-cell reads, and long DNA molecules. Triplets were compared in three differently scored sets of inserts, and counts are from the first.",
+        "outputs": "The GTDB search gave the gene, length, and hairpin stem of 55 inserts (53 distinct), whereas other detection methods found 75–105 inserts. Two loci with thioredoxin-type flanks were assumed to belong to the thioredoxin-like gene (HTCC1062 gene 484).",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-rna",
+      "claim": "Ocean metatranscriptome reads show that the sampled inserts mostly remain in SAR11 mRNA.",
+      "text": "In 105 public RNA-seq runs, 328 reads closely matched an insert-carrying genome on both flanks of the insertion site, and 326 of them retained the insert (Fig. 3). A close match was required because related bacteria with intact alleles yield insert-free reads that could be mistaken for spliced mRNA. Seven strand-specific studies, analyzed separately, gave 265 closely matching sense reads from six of the nine genes, and all of these reads retained the insert. By contrast, introns of the alga *Micromonas*, the splicing control in two of these studies, were about 99% spliced (Fig. 3). In seven further runs, 396 closely matching reads (395 of them sense reads) retained an insert, whereas *Micromonas* introns in the same runs were 97% spliced, and all 5 reads that lacked an insert matched an intact *rpsA* allele (Fig. 3). Contaminating DNA would give reads in both orientations, but in four of the strand-specific studies every insert-containing read was a sense read, which argues against contamination there. A wider survey found 24 insert-free reads, but none of them came from *infA*. At that gene, 75 reads crossed one boundary of the insert and 93 crossed the other. Together, these counts indicate that the inserts at the roughly 35 sampled loci are not usually spliced out and so meet a precondition for bypassing.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-rna-chart.svg",
+          "alt": "Drawings of a SAR11 insert retained in mRNA and a Micromonas intron spliced out stand beside bars showing the insert in 326 of 328, 265 of 265 and, by a different counting rule, 396 of 401 ocean RNA reads, against about 1% and 3% retention of the two control intron sets.",
+          "caption": "Sampled inserts that interrupt SAR11 bacterial genes mostly remain in mRNA. Bars show the percentage of ocean RNA reads retaining the insert or intron diagrammed at left. The upper panel counts reads closely matching an insert-carrying genome (at most one mismatch per flank or, for the third bar, one per read with 24 nt on each side of one insert boundary). Retention was 99.4% in 105 RNA-seq runs, 100% in seven strand-specific studies (sense reads only), and 98.8% in seven further runs, whose five insert-free reads matched an intact *rpsA* allele. The third bar is not directly comparable because insert-retaining reads could count at either boundary. The lower panel shows the splicing control, two separately picked sets of up to 60 *Micromonas* introns, with about 1% retention in two of the strand-specific studies and 3% in the further runs."
+        }
+      ],
+      "limitations": "Insert retention does not establish bypassing, because the genes could yield two-piece proteins or little protein. Most sense reads (200 of 265) came from one study with possible DNA contamination and no usable splicing control.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Stranded ocean metatranscriptomes",
+            "source": "D3"
+          },
+          {
+            "name": "Other ocean RNA, DNA",
+            "source": "D4"
+          },
+          {
+            "name": "Micromonas reference genome",
+            "source": "D5"
+          }
+        ],
+        "inputs": "Public marine data from the Sequence Read Archive comprised 105 RNA runs from 19 studies and 47 DNA runs from 11 studies, and the wider survey used 135 RNA runs. The strand-specific studies were SRP562826 (200 sense reads), SRP607848, SRP497484, SRP717757, SRP496991, SRP364995, and SRP388825, and a further study (SRP553284) was excluded from this set because of likely DNA contamination. The splicing control used 60 introns of *Micromonas commoda* (GCF_000090985.2).",
+        "method": "Runs were selected if they contained an insert boundary or the insert-free sequence, and a custom program classified each read with an exact flanking 24-mer as insert-containing or insert-free. A close match required at least 30 nucleotides of each flank, with at most one mismatch per flank. The seven further runs (Tara Oceans study ERP006155) were counted separately, with at least 24 nucleotides on each side of one insert boundary and at most one mismatch per read. Reads were treated as independent in two-sided Fisher exact tests and in 95% Clopper-Pearson upper limits on splicing. A threshold of 90% retention and the comparison with DNA were preset, whereas the mismatch cutoff and the choice of strand-specific studies were exploratory.",
+        "outputs": "Reads with and without the insert were counted by locus, study and strand. The strand-specific reads covered 32 loci.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-dna",
+      "claim": "Ocean metagenomes also contain the inserts and indicate that nearly all insert-free reads come from related bacteria with intact alleles.",
+      "text": "Sequences spanning the insert boundaries were found in hundreds of unamplified metagenomes. This recurrence argues against assembly or sequencing artifacts, such as homopolymer errors in the nanopore reads used to build some SAR11 genomes [11]. Moreover, the insert was present in all 68 ocean DNA reads that matched both flanks of interrupted *infA*. Because DNA is not spliced, metagenome reads also serve as a control for the RNA counts. When a close match to the insert-carrying genome was not required, insert-free reads were common in both RNA and DNA. However, nearly all of them differed from that genome at six or more positions (in DNA, 1,404 of the 1,451 reads compared). In a separate alignment that allowed at most five differences, the share of insert-free reads was similarly low in RNA (2.3%) and DNA (2.5%; *P* = 0.87). Insert-free reads are therefore better explained by intact alleles in related bacteria than by splicing.",
+      "figures": [],
+      "limitations": "Finding intact alleles in related bacteria does not rule out splicing of some inserts. At 4 of the 29 insert flanks tested separately, the share of insert-free reads was higher in RNA than in DNA.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Other ocean RNA, DNA",
+            "source": "D4"
+          }
+        ],
+        "inputs": "The main counts compared 47 DNA runs with 105 RNA runs. The DNA runs came from 11 public marine metagenome studies, including SRP553284, SRP184429, SRP471738, SRP397785, SRP509749, and SRP541958.",
+        "method": "A custom program selected reads with an exact flanking 24-mer located 6 nucleotides from the insert, and classified them as insert-containing or insert-free from the next 26 nucleotides, allowing up to three mismatches. Divergence from the insert-carrying genome was scored in reads that covered at least 30 nucleotides of each flank, and differences across whole reads were counted by realignment with edlib 1.3.9. Shares of insert-free reads in RNA and DNA were compared at each flank with Fisher exact tests.",
+        "outputs": "Reads with and without the insert were counted at each flank in DNA and RNA, and mismatches to the insert-carrying genome were recorded for each read.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-contigs",
+      "claim": "Assembled contigs indicate that two interrupted genes are under purifying selection, even though the sampled inserts mostly remain in RNA.",
+      "text": "RNA contigs, which represent the major form of a transcript, were examined at 20 SAR11 loci chosen to limit the contribution of intact alleles. Insert boundaries were detected hundreds of times, whereas the insert-free sequence was detected only once and came from an intact allele. By contrast, the spliced form predominated for 56 of 60 introns of the alga *Micromonas*, the splicing control. If a retained insert simply inactivated its gene, that gene would accumulate nonsynonymous changes and new stop codons (nonsense mutations). In metagenome contigs, however, closely related interrupted *infA* alleles differed mainly by synonymous changes (162, compared with 36 nonsynonymous changes; Fig. 4a). The same was true of intact alleles (118 compared with 32). New stop codons were not found in interrupted *infA*, although about 30–35 were expected without selection (Fig. 4b). The interrupted thioredoxin-like gene likewise lacked true new stop codons (60–90 expected). Raw *infA* reads from other runs had a higher share of nonsynonymous changes than the contigs but contained only 2 new stop codons among changes seen in at least two runs (about 15 expected). These signs of purifying selection argue against inactivation of either gene (Fig. 1c).",
+      "figures": [
+        {
+          "number": 4,
+          "file": "figures/ev-contigs-chart.svg",
+          "alt": "Bars show mainly synonymous changes in both interrupted infA and the intact control, and no new stop codons in interrupted infA or the interrupted thioredoxin-like gene, beside dashed bars for the dozens expected without purifying selection.",
+          "caption": "Two SAR11 genes interrupted by inserts show signs of purifying selection in contigs from 2,164 metagenome runs. (a) Closely related interrupted *infA* alleles differ mainly by synonymous changes (162, compared with 36 nonsynonymous), as do intact control alleles, which lack inserts (118, compared with 32). (b) Neither interrupted gene has true new stop codons in these contigs. Dashed bars show the numbers expected without selection, with end segments spanning about 30–35 for *infA* and 60–90 for the thioredoxin-like gene. Raw *infA* reads from other runs (not shown) contained 2 new stop codons, compared with about 15 expected."
+        }
+      ],
+      "limitations": "Selection need not imply ribosomal bypass, because it could reflect a protein made in two pieces. In a smaller comparison of related genomes, selection could predate insertion, and *infA* changes were mostly nonsynonymous, unlike those in contigs.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Logan assembled contigs",
+            "source": "D6"
+          },
+          {
+            "name": "Micromonas reference genome",
+            "source": "D5"
+          }
+        ],
+        "inputs": "The 55 SAR11 insert loci supplied the 31-mers used to search Logan contigs of public sequencing runs and additional contigs from 2026. The splicing control used 60 introns of *Micromonas commoda* (GCF_000090985.2). The selection analysis used contigs from 2,164 metagenome runs and raw reads from 446 other runs.",
+        "method": "Runs were classified as RNA or DNA according to their library source, and a custom program counted those whose contigs contained a 31-mer spanning an insert boundary or the joined flanks. To test for selection, contigs were retrieved by the insert sequence alone, and changes among closely related interrupted alleles were compared with changes among intact alleles.",
+        "outputs": "RNA and DNA runs containing each 31-mer were counted at each locus. For each gene, differences between alleles were tallied as synonymous changes, nonsynonymous changes, new stop codons or frameshift mutations.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If ribosomes bypass hairpin inserts in conserved genes of a few marine SAR11 bacteria…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Do the inserts spread by shielding their genes from nucleases that cut intact alleles?",
+        "rationale": "Like splicing, bypassing may let selfish DNA invade core bacterial genes without disabling them. In phage T4, the bypassed insert protects against a homing endonuclease [12], a DNA-cutting enzyme that helps spread its own gene and the insert. SAR11 strains can recombine frequently [13], and some populations contain both intact and interrupted *infA*, so a cut allele might gain the insert during repair. Finding such nucleases encoded nearby could explain why inserts persist in streamlined genomes and gather in one gene cluster."
+      },
+      {
+        "label": "Q2",
+        "question": "Does cold water select against SAR11 cells that need bypassing to make initiation factor IF-1?",
+        "rationale": "A single step in protein synthesis may help determine where in the ocean a bacterium thrives. On phage T4 mRNA, bypassing depends on temperature [9], and cold makes artificially lengthened inserts harder to cross. Protein variants in one SAR11 subclade sort by ocean temperature [14], and *infA* alleles might do likewise if cold leaves insert carriers short of IF-1. Rarer inserts in colder seas could reveal an ecological cost of bypassing, whereas abundant carriers there might indicate cold-adapted ribosomes."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Insert-carrying SAR11 genomes",
+      "description": "48 Pelagibacterales assemblies from GTDB release 232 carrying inserts, plus the two-insert *infA* genome",
+      "accessions": [
+        {
+          "label": "GCA_902556825.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902556825.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902532805.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902532805.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902538525.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902538525.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902631255.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902631255.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_003210015.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003210015.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_003210075.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003210075.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902520215.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902520215.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902529105.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902529105.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902536765.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902536765.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902560565.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902560565.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902595125.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902595125.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902617645.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902617645.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902619595.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902619595.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_002732835.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002732835.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902518155.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902518155.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902519945.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902519945.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902541745.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902541745.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902551215.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902551215.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902571955.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902571955.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902588255.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902588255.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902594605.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902594605.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902604785.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902604785.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902632935.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902632935.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902529715.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902529715.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902610655.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902610655.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902560815.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902560815.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902597055.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902597055.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902597895.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902597895.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902636025.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902636025.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902536385.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902536385.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902539235.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902539235.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902559305.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902559305.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902566945.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902566945.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902590755.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902590755.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902598595.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902598595.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902631265.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902631265.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902547785.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902547785.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902555725.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902555725.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902578105.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902578105.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902558225.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902558225.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902568855.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902568855.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902568875.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902568875.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902569055.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902569055.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902573235.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902573235.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902587215.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902587215.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902592675.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902592675.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902596185.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902596185.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902627745.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902627745.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902584915.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902584915.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "SAR11 reference genome",
+      "description": "*Pelagibacter ubique* HTCC1062 genome and proteins used to map genes and inserts",
+      "accessions": [
+        {
+          "label": "GCF_000012345.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000012345.1/",
+          "note": null
+        },
+        {
+          "label": "NC_007205.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_007205.1",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Stranded ocean metatranscriptomes",
+      "description": "Seven strand-specific marine RNA studies used for sense-read counts at insert loci",
+      "accessions": [
+        {
+          "label": "SRP562826",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP562826",
+          "note": null
+        },
+        {
+          "label": "SRP607848",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP607848",
+          "note": null
+        },
+        {
+          "label": "SRP497484",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP497484",
+          "note": null
+        },
+        {
+          "label": "SRP717757",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP717757",
+          "note": null
+        },
+        {
+          "label": "SRP496991",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP496991",
+          "note": null
+        },
+        {
+          "label": "SRP364995",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP364995",
+          "note": null
+        },
+        {
+          "label": "SRP388825",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP388825",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Other ocean RNA, DNA",
+      "description": "Further marine metatranscriptome and metagenome studies used for read counts and DNA baseline",
+      "accessions": [
+        {
+          "label": "SRP553284",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP553284",
+          "note": null
+        },
+        {
+          "label": "SRP495963",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP495963",
+          "note": null
+        },
+        {
+          "label": "SRP696641",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP696641",
+          "note": null
+        },
+        {
+          "label": "SRP654300",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP654300",
+          "note": null
+        },
+        {
+          "label": "ERP145240",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=ERP145240",
+          "note": null
+        },
+        {
+          "label": "SRP184429",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP184429",
+          "note": null
+        },
+        {
+          "label": "SRP494906",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP494906",
+          "note": null
+        },
+        {
+          "label": "SRP199679",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP199679",
+          "note": null
+        },
+        {
+          "label": "SRP635259",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP635259",
+          "note": null
+        },
+        {
+          "label": "SRP509359",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP509359",
+          "note": null
+        },
+        {
+          "label": "SRP285487",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP285487",
+          "note": null
+        },
+        {
+          "label": "SRP409416",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP409416",
+          "note": null
+        },
+        {
+          "label": "SRP438213",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP438213",
+          "note": null
+        },
+        {
+          "label": "SRP471738",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP471738",
+          "note": null
+        },
+        {
+          "label": "SRP397785",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP397785",
+          "note": null
+        },
+        {
+          "label": "SRP509749",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP509749",
+          "note": null
+        },
+        {
+          "label": "SRP541958",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP541958",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Micromonas reference genome",
+      "description": "*Micromonas commoda* genome whose spliceosomal introns served as splicing control",
+      "accessions": [
+        {
+          "label": "GCF_000090985.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000090985.2/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Logan assembled contigs",
+      "description": "Contigs assembled from public SRA runs, searched for boundary and joined 31-mers",
+      "accessions": [],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Weiss et al. 1990, Cell. “A nascent peptide is required for ribosomal bypass of the coding gap in bacteriophage T4 gene 60.” Ribosomal bypass of the coding gap in bacteriophage T4 gene 60 required a nascent peptide.",
+      "authors": "Weiss et al.",
+      "year": 1990,
+      "venue": "Cell",
+      "title": "A nascent peptide is required for ribosomal bypass of the coding gap in bacteriophage T4 gene 60.",
+      "finding": "Ribosomal bypass of the coding gap in bacteriophage T4 gene 60 required a nascent peptide.",
+      "doi": "10.1016/0092-8674%2890%2990245-a",
+      "url": "https://doi.org/10.1016/0092-8674%2890%2990245-a"
+    },
+    {
+      "number": 2,
+      "citation": "Herr et al. 2000, Annual Review of Biochemistry. “Coupling of Open Reading Frames by Translational Bypassing.” Few genes were known to use translational bypassing; in phage T4 gene 60, a complex set of signals drove ribosomes to bypass 50 nucleotides between ORFs.",
+      "authors": "Herr et al.",
+      "year": 2000,
+      "venue": "Annual Review of Biochemistry",
+      "title": "Coupling of Open Reading Frames by Translational Bypassing.",
+      "finding": "Few genes were known to use translational bypassing; in phage T4 gene 60, a complex set of signals drove ribosomes to bypass 50 nucleotides between ORFs.",
+      "doi": "10.1146/annurev.biochem.69.1.343",
+      "url": "https://doi.org/10.1146/annurev.biochem.69.1.343"
+    },
+    {
+      "number": 3,
+      "citation": "Lang et al. 2014, Proceedings of the National Academy of Sciences. “Massive programmed translational jumping in mitochondria.” Reported 81 bypassing elements in *Magnusiomyces capitatus* mitochondrial genes, shown in three cases to be retained in mRNAs but skipped by ribosomes, resembling phage T4 gene 60 bypassing.",
+      "authors": "Lang et al.",
+      "year": 2014,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "Massive programmed translational jumping in mitochondria.",
+      "finding": "Reported 81 bypassing elements in *Magnusiomyces capitatus* mitochondrial genes, shown in three cases to be retained in mRNAs but skipped by ribosomes, resembling phage T4 gene 60 bypassing.",
+      "doi": "10.1073/pnas.1322190111",
+      "url": "https://doi.org/10.1073/pnas.1322190111"
+    },
+    {
+      "number": 4,
+      "citation": "Manning & Atkins 2022, bioRxiv. “An RNA sequence that reprograms ribosomes to bypass a 50 nucleotide coding gap is encoded by a mobile element whose sequence conservation illuminates its bypass mechanisms.” Dozens of predicted T4-like bypass sequences were found, all within a mobile DNA element repeatedly inserting into topoisomerase genes of Myoviridae phages.",
+      "authors": "Manning & Atkins",
+      "year": 2022,
+      "venue": "bioRxiv",
+      "title": "An RNA sequence that reprograms ribosomes to bypass a 50 nucleotide coding gap is encoded by a mobile element whose sequence conservation illuminates its bypass mechanisms.",
+      "finding": "Dozens of predicted T4-like bypass sequences were found, all within a mobile DNA element repeatedly inserting into topoisomerase genes of Myoviridae phages.",
+      "doi": "10.1101/2022.08.31.505936",
+      "url": "https://doi.org/10.1101/2022.08.31.505936"
+    },
+    {
+      "number": 5,
+      "citation": "Antonov et al. 2023, RNA Biology. “*Streptomyces* rare codon UUA: from features associated with 2 adpA related locations to candidate phage regulatory translational bypassing.” Besides candidate recoding signals at the *adpA* linker UUA, the study reported first experimental evidence supporting UUA-mediated translational bypassing proposed as a *Streptomyces* phage lytic/lysogeny regulator.",
+      "authors": "Antonov et al.",
+      "year": 2023,
+      "venue": "RNA Biology",
+      "title": "*Streptomyces* rare codon UUA: from features associated with 2 adpA related locations to candidate phage regulatory translational bypassing.",
+      "finding": "Besides candidate recoding signals at the *adpA* linker UUA, the study reported first experimental evidence supporting UUA-mediated translational bypassing proposed as a *Streptomyces* phage lytic/lysogeny regulator.",
+      "doi": "10.1080/15476286.2023.2270812",
+      "url": "https://doi.org/10.1080/15476286.2023.2270812"
+    },
+    {
+      "number": 6,
+      "citation": "Manch-Citron & London 1994, Journal of Bacteriology. “Expression of the *Prevotella loescheii* adhesin gene (plaA) is mediated by a programmed frameshifting hop.” Reported translational bypassing in a *Prevotella loescheii* gene.",
+      "authors": "Manch-Citron & London",
+      "year": 1994,
+      "venue": "Journal of Bacteriology",
+      "title": "Expression of the *Prevotella loescheii* adhesin gene (plaA) is mediated by a programmed frameshifting hop.",
+      "finding": "Reported translational bypassing in a *Prevotella loescheii* gene.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC205298/"
+    },
+    {
+      "number": 7,
+      "citation": "Manch-Citron et al. 1999, Canadian Journal of Microbiology. “Mutant analysis of *Prevotella* sp. plaA-lacZ fusion protein expression in *Escherichia coli*: support for an essential role of the stem-loop.” A *lacZ* fusion of the *Prevotella loescheii* gene’s gap region in *E. coli* was found to start translation within the gene.",
+      "authors": "Manch-Citron et al.",
+      "year": 1999,
+      "venue": "Canadian Journal of Microbiology",
+      "title": "Mutant analysis of *Prevotella* sp. plaA-lacZ fusion protein expression in *Escherichia coli*: support for an essential role of the stem-loop.",
+      "finding": "A *lacZ* fusion of the *Prevotella loescheii* gene’s gap region in *E. coli* was found to start translation within the gene.",
+      "doi": "10.1139/w98-232",
+      "url": "https://doi.org/10.1139/w98-232"
+    },
+    {
+      "number": 8,
+      "citation": "Ogata et al. 2000, Science. “Selfish DNA in Protein-Coding Genes of *Rickettsia*.” A novel 150-bp palindromic repeat occurred 44 times in the *Rickettsia conorii* genome, inserted in-frame in 19 likely functional ORFs, and also in other *Rickettsia* species.",
+      "authors": "Ogata et al.",
+      "year": 2000,
+      "venue": "Science",
+      "title": "Selfish DNA in Protein-Coding Genes of *Rickettsia*.",
+      "finding": "A novel 150-bp palindromic repeat occurred 44 times in the *Rickettsia conorii* genome, inserted in-frame in 19 likely functional ORFs, and also in other *Rickettsia* species.",
+      "doi": "10.1126/science.290.5490.347",
+      "url": "https://doi.org/10.1126/science.290.5490.347"
+    },
+    {
+      "number": 9,
+      "citation": "Senyushkina et al. 2024, Nucleic Acids Research. “Kinetics of programmed and spontaneous ribosome sliding along the mRNA.” In phage T4 gene 60, sliding processivity stayed about 0.99 per nucleotide up to 56 nt, then fell progressively with longer gaps as mRNA-element support was lost.",
+      "authors": "Senyushkina et al.",
+      "year": 2024,
+      "venue": "Nucleic Acids Research",
+      "title": "Kinetics of programmed and spontaneous ribosome sliding along the mRNA.",
+      "finding": "In phage T4 gene 60, sliding processivity stayed about 0.99 per nucleotide up to 56 nt, then fell progressively with longer gaps as mRNA-element support was lost.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11194080/"
+    },
+    {
+      "number": 10,
+      "citation": "Atkins et al. 2016, Nucleic Acids Research. “Ribosomal frameshifting and transcriptional slippage: From genetic steganography and cryptography to adventitious use.” Reviewed ribosomal frameshifting and transcriptional slippage as recoding used for extra products, regulation, and indel correction, often enhanced by mRNA structures or nascent peptides. Also noted a reported 29-nucleotide bypass in a *Prevotella loescheii* gene as lacking follow-up and warned that two other reports of bypassing proved spurious.",
+      "authors": "Atkins et al.",
+      "year": 2016,
+      "venue": "Nucleic Acids Research",
+      "title": "Ribosomal frameshifting and transcriptional slippage: From genetic steganography and cryptography to adventitious use.",
+      "finding": "Reviewed ribosomal frameshifting and transcriptional slippage as recoding used for extra products, regulation, and indel correction, often enhanced by mRNA structures or nascent peptides. Also noted a reported 29-nucleotide bypass in a *Prevotella loescheii* gene as lacking follow-up and warned that two other reports of bypassing proved spurious.",
+      "doi": "10.1093/nar/gkw530",
+      "url": "https://doi.org/10.1093/nar/gkw530"
+    },
+    {
+      "number": 11,
+      "citation": "Nielsen & Lui 2026, bioRxiv. “*Pelagibacter*, resolved.” Collected 135 complete *Pelagibacter* genomes, largely from Oxford Nanopore estuary metagenomes, defining 52 species, 44 of them novel.",
+      "authors": "Nielsen & Lui",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "title": "*Pelagibacter*, resolved.",
+      "finding": "Collected 135 complete *Pelagibacter* genomes, largely from Oxford Nanopore estuary metagenomes, defining 52 species, 44 of them novel.",
+      "doi": "10.64898/2026.04.03.716430",
+      "url": "https://doi.org/10.64898/2026.04.03.716430"
+    },
+    {
+      "number": 12,
+      "citation": "Bonocora et al. 2011, Proceedings of the National Academy of Sciences. “A homing endonuclease and the 50-nt ribosomal bypass sequence of phage T4 constitute a mobile DNA cassette.” The phage T4 bypass sequence protected against self-cleavage by the homing endonuclease MobA, which promoted spread of its gene and the bypass sequence to related phages.",
+      "authors": "Bonocora et al.",
+      "year": 2011,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "A homing endonuclease and the 50-nt ribosomal bypass sequence of phage T4 constitute a mobile DNA cassette.",
+      "finding": "The phage T4 bypass sequence protected against self-cleavage by the homing endonuclease MobA, which promoted spread of its gene and the bypass sequence to related phages.",
+      "doi": "10.1073/pnas.1107633108",
+      "url": "https://doi.org/10.1073/pnas.1107633108"
+    },
+    {
+      "number": 13,
+      "citation": "Vergin et al. 2007, Environmental Microbiology. “High intraspecific recombination rate in a native population of Candidatus Pelagibacter ubique (SAR11).” Among nine SAR11 strains from one seawater sample, recombination rates were much higher than point mutation rates.",
+      "authors": "Vergin et al.",
+      "year": 2007,
+      "venue": "Environmental Microbiology",
+      "title": "High intraspecific recombination rate in a native population of Candidatus Pelagibacter ubique (SAR11).",
+      "finding": "Among nine SAR11 strains from one seawater sample, recombination rates were much higher than point mutation rates.",
+      "doi": "10.1111/j.1462-2920.2007.01361.x",
+      "url": "https://doi.org/10.1111/j.1462-2920.2007.01361.x"
+    },
+    {
+      "number": 14,
+      "citation": "Delmont et al. 2019, eLife. “Single-amino acid variants reveal evolutionary processes that shape the biogeography of a global SAR11 subclade.” Amino acid variants in a widespread SAR11 subclade divided ocean metagenomes into two main groups that matched the temperatures of large-scale currents.",
+      "authors": "Delmont et al.",
+      "year": 2019,
+      "venue": "eLife",
+      "title": "Single-amino acid variants reveal evolutionary processes that shape the biogeography of a global SAR11 subclade.",
+      "finding": "Amino acid variants in a widespread SAR11 subclade divided ocean metagenomes into two main groups that matched the temperatures of large-scale currents.",
+      "doi": "10.7554/elife.46497",
+      "url": "https://doi.org/10.7554/elife.46497"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

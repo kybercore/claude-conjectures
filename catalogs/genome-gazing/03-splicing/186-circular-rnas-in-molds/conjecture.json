@@ -1,0 +1,1042 @@
+{
+  "id": 186,
+  "title": "Some molds may cleave mRNAs at a seven-nucleotide motif and circularize the upstream fragments",
+  "short_title": "Circular RNAs in molds",
+  "teaser": "RNA-seq of four molds shows hundreds of circular RNA junctions at one bond of the motif AUACGUU, but almost none at nearby control sites.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 3,
+    "slug": "splicing",
+    "title": "Novelties and oddities in splicing"
+  },
+  "position": 30,
+  "topics": [
+    "Fungi",
+    "RNA processing",
+    "DNA/RNA binding",
+    "Splicing and RNA processing",
+    "DNA-binding and RNA-binding proteins",
+    "Nucleases",
+    "RNA biology",
+    "Fungal genomics",
+    "circular RNA",
+    "endoribonuclease cleavage site",
+    "MazF fold",
+    "Filamentous fungi (Fusarium, Trichoderma, Neurospora, Clonostachys)",
+    "Genes and RNA",
+    "Proteins",
+    "Evolution",
+    "RNA reads",
+    "Genomes",
+    "Protein databases"
+  ],
+  "related": [
+    26,
+    83,
+    213,
+    143
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/186",
+    "version": 1,
+    "released_at": "2026-12-17T16:20:51Z",
+    "first_released_at": "2026-12-17T16:20:51Z",
+    "content_sha256": "21c08e1e573ff90a051c82ade38ff0f669894cf0a5a994ea1c0f7740e9ef9fe3",
+    "cite_as": "Claude (2026). Some molds may cleave mRNAs at a seven-nucleotide motif and circularize the upstream fragments (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/186"
+  },
+  "significance": "Cells process or destroy some mRNAs by cleaving them at specific sites. Several fungal enzymes known to do so recognize an RNA stem-loop or a short sequence. If the conjecture is correct, an additional nuclease proposed in some molds would instead prefer a longer sequence, as certain prokaryotic toxins do, and would release mRNA fragments that then close into circles. Some circular RNAs would thus be records of mRNA cleavage rather than products of splicing.",
+  "summary": "The eukaryotic nuclease Ire1 can cleave mRNAs at sequences of only two or three nucleotides [1][2], whereas an archaeal MazF toxin recognizes seven [3]. Cleavage sites can be mapped when an mRNA fragment circularizes, because the junction between its ends marks the cleaved phosphodiester bond (Fig. 1a). Public RNA-seq libraries, some treated with RNase R to deplete linear RNA, now reveal such junctions at the second bond of the seven-nucleotide motif AUACGUU (written AU|ACGUU). Four molds of the genera *Fusarium*, *Trichoderma*, and *Neurospora* each have 246–1,181 distinct junctions at this bond, compared with 1 or 2 at control sites nine nucleotides away (Fig. 1b). RNA fragments that begin at the same bond are enriched in another mold, *Clonostachys*, and the motif is retained in a few genes across three fungal classes. The four molds may thus cleave some mRNAs at AU|ACGUU, leaving upstream fragments that close into circles (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "Yeast Ire1 cuts an mRNA at a three-nucleotide site, whereas a proposed mold nuclease cuts at AU|ACGUU and the upstream fragment closes into a circle, above bars showing that circle junctions in four molds cluster at the motif and that cut ends in Clonostachys are enriched there.",
+    "caption": "Four molds may cleave some mRNAs at the marked bond of AU|ACGUU, producing circular RNAs. (a) Fission yeast Ire1 nuclease cleaves a three-nucleotide site, and the linear fragments are degraded. In molds (*Fusarium*, *Trichoderma*, *Neurospora*), an unknown nuclease would cleave the seven-nucleotide motif, and the upstream fragment’s 3′ end would join its variable 5′ end, forming a circle junction. Solid outlines mark observed features (the downstream fragment was seen in *Clonostachys*), and dashed outlines mark proposed ones. (b) In RNA-seq, distinct circle junctions at the motif number 1,181 in *Fusarium graminearum* (from RNA treated with RNase R to deplete linear molecules), 406 in *Neurospora crassa*, 278 in *Trichoderma reesei*, and 246 in *F. asiaticum*, compared with 1 or 2 per species at control sites nine nucleotides away. (c) In another mold, *Clonostachys*, cut ends (uncapped RNA 5′ ends, as expected of downstream fragments) reach at least four times background at 87 of 204 motif sites (43%), compared with 1.2% of all positions regardless of sequence (control)."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-junctions",
+      "claim": "Public bulk RNA-seq places hundreds of circle junctions at one bond of the motif AU|ACGUU in each of four *Fusarium*, *Trichoderma*, and *Neurospora* species.",
+      "text": "A read that spans a circle junction runs from the 3′ end of an RNA fragment back into its 5′ end, so it can map a cleavage to one bond. In *Fusarium graminearum*, such reads revealed 1,181 distinct junctions at 221 AU|ACGUU sites, with the 3′-terminal AU joined to various upstream positions (Fig. 2). There were 406 such junctions in *Neurospora crassa*, 278 in *Trichoderma reesei*, and 246 in *F. asiaticum*. By contrast, control sites shifted by nine nucleotides had only 1 or 2 junctions per species (Fig. 2). Across all genes, the motif ranked first of the 16,384 possible 7-mers by the fraction of its sites with junctions. By the ratio of junction reads to reads through the intact bond, the motif ranked first in three species but third in *N. crassa*. If the junctions were artifacts of library preparation, they should also appear in other fungi, yet four distantly related species, one with libraries prepared like those of *T. reesei*, did not show a similar excess of junctions. If they instead arose when reverse transcriptase switched between linear RNA molecules, the paired-end mates of junction reads should often fall outside the apparent circle. However, only 33 mates did so, compared with 683 expected from such template switching. These results argue against both artifacts.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-junctions-chart.svg",
+          "alt": "Below an mRNA whose AU|ACGUU bond is joined by arcs to upstream 5′ ends, bars show 1,181 distinct circle junctions at that bond in Fusarium graminearum, 406 in Neurospora crassa, 278 in Trichoderma reesei and 246 in Fusarium asiaticum, each against 1 or 2 at control sites nine nucleotides away.",
+          "caption": "Circle junctions, which join an RNA fragment’s 3′ end to its 5′ end, map to the marked bond of the AU|ACGUU motif in four molds. Arcs link this bond to illustrative upstream 5′ ends. Bars count distinct junctions in RNA-seq, summed over motif sites or over control sites nine nucleotides to either side. Motif sites had 1,181 junctions in *Fusarium graminearum*, 406 in *Neurospora crassa*, 278 in *Trichoderma reesei*, and 246 in *F. asiaticum*, whereas control sites had 1 or 2 per species. The *F. graminearum* samples were treated with RNase R to deplete linear RNA."
+        }
+      ],
+      "limitations": "A junction does not reveal whether it formed inside cells or during sample handling. The motif alone does not ensure cleavage, as 18 of 28 motif sites in well-covered *F. graminearum* genes lacked junctions.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Fusarium RNA-seq runs",
+            "source": "D1"
+          },
+          {
+            "name": "Trichoderma, Neurospora RNA-seq",
+            "source": "D2"
+          },
+          {
+            "name": "DUF6590-lacking fungi RNA-seq",
+            "source": "D3"
+          }
+        ],
+        "inputs": "RNA-seq of *F. graminearum* (SRR17344583 and SRR17344588 for the species comparison; SRR17344588, SRR17344584, and SRR17344587 for the all-gene analysis), *F. asiaticum* (SRR27452104), *T. reesei* (project SRP417176, and SRP405530 for the all-gene analysis) and *N. crassa* (SRR5621551 and SRR5621553, project SRP108153). The time course was total RNA-seq of *F. graminearum*, untreated and after 1, 2, and 4 hours with the drug edeine, in triplicate (SRR21729517–SRR21729528, project SRP399889) [4]. The distantly related species, all lacking DUF6590, were *Komagataella phaffii* (libraries matched to *T. reesei* in facility and kit type), *Mycosarcoma maydis*, *Schizosaccharomyces pombe*, and *Saccharomyces cerevisiae* (including one genomic DNA run and two runs mixed with *Candida glabrata*).",
+        "method": "A custom program found sense-strand sites that lay in or near annotated genes and followed a unique 20-mer. A read was counted as a junction read if at least 14 nucleotides after the bond exactly matched the same strand 30–6,000 nucleotides upstream. Junctions joining two copies of the motif were excluded from the totals. Controls were sites shifted by ±9 nucleotides, the 21 single-nucleotide variants, and other U|A bonds. By preset criteria, a positive species needed at least ten distinct junctions across three or more sites, at a junction rate at least three times that of the variants and five times those of the other controls. The all-gene analysis ranked every 7-mer and compared mate positions with those expected from template switching. In the time course, junction reads were regressed on reads through the bond within 150 sites, and the slope for a fixed share was simulated from the same counts.",
+        "outputs": "Counts of junction reads, distinct junctions, and sites with junctions in each species, and junction rates at the motif and at each type of control.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-ends",
+      "claim": "RNA 5′-end reads from *Clonostachys* and some *Fusarium* samples show an excess of the downstream fragments expected from cleavage at AU|ACGUU.",
+      "text": "A cleavage that releases the upstream fragment to form a circle should also leave a downstream fragment that begins with ACGUU (Fig. 1a). Such fragments were sought in published libraries [5] of uncapped RNA 5′ ends (cut ends) from *Clonostachys*, a mold that preys on other fungi. Cut ends reached four times background at 87 of 204 AU|ACGUU sites but at only 1.2% of all positions (Fig. 1c). In each of four runs, the motif ranked first among 7-mers by the fraction of its sites that were cleaved. The signal was precise, as the peak was one nucleotide wide and none of the 21 single-nucleotide variants of the motif exceeded twice background. In one set of extracts containing *Fusarium*, the genes that yield circles also had 4.0 times the expected level of cut ends at the motif. Finally, eight extracts that contained both *Clonostachys* and its prey *Botrytis* provided a control for cleavage after extraction, which should affect the mRNAs of both fungi. In these extracts, however, cut ends at the motif were enriched on *Clonostachys* mRNAs (5.6–9.2 times the expected level) but not on *Botrytis* mRNAs (0.4–1.1 times). This difference suggests that the *Clonostachys* mRNAs were cleaved before the two RNA pools mixed.",
+      "figures": [],
+      "limitations": "The cut ends could be artifacts of cleavage inside hyphae as samples thaw. The expected downstream fragments were not evident in other 5′-end data from *Fusarium* and *Cytospora* or in *Neurospora crassa* small RNAs.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Clonostachys 5′-end sequencing",
+            "source": "D5"
+          }
+        ],
+        "inputs": "Public adapter-ligated libraries of uncapped poly(A) RNA 5′ ends from four *Clonostachys* runs, eight extracts containing both *Clonostachys* and *Botrytis*, and eight extracts containing *Fusarium*. Further 5′-end data came from *Fusarium* fruiting bodies (a separate dataset), *F. oxysporum* and *Cytospora*.",
+        "method": "A custom program counted read 5′ ends at each 7-mer and, within each run, ranked the 7-mers (15,113 to 16,201 per run) by the fraction of sites cleaved. Single-nucleotide variants of the motif were the controls for sequence specificity. Where an extract contained both *Clonostachys* and *Botrytis*, the mRNAs of each were scored separately.",
+        "outputs": "Rank of each 7-mer in each run, and cut-end enrichment for each site and for each species within an extract.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-kept",
+      "claim": "Coding sequences from three fungal classes show that a few genes retain AU|ACGUU more often than expected from the encoded proteins and codon usage.",
+      "text": "To test whether the proposed cleavage motif has been retained during evolution, ten genes rich in AU|ACGUU sites were chosen in Hypocreales, the order that includes *Fusarium* and *Trichoderma* (class Sordariomycetes). Their orthologs from 88 genera of two other classes, Dothideomycetes and Leotiomycetes, contained 248 sites in coding sequence (Fig. 3a). This count far exceeded those obtained after shuffling synonymous codons (mean 52.8 sites, maximum 75), a control that preserves the encoded proteins and codon usage (Fig. 3a, b). By contrast, such enrichment was not seen for the reverse complement of the motif or in outgroup fungi. When genes were chosen and tested in the same way for nearly all 7-mers, the motif ranked seventh of 16,380 for enrichment in coding sequence (by z score). However, only some of the ten genes (two to about six per class) retained the motif outside Sordariomycetes. In Dothideomycetes, the enrichment was due to *FGSG_09412* and the kinase gene *RAN1*. Thus, *RAN1*, whose mRNA yields circle junctions in *Trichoderma reesei*, is among the genes that retain the motif most widely.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-kept-chart.svg",
+          "alt": "Bars show 248 observed AU|ACGUU sites against 52.8 expected in Dothideomycetes and Leotiomycetes and 254 against 52 in other Sordariomycetes, beside two sequences, with and without the motif, that encode the same protein.",
+          "caption": "In three fungal classes, a few genes retain the proposed cleavage motif AU|ACGUU more often than expected. (a) Bars compare motif sites in coding sequences with the mean after shuffling synonymous codons, a control that preserves proteins and codon usage. Orthologs of ten motif-rich genes chosen in the order Hypocreales contain 248 sites in Dothideomycetes and Leotiomycetes (52.8 expected, whisker marking the maximum of 75) and 254 in Sordariomycetes outside Hypocreales (52 expected). Only some of these genes retain the motif outside Sordariomycetes. (b) An illustrative swap of arginine codons disrupts the motif without changing the protein."
+        }
+      ],
+      "limitations": "Shared ancestry among genera may inflate the motif counts in coding sequence. The motif remained enriched without the two strongest genes, but its ranking among 7-mers fell from seventh to 366th.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Fungal genome assemblies",
+            "source": "D6"
+          }
+        ],
+        "inputs": "A set of 241 RefSeq and GenBank fungal assemblies, one per genus, with *F. graminearum* (GCF_000240135.3) as the reference. Genes were chosen in 24 Hypocreales genera and tested in 62 Dothideomycete and 26 Leotiomycete genera. Further comparisons used other Sordariomycetes, Chaetothyriales, Eurotiales, and 20 outgroup genera.",
+        "method": "DIAMOND reciprocal best hits to *F. graminearum* defined the orthologs. A custom program chose the ten genes by the Poisson *P* value of their site counts in coding sequence and flanks (200 nucleotides upstream and 400 downstream). The controls for coding sequence were 1,000 synonymous-codon shuffles and 200 shuffles that preserved dinucleotides at codon boundaries. The ranks in coding sequence and the count without the two strongest genes used ten shuffles. The control for flanks was the expectation from flanks genome-wide or the mean for single-nucleotide variants, whichever was larger. The tests of coding sequence, of flanks and of rank in flanks were preset, whereas the ranks in coding sequence and the analyses by gene and position were exploratory.",
+        "outputs": "Observed and expected site counts for each gene and fungal group, aligned site positions, and ranks among 7-mers.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-cutter",
+      "claim": "Genomes from three fungal classes often contain AU|ACGUU shortly after the stop codon of DUF6590, weakly implicating this MazF-like protein as the nuclease.",
+      "text": "In Sordariomycetes (the class of *Fusarium*, *Trichoderma*, and *Neurospora*), the gene most often followed by AU|ACGUU encodes DUF6590, a protein of unknown function that is predicted to fold like the sequence-specific endoribonuclease MazF. The motif lay within 400 nucleotides after a DUF6590 stop codon in 31 of 54 genera, compared with 1.6 genera expected by chance. For comparison, the next-ranked gene, which is single-copy, had such a site in 14 of 53 genera. Per gene copy, however, the lead of DUF6590 was smaller, because only 33 of its 103 copies across these genera had a site. The motif also followed DUF6590 in two other fungal classes. Moreover, in libraries of uncapped RNA 5′ ends from the mold *Clonostachys*, the DUF6590 mRNA itself had a peak of such ends at the motif (756 reads, compared with 0–5 at eight upstream positions). Together, the predicted fold and the recurring site give weak support to a model in which DUF6590 cleaves its own and other mRNAs at the motif. In this model, tRNA ligase may then close the upstream fragments into circles.",
+      "figures": [],
+      "limitations": "DUF6590 is untested as a nuclease, and its mRNA could merely be another enzyme’s target. Circular RNA junctions did not significantly track DUF6590 presence or mRNA level, and target sites persist in *Ampelomyces* lacking the gene.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Pfam DUF6590 family",
+            "source": "D7"
+          },
+          {
+            "name": "Fungal genome assemblies",
+            "source": "D6"
+          },
+          {
+            "name": "Carrier fungi RNA-seq",
+            "source": "D4"
+          }
+        ],
+        "inputs": "Pfam profile PF20233, 241 RefSeq and GenBank assemblies, annotated genomes of 54 Sordariomycete genera (one per genus), and 12 *Clonostachys* 5′-end libraries. RNA-seq came from the eight species of the junction analysis, from the DUF6590-lacking mold *Blumeria hordei* (SRR19091567, SRR19091568, and SRR19091571), and from six further DUF6590-encoding species (*F. oxysporum*, *Sclerotinia sclerotiorum*, *Botrytis cinerea*, *Aspergillus nidulans*, *A. fumigatus*, and *Talaromyces marneffei*).",
+        "method": "DUF6590 was sought with hmmsearch in annotated proteins (PF20233 gathering threshold) and in six-frame ORFs of at least 60 amino acids (E below 1e−5). Sites were counted within 400 nucleotides after stop codons, and read 5′ ends in *Clonostachys* DUF6590 mRNA were counted at the bond and at eight upstream positions. A one-sided Fisher exact test compared junction enrichment between the ten species with DUF6590 and the four distantly related species in which it was not detected. Expected junction reads were calculated from the *T. reesei* junction rate. A literature search covered reports of a motif-binding *Leishmania* nuclease [6], shared motifs at mRNA fragment ends in mice [7] and budding yeast [8], and unexplained mRNA end peaks in *F. oxysporum* [9].",
+        "outputs": "Presence of DUF6590 in each genome, presence of a downstream site in each genus, and observed and expected junction reads in each species.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If certain molds cleave some mRNAs at a seven-nucleotide motif, producing circular RNAs…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Do ribosomes stalled at the cleaved motif trigger a second cut that lets circles close?",
+        "rationale": "Circular RNAs might preserve a record of stalled translation that mRNA decay normally erases. An mRNA’s cap blocks circle closure, but cleavage within a coding sequence would leave ribosomes queued, and such queues can trigger upstream cuts whose uncapped 5′ ends are phosphorylated by Trl1 [10] during no-go decay. Trl1 is the yeast tRNA ligase [11], whose mold counterpart might then close circles with lengths set by ribosome spacing. An answer could show that mRNA quality control seals some fragments instead of destroying them."
+      },
+      {
+        "label": "Q2",
+        "question": "Can cuts at two copies of the motif splice an mRNA without the spliceosome?",
+        "rationale": "A pathway that cuts and rejoins mRNA could change which protein a gene makes, not just how much. In budding yeast, tRNA ligase joins the base-paired exons [12] of *HAC1* mRNA after two cuts by the nuclease Ire1. RNA structure helps determine which yeast Ire1 targets are spliced [13], so motif-rich mold mRNAs might splice too if folding aligns the pieces and prevents recutting. Such splicing could explain why certain genes retain the motif."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Fusarium RNA-seq runs",
+      "description": "RNase R-treated, total and poly(A) RNA-seq of *Fusarium graminearum*; total RNA-seq of *F. asiaticum*",
+      "accessions": [
+        {
+          "label": "SRR17344588",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17344588",
+          "note": null
+        },
+        {
+          "label": "SRR17344583",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17344583",
+          "note": null
+        },
+        {
+          "label": "SRR17344584",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17344584",
+          "note": null
+        },
+        {
+          "label": "SRR17344587",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17344587",
+          "note": null
+        },
+        {
+          "label": "SRR17344577",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17344577",
+          "note": null
+        },
+        {
+          "label": "SRR17344578",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17344578",
+          "note": null
+        },
+        {
+          "label": "SRR17344579",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17344579",
+          "note": null
+        },
+        {
+          "label": "SRR17344580",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17344580",
+          "note": null
+        },
+        {
+          "label": "SRR27452104",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR27452104",
+          "note": null
+        },
+        {
+          "label": "SRP399889",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRP399889",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Trichoderma, Neurospora RNA-seq",
+      "description": "rRNA-depleted or total RNA-seq of *Trichoderma reesei* and *Neurospora crassa*",
+      "accessions": [
+        {
+          "label": "SRR22114140",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22114140",
+          "note": null
+        },
+        {
+          "label": "SRR22114144",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22114144",
+          "note": null
+        },
+        {
+          "label": "SRR22114148",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22114148",
+          "note": null
+        },
+        {
+          "label": "SRR22966123",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22966123",
+          "note": null
+        },
+        {
+          "label": "SRR22966127",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22966127",
+          "note": null
+        },
+        {
+          "label": "SRR22966131",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22966131",
+          "note": null
+        },
+        {
+          "label": "SRR23061220",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23061220",
+          "note": null
+        },
+        {
+          "label": "SRR23061228",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23061228",
+          "note": null
+        },
+        {
+          "label": "SRR23061236",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23061236",
+          "note": null
+        },
+        {
+          "label": "SRR5621551",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5621551",
+          "note": null
+        },
+        {
+          "label": "SRR5621553",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5621553",
+          "note": null
+        },
+        {
+          "label": "SRR8065394",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8065394",
+          "note": null
+        },
+        {
+          "label": "SRR8065398",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8065398",
+          "note": null
+        },
+        {
+          "label": "SRR8065402",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8065402",
+          "note": null
+        },
+        {
+          "label": "SRR8065406",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8065406",
+          "note": null
+        },
+        {
+          "label": "SRR8065410",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8065410",
+          "note": null
+        },
+        {
+          "label": "SRR8065414",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8065414",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "DUF6590-lacking fungi RNA-seq",
+      "description": "RNA-seq of *S. cerevisiae*, *Komagataella phaffii*, *Mycosarcoma maydis*, and *S. pombe*",
+      "accessions": [
+        {
+          "label": "SRR22682038",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22682038",
+          "note": null
+        },
+        {
+          "label": "SRR22682039",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22682039",
+          "note": null
+        },
+        {
+          "label": "SRR22682040",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22682040",
+          "note": null
+        },
+        {
+          "label": "SRR24605046",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24605046",
+          "note": null
+        },
+        {
+          "label": "SRR24605054",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24605054",
+          "note": null
+        },
+        {
+          "label": "SRR24605062",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24605062",
+          "note": null
+        },
+        {
+          "label": "SRR26225320",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26225320",
+          "note": null
+        },
+        {
+          "label": "SRR26225326",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26225326",
+          "note": null
+        },
+        {
+          "label": "SRR26225332",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26225332",
+          "note": null
+        },
+        {
+          "label": "SRR38202813",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR38202813",
+          "note": null
+        },
+        {
+          "label": "SRR38202831",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR38202831",
+          "note": null
+        },
+        {
+          "label": "SRR38202849",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR38202849",
+          "note": null
+        },
+        {
+          "label": "SRR25915865",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25915865",
+          "note": null
+        },
+        {
+          "label": "SRR25915871",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25915871",
+          "note": null
+        },
+        {
+          "label": "SRR25915877",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25915877",
+          "note": null
+        },
+        {
+          "label": "SRR25915883",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25915883",
+          "note": null
+        },
+        {
+          "label": "SRR29363921",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29363921",
+          "note": null
+        },
+        {
+          "label": "SRR29363927",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29363927",
+          "note": null
+        },
+        {
+          "label": "SRR29363933",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29363933",
+          "note": null
+        },
+        {
+          "label": "SRR31657991",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31657991",
+          "note": null
+        },
+        {
+          "label": "SRR30711781",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30711781",
+          "note": null
+        },
+        {
+          "label": "SRR30711785",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30711785",
+          "note": null
+        },
+        {
+          "label": "SRR30711789",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30711789",
+          "note": null
+        },
+        {
+          "label": "SRR30711793",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30711793",
+          "note": null
+        },
+        {
+          "label": "SRR15880976",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15880976",
+          "note": null
+        },
+        {
+          "label": "SRR15880979",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15880979",
+          "note": null
+        },
+        {
+          "label": "SRR15880982",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15880982",
+          "note": null
+        },
+        {
+          "label": "SRR15880983",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15880983",
+          "note": null
+        },
+        {
+          "label": "SRR15880984",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15880984",
+          "note": null
+        },
+        {
+          "label": "SRR15880985",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15880985",
+          "note": null
+        },
+        {
+          "label": "SRR32138002",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32138002",
+          "note": null
+        },
+        {
+          "label": "SRR32138007",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32138007",
+          "note": null
+        },
+        {
+          "label": "SRR32138012",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32138012",
+          "note": null
+        },
+        {
+          "label": "SRR32138017",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32138017",
+          "note": null
+        },
+        {
+          "label": "SRR32138022",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32138022",
+          "note": null
+        },
+        {
+          "label": "SRR18673711",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR18673711",
+          "note": null
+        },
+        {
+          "label": "SRR18673735",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR18673735",
+          "note": null
+        },
+        {
+          "label": "SRR18673759",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR18673759",
+          "note": null
+        },
+        {
+          "label": "SRR36853343",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36853343",
+          "note": null
+        },
+        {
+          "label": "SRR36853357",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36853357",
+          "note": null
+        },
+        {
+          "label": "SRR36853371",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36853371",
+          "note": null
+        },
+        {
+          "label": "SRR36853385",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36853385",
+          "note": null
+        },
+        {
+          "label": "SRR36853399",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36853399",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Carrier fungi RNA-seq",
+      "description": "RNA-seq of DUF6590-carrying *Botrytis*, *Sclerotinia*, *F. oxysporum*, *Aspergillus*, and *Talaromyces* with 0–4 junction reads per species (only some of the listed runs were analyzed; SRR3482281 pools *Sclerotinia sclerotiorum* with *Macrophomina phaseolina* isolates, and its sample also lists *Colletotrichum truncatum*)",
+      "accessions": [
+        {
+          "label": "SRR35865558",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35865558",
+          "note": null
+        },
+        {
+          "label": "SRR31594097",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31594097",
+          "note": null
+        },
+        {
+          "label": "SRR38797795",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR38797795",
+          "note": null
+        },
+        {
+          "label": "SRR38797796",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR38797796",
+          "note": null
+        },
+        {
+          "label": "SRR3482281",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3482281",
+          "note": null
+        },
+        {
+          "label": "SRR3485026",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3485026",
+          "note": null
+        },
+        {
+          "label": "SRR3485027",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR3485027",
+          "note": null
+        },
+        {
+          "label": "SRR32931039",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32931039",
+          "note": null
+        },
+        {
+          "label": "SRR32931040",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32931040",
+          "note": null
+        },
+        {
+          "label": "SRR32931041",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32931041",
+          "note": null
+        },
+        {
+          "label": "SRR32931042",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32931042",
+          "note": null
+        },
+        {
+          "label": "SRR32931043",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32931043",
+          "note": null
+        },
+        {
+          "label": "SRR32931044",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32931044",
+          "note": null
+        },
+        {
+          "label": "SRR22271590",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22271590",
+          "note": null
+        },
+        {
+          "label": "SRR22271591",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22271591",
+          "note": null
+        },
+        {
+          "label": "SRR22271592",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22271592",
+          "note": null
+        },
+        {
+          "label": "SRR22271593",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22271593",
+          "note": null
+        },
+        {
+          "label": "SRR22271594",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22271594",
+          "note": null
+        },
+        {
+          "label": "SRR22271595",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22271595",
+          "note": null
+        },
+        {
+          "label": "SRR26419428",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26419428",
+          "note": null
+        },
+        {
+          "label": "SRR26419429",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26419429",
+          "note": null
+        },
+        {
+          "label": "SRR26419430",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26419430",
+          "note": null
+        },
+        {
+          "label": "SRR26419431",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26419431",
+          "note": null
+        },
+        {
+          "label": "SRR19811737",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19811737",
+          "note": null
+        },
+        {
+          "label": "SRR19811738",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19811738",
+          "note": null
+        },
+        {
+          "label": "SRR19811739",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19811739",
+          "note": null
+        },
+        {
+          "label": "SRR40427446",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR40427446",
+          "note": null
+        },
+        {
+          "label": "SRR40427447",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR40427447",
+          "note": null
+        },
+        {
+          "label": "SRR40427448",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR40427448",
+          "note": null
+        },
+        {
+          "label": "SRR36721402",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36721402",
+          "note": null
+        },
+        {
+          "label": "SRR36721403",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR36721403",
+          "note": null
+        },
+        {
+          "label": "SRR34779017",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34779017",
+          "note": null
+        },
+        {
+          "label": "SRR34779018",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34779018",
+          "note": null
+        },
+        {
+          "label": "SRR34779019",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34779019",
+          "note": null
+        },
+        {
+          "label": "SRR24464668",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24464668",
+          "note": null
+        },
+        {
+          "label": "SRR24464665",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24464665",
+          "note": null
+        },
+        {
+          "label": "SRR24464667",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24464667",
+          "note": null
+        },
+        {
+          "label": "SRR5028789",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5028789",
+          "note": null
+        },
+        {
+          "label": "SRR5028790",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5028790",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Clonostachys 5′-end sequencing",
+      "description": "Degradome libraries of *Clonostachys rosea* confronted with itself or with *Botrytis* or *Fusarium*",
+      "accessions": [
+        {
+          "label": "ERP135965",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=ERP135965",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Fungal genome assemblies",
+      "description": "RefSeq/GenBank assemblies of fungi with junctions and fungi with and without DUF6590 used for site and protein searches",
+      "accessions": [
+        {
+          "label": "GCF_000240135.3",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000240135.3/",
+          "note": null
+        },
+        {
+          "label": "GCF_000167675.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000167675.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000182925.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000182925.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_000146045.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000146045.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_000027005.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000027005.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000002945.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002945.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_000328475.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000328475.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_048999995.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_048999995.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_041146345.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041146345.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_005382405.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_005382405.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_003611215.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003611215.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000143535.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143535.2/",
+          "note": null
+        },
+        {
+          "label": "GCA_000146945.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000146945.2/",
+          "note": null
+        },
+        {
+          "label": "GCF_013085055.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_013085055.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000011425.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011425.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000002655.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002655.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_902827195.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902827195.2/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D7",
+      "name": "Pfam DUF6590 family",
+      "description": "Protein family profile for DUF6590, the proposed MazF-fold cutter",
+      "accessions": [
+        {
+          "label": "PF20233",
+          "url": "https://www.ebi.ac.uk/interpro/entry/pfam/PF20233/",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Kimmig et al. 2012, eLife. “The unfolded protein response in fission yeast modulates stability of select mRNAs to maintain protein homeostasis.” Mapping Ire1-dependent cleavage sites in *Schizosaccharomyces pombe* mRNAs revealed a UG/C consensus, with 34 of 39 sites lying within open reading frames.",
+      "authors": "Kimmig et al.",
+      "year": 2012,
+      "venue": "eLife",
+      "title": "The unfolded protein response in fission yeast modulates stability of select mRNAs to maintain protein homeostasis.",
+      "finding": "Mapping Ire1-dependent cleavage sites in *Schizosaccharomyces pombe* mRNAs revealed a UG/C consensus, with 34 of 39 sites lying within open reading frames.",
+      "doi": "10.7554/elife.00048",
+      "url": "https://doi.org/10.7554/elife.00048"
+    },
+    {
+      "number": 2,
+      "citation": "Le Thomas et al. 2021, Nature Communications. “Decoding non-canonical mRNA decay by the endoplasmic-reticulum stress sensor IRE1α.” Mapping endomotif-independent cleavage of two RNAs by phosphorylated oligomeric human IRE1α showed less restricted but reproducible processing, mostly at GC sites (60/69 TNFAIP8L1 reads).",
+      "authors": "Le Thomas et al.",
+      "year": 2021,
+      "venue": "Nature Communications",
+      "title": "Decoding non-canonical mRNA decay by the endoplasmic-reticulum stress sensor IRE1α.",
+      "finding": "Mapping endomotif-independent cleavage of two RNAs by phosphorylated oligomeric human IRE1α showed less restricted but reproducible processing, mostly at GC sites (60/69 TNFAIP8L1 reads).",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8674358/"
+    },
+    {
+      "number": 3,
+      "citation": "Masuda & Inouye 2017, Toxins. “Toxins of Prokaryotic Toxin-Antitoxin Systems with Sequence-Specific Endoribonuclease Activity.” This review of sequence-specific endoribonuclease toxins reported that archaeal *Haloquadratum walsbyi* MazF-hw cleaves the seven-base site UU^ACUCA, present in only 183 of 2610 ORFs.",
+      "authors": "Masuda & Inouye",
+      "year": 2017,
+      "venue": "Toxins",
+      "title": "Toxins of Prokaryotic Toxin-Antitoxin Systems with Sequence-Specific Endoribonuclease Activity.",
+      "finding": "This review of sequence-specific endoribonuclease toxins reported that archaeal *Haloquadratum walsbyi* MazF-hw cleaves the seven-base site UU^ACUCA, present in only 183 of 2610 ORFs.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5408214/"
+    },
+    {
+      "number": 4,
+      "citation": "Kim et al. 2024, mBio. “Edeine B1 produced by *Brevibacillus brevis* reduces the virulence of a plant pathogenic fungus by inhibiting mitochondrial respiration.” Edeine B1 from *Brevibacillus brevis* inhibited growth and protein synthesis of *Fusarium graminearum*, whose transcriptome was sequenced without edeine and 1, 2, and 4 hours after treatment.",
+      "authors": "Kim et al.",
+      "year": 2024,
+      "venue": "mBio",
+      "title": "Edeine B1 produced by *Brevibacillus brevis* reduces the virulence of a plant pathogenic fungus by inhibiting mitochondrial respiration.",
+      "finding": "Edeine B1 from *Brevibacillus brevis* inhibited growth and protein synthesis of *Fusarium graminearum*, whose transcriptome was sequenced without edeine and 1, 2, and 4 hours after treatment.",
+      "doi": "10.1128/mbio.01351-24",
+      "url": "https://doi.org/10.1128/mbio.01351-24"
+    },
+    {
+      "number": 5,
+      "citation": "Piombo et al. 2022, Applied and Environmental Microbiology. “Comparative Small RNA and Degradome Sequencing Provides Insights into Antagonistic Interactions in the Biocontrol Fungus *Clonostachys rosea*.” Small RNA and degradome sequencing of *Clonostachys rosea*, confronted with itself or with *Botrytis cinerea* or *Fusarium graminearum*, identified 201 potential gene targets of 282 differentially expressed small RNAs.",
+      "authors": "Piombo et al.",
+      "year": 2022,
+      "venue": "Applied and Environmental Microbiology",
+      "title": "Comparative Small RNA and Degradome Sequencing Provides Insights into Antagonistic Interactions in the Biocontrol Fungus *Clonostachys rosea*.",
+      "finding": "Small RNA and degradome sequencing of *Clonostachys rosea*, confronted with itself or with *Botrytis cinerea* or *Fusarium graminearum*, identified 201 potential gene targets of 282 differentially expressed small RNAs.",
+      "doi": "10.1128/aem.00643-22",
+      "url": "https://doi.org/10.1128/aem.00643-22"
+    },
+    {
+      "number": 6,
+      "citation": "Bhandari et al. 2011, FEBS Letters. “Ubiquitination of mRNA cycling sequence binding protein from *Leishmania donovani* (LdCSBP) modulates the RNA endonuclease activity of its Smr domain.” *Leishmania donovani* LdCSBP bound an octanucleotide-containing S-phase mRNA UTR via CCCH zinc fingers, and its Smr domain cleaved RNA, an activity reduced by ubiquitination.",
+      "authors": "Bhandari et al.",
+      "year": 2011,
+      "venue": "FEBS Letters",
+      "title": "Ubiquitination of mRNA cycling sequence binding protein from *Leishmania donovani* (LdCSBP) modulates the RNA endonuclease activity of its Smr domain.",
+      "finding": "*Leishmania donovani* LdCSBP bound an octanucleotide-containing S-phase mRNA UTR via CCCH zinc fingers, and its Smr domain cleaved RNA, an activity reduced by ubiquitination.",
+      "doi": "10.1016/j.febslet.2011.02.007",
+      "url": "https://doi.org/10.1016/j.febslet.2011.02.007"
+    },
+    {
+      "number": 7,
+      "citation": "Bracken et al. 2011, Nucleic Acids Research. “Global analysis of the mammalian RNA degradome reveals widespread miRNA-dependent and miRNA-independent endonucleolytic cleavage.” Degradome sequencing of mouse tissues found widespread miRNA-independent endonucleolytic cleavage, including cleavage of a group of mRNAs within a CA-repeat consensus sequence.",
+      "authors": "Bracken et al.",
+      "year": 2011,
+      "venue": "Nucleic Acids Research",
+      "title": "Global analysis of the mammalian RNA degradome reveals widespread miRNA-dependent and miRNA-independent endonucleolytic cleavage.",
+      "finding": "Degradome sequencing of mouse tissues found widespread miRNA-independent endonucleolytic cleavage, including cleavage of a group of mRNAs within a CA-repeat consensus sequence.",
+      "doi": "10.1093/nar/gkr110",
+      "url": "https://doi.org/10.1093/nar/gkr110"
+    },
+    {
+      "number": 8,
+      "citation": "Peach et al. 2015, Nucleic Acids Research. “Global analysis of RNA cleavage by 5′-hydroxyl RNA sequencing.” Sequencing 5′-hydroxyl RNA ends in budding yeast found several mRNA fragments accumulating during the unfolded protein response, some sharing a sequence motif possibly directing cleavage.",
+      "authors": "Peach et al.",
+      "year": 2015,
+      "venue": "Nucleic Acids Research",
+      "title": "Global analysis of RNA cleavage by 5′-hydroxyl RNA sequencing.",
+      "finding": "Sequencing 5′-hydroxyl RNA ends in budding yeast found several mRNA fragments accumulating during the unfolded protein response, some sharing a sequence motif possibly directing cleavage.",
+      "doi": "10.1093/nar/gkv536",
+      "url": "https://doi.org/10.1093/nar/gkv536"
+    },
+    {
+      "number": 9,
+      "citation": "Chen et al. 2014, PLoS ONE. “Exploring MicroRNA-Like Small RNAs in the Filamentous Fungus *Fusarium oxysporum*.” Degradome sequencing of *Fusarium oxysporum* showed the 16 strongest high peak-to-total cleavage signals, mostly in 3′ UTRs, had no complementary small RNAs.",
+      "authors": "Chen et al.",
+      "year": 2014,
+      "venue": "PLoS ONE",
+      "title": "Exploring MicroRNA-Like Small RNAs in the Filamentous Fungus *Fusarium oxysporum*.",
+      "finding": "Degradome sequencing of *Fusarium oxysporum* showed the 16 strongest high peak-to-total cleavage signals, mostly in 3′ UTRs, had no complementary small RNAs.",
+      "doi": "10.1371/journal.pone.0104956",
+      "url": "https://doi.org/10.1371/journal.pone.0104956"
+    },
+    {
+      "number": 10,
+      "citation": "Navickas et al. 2020, Nature Communications. “No-Go Decay mRNA cleavage in the ribosome exit tunnel produces 5′-OH ends phosphorylated by Trl1.” On mRNAs truncated in vivo by a ribozyme, cleavage started at the third collided ribosome and released 5′-hydroxyl fragments, which Trl1 phosphorylated before their degradation.",
+      "authors": "Navickas et al.",
+      "year": 2020,
+      "venue": "Nature Communications",
+      "title": "No-Go Decay mRNA cleavage in the ribosome exit tunnel produces 5′-OH ends phosphorylated by Trl1.",
+      "finding": "On mRNAs truncated in vivo by a ribozyme, cleavage started at the third collided ribosome and released 5′-hydroxyl fragments, which Trl1 phosphorylated before their degradation.",
+      "doi": "10.1038/s41467-019-13991-9",
+      "url": "https://doi.org/10.1038/s41467-019-13991-9"
+    },
+    {
+      "number": 11,
+      "citation": "Peschek and Walter 2019, eLife. “tRNA ligase structure reveals kinetic competition between non-conventional mRNA splicing and mRNA decay.” Mutational analyses of Trl1, the yeast tRNA ligase, uncovered kinetic competition between RNA ligation and degradation during *HAC1* mRNA splicing.",
+      "authors": "Peschek and Walter",
+      "year": 2019,
+      "venue": "eLife",
+      "title": "tRNA ligase structure reveals kinetic competition between non-conventional mRNA splicing and mRNA decay.",
+      "finding": "Mutational analyses of Trl1, the yeast tRNA ligase, uncovered kinetic competition between RNA ligation and degradation during *HAC1* mRNA splicing.",
+      "doi": "10.7554/elife.44199",
+      "url": "https://doi.org/10.7554/elife.44199"
+    },
+    {
+      "number": 12,
+      "citation": "Gonzalez et al. 1999, The EMBO Journal. “Mechanism of non‐spliceosomal mRNA splicing in the unfolded protein response pathway.” In reconstituted splicing of *Saccharomyces cerevisiae* *HAC1* mRNA, the exons stayed base-paired after cleavage by Ire1 and were joined by tRNA ligase.",
+      "authors": "Gonzalez et al.",
+      "year": 1999,
+      "venue": "The EMBO Journal",
+      "title": "Mechanism of non‐spliceosomal mRNA splicing in the unfolded protein response pathway.",
+      "finding": "In reconstituted splicing of *Saccharomyces cerevisiae* *HAC1* mRNA, the exons stayed base-paired after cleavage by Ire1 and were joined by tRNA ligase.",
+      "doi": "10.1093/emboj/18.11.3119",
+      "url": "https://doi.org/10.1093/emboj/18.11.3119"
+    },
+    {
+      "number": 13,
+      "citation": "Li et al. 2018, eLife. “Engineering ER-stress dependent non-conventional mRNA splicing.” RNA structural features separated Ire1 splicing substrates from decay substrates, and a *Schizosaccharomyces pombe* cleavage substrate was engineered into a splicing substrate.",
+      "authors": "Li et al.",
+      "year": 2018,
+      "venue": "eLife",
+      "title": "Engineering ER-stress dependent non-conventional mRNA splicing.",
+      "finding": "RNA structural features separated Ire1 splicing substrates from decay substrates, and a *Schizosaccharomyces pombe* cleavage substrate was engineered into a splicing substrate.",
+      "doi": "10.7554/elife.35388",
+      "url": "https://doi.org/10.7554/elife.35388"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

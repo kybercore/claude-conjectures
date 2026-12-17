@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Conjecture",
+  "description": "One entry of Claude Conjectures. Every key is always present: a missing value is null, a missing list is []. Text fields hold Markdown; [n] in them cites references[n-1], and 'Fig. n' refers to the figure with that number.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "short_title", "teaser", "status", "being_tested", "catalog", "chapter", "position", "topics", "related", "source", "significance", "summary", "main_figure", "outcome", "evidence", "validation", "follow_ups", "data_sources", "references", "acknowledgments", "disclosure"],
+  "properties": {
+    "id": { "type": "integer", "minimum": 1, "description": "The site's permanent number for this conjecture." },
+    "title": { "$ref": "#/$defs/text", "description": "The conjecture itself, as one sentence." },
+    "short_title": { "$ref": "#/$defs/text" },
+    "teaser": { "$ref": "#/$defs/text", "description": "One-sentence summary from the catalog card." },
+    "status": { "enum": ["conjecture", "finding", "refuted"], "description": "'finding' means supported by experiment; 'conjecture' means not yet confirmed." },
+    "being_tested": { "type": "boolean" },
+    "catalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "title"],
+      "properties": { "slug": { "$ref": "#/$defs/slug" }, "title": { "$ref": "#/$defs/text" } }
+    },
+    "chapter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["number", "slug", "title"],
+      "properties": {
+        "number": { "type": "integer", "minimum": 1 },
+        "slug": { "$ref": "#/$defs/slug" },
+        "title": { "$ref": "#/$defs/text" }
+      }
+    },
+    "position": { "type": "integer", "minimum": 1, "description": "Place within the chapter, in the site's order." },
+    "topics": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+    "related": { "type": "array", "items": { "type": "integer" }, "description": "IDs of related conjectures." },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "version", "released_at", "first_released_at", "content_sha256", "cite_as"],
+      "properties": {
+        "url": { "$ref": "#/$defs/url" },
+        "version": { "type": "integer", "minimum": 1 },
+        "released_at": { "$ref": "#/$defs/timestamp" },
+        "first_released_at": { "$ref": "#/$defs/timestamp" },
+        "content_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "Hash published by the site for this version." },
+        "cite_as": { "$ref": "#/$defs/text" }
+      }
+    },
+    "significance": { "$ref": "#/$defs/text", "description": "What would follow if the conjecture is true." },
+    "summary": { "$ref": "#/$defs/text" },
+    "main_figure": { "$ref": "#/$defs/figure" },
+    "outcome": {
+      "description": "Experimental status, when the site reports one.",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["label", "detail", "result", "figure"],
+          "properties": {
+            "label": { "$ref": "#/$defs/text" },
+            "detail": { "$ref": "#/$defs/optional_text" },
+            "result": { "$ref": "#/$defs/optional_text" },
+            "figure": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/figure" }] }
+          }
+        }
+      ]
+    },
+    "evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/section" }, "description": "Evidence for the conjecture, labeled E1, E2, ..." },
+    "validation": { "type": "array", "items": { "$ref": "#/$defs/section" }, "description": "Laboratory experiments, labeled V1, V2, ..." },
+    "follow_ups": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["premise", "items"],
+      "properties": {
+        "premise": { "$ref": "#/$defs/text" },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "question", "rationale"],
+            "properties": {
+              "label": { "type": "string", "pattern": "^Q[1-9][0-9]*$" },
+              "question": { "$ref": "#/$defs/text" },
+              "rationale": { "$ref": "#/$defs/text" }
+            }
+          }
+        }
+      }
+    },
+    "data_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "name", "description", "accessions", "table"],
+        "properties": {
+          "label": { "type": "string", "pattern": "^D[1-9][0-9]*$" },
+          "name": { "$ref": "#/$defs/text" },
+          "description": { "$ref": "#/$defs/optional_text" },
+          "accessions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["label", "url", "note"],
+              "properties": {
+                "label": { "$ref": "#/$defs/text" },
+                "url": { "$ref": "#/$defs/url" },
+                "note": { "$ref": "#/$defs/optional_text" }
+              }
+            }
+          },
+          "table": {
+            "description": "Accessions given as a table (a few conjectures only).",
+            "oneOf": [
+              { "type": "null" },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["columns", "rows"],
+                "properties": {
+                  "columns": { "type": "array", "items": { "type": "string" } },
+                  "rows": { "type": "array", "items": { "type": "array", "items": { "type": "string" } } }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["number", "citation", "authors", "year", "venue", "title", "finding", "doi", "url"],
+        "properties": {
+          "number": { "type": "integer", "minimum": 1 },
+          "citation": { "$ref": "#/$defs/text", "description": "The full reference as published. The parsed fields below are null when it doesn't follow the usual pattern." },
+          "authors": { "$ref": "#/$defs/optional_text" },
+          "year": { "type": ["integer", "null"] },
+          "venue": { "$ref": "#/$defs/optional_text" },
+          "title": { "$ref": "#/$defs/optional_text" },
+          "finding": { "$ref": "#/$defs/optional_text", "description": "What the cited work showed, in the site's words." },
+          "doi": { "$ref": "#/$defs/optional_text" },
+          "url": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/url" }] }
+        }
+      }
+    },
+    "acknowledgments": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+    "disclosure": { "$ref": "#/$defs/optional_text", "description": "For example, a related patent application." }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "optional_text": { "type": ["string", "null"], "minLength": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "url": { "type": "string", "pattern": "^https?://\\S+$" },
+    "timestamp": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "figure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["number", "file", "alt", "caption"],
+      "properties": {
+        "number": { "type": ["integer", "null"], "description": "The number the text cites, as in 'Fig. 2'. Null for the outcome image." },
+        "file": { "type": "string", "pattern": "^figures/[A-Za-z0-9_.-]+$", "description": "Path relative to the conjecture's folder." },
+        "alt": { "$ref": "#/$defs/text", "description": "Description of what the figure shows, usable without opening it." },
+        "caption": { "$ref": "#/$defs/optional_text" }
+      }
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "source_id", "claim", "text", "figures", "limitations", "protocol"],
+      "properties": {
+        "label": { "type": "string", "pattern": "^[EV][1-9][0-9]*$" },
+        "source_id": { "$ref": "#/$defs/text", "description": "The site's own ID for this block." },
+        "claim": { "$ref": "#/$defs/text", "description": "What this section shows, as one sentence." },
+        "text": { "$ref": "#/$defs/text" },
+        "figures": { "type": "array", "items": { "$ref": "#/$defs/figure" } },
+        "limitations": { "$ref": "#/$defs/optional_text" },
+        "protocol": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["data", "inputs", "method", "outputs", "test", "controls", "replicates"],
+          "properties": {
+            "data": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["name", "source"],
+                "properties": {
+                  "name": { "$ref": "#/$defs/text" },
+                  "source": { "type": ["string", "null"], "pattern": "^D[1-9][0-9]*$", "description": "Label of the data source with exactly this name; null when the site uses a name that isn't listed there." }
+                }
+              }
+            },
+            "inputs": { "$ref": "#/$defs/optional_text" },
+            "method": { "$ref": "#/$defs/optional_text" },
+            "outputs": { "$ref": "#/$defs/optional_text" },
+            "test": { "$ref": "#/$defs/optional_text" },
+            "controls": { "$ref": "#/$defs/optional_text" },
+            "replicates": { "$ref": "#/$defs/optional_text" }
+          }
+        }
+      }
+    }
+  }
+}

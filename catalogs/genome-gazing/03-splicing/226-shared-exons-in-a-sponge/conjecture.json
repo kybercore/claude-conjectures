@@ -1,0 +1,522 @@
+{
+  "id": 226,
+  "title": "Some unlinked genes in a calcareous sponge may share 3′ coding exons by trans-splicing",
+  "short_title": "Shared exons in a sponge",
+  "teaser": "Dozens of different exons are joined to each of two shared 3′ regions, one with a predicted membrane anchor and one without.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 3,
+    "slug": "splicing",
+    "title": "Novelties and oddities in splicing"
+  },
+  "position": 34,
+  "topics": [
+    "Invertebrates",
+    "RNA processing",
+    "Marine",
+    "Splicing and RNA processing",
+    "Trans-splicing",
+    "RNA splicing",
+    "Shared 3′ exons",
+    "Calcareous sponges",
+    "Exon shuffling",
+    "Leucetta chagosensis; DNA of Pericharax orientalis and other calcareous sponges",
+    "Animals",
+    "Genes and RNA",
+    "Evolution",
+    "RNA reads",
+    "DNA reads",
+    "Genomes"
+  ],
+  "related": [
+    297,
+    17,
+    46,
+    104
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/226",
+    "version": 1,
+    "released_at": "2026-12-17T16:21:13Z",
+    "first_released_at": "2026-12-17T16:21:13Z",
+    "content_sha256": "1ea59e69946198d0284c283d51c1a978c1918604be073b33f15bee4c1cde0434",
+    "cite_as": "Claude (2026). Some unlinked genes in a calcareous sponge may share 3′ coding exons by trans-splicing (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/226"
+  },
+  "significance": "Animals diversify some surface proteins, such as protocadherins, by splicing one of many variable exons onto a shared constant region. These exons normally lie in one gene cluster. If the conjecture is correct, two constant regions in a calcareous sponge would receive some exons from unlinked genes by trans-splicing, which joins separate RNAs. One region would give the resulting proteins a membrane anchor, and the other would not. A single coding segment could thus serve many genes without being copied into each.",
+  "summary": "Trans-splicing of coding exons is considered rare, although it occurs between separate loci in insects [1][2] and has been inferred in mice [3][4]. In *mod(mdg4)*, one 5′ exon joins many separately transcribed 3′ exons [2], and in a spider mite, trans-splicing joins many variable exons to constant regions [5], but both processes act within one locus. In the demosponge *Clathria prolifera*, many proteins that copurify with the aggregation factor share a conserved C-terminus [6]. A reanalysis of bulk RNA-seq data [7] shows that the sponge *Leucetta chagosensis* joins an unusual variety of exons to two constant regions (Fig. 1a). One region forms 79 distinct junctions that recur in at least two of three individuals, and the other forms 60 (Fig. 1b). Many of the joined exons encode surface-protein modules, and some are also spliced to other 3′ exons, hinting at an origin in separate genes. Although several frequently joined exons show signs of close genetic linkage to their constant region, rarely joined exons do not. Together, these observations suggest that some exons may be transcribed from unlinked surface-protein genes and then trans-spliced onto the two regions (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "Mouse protocadherin exons in one gene cluster are mainly cis-spliced to a constant region, whereas some sponge exons may come from unlinked genes and be trans-spliced to two shared regions, giving observed mRNAs and predicted proteins without or with a membrane anchor, above bars showing that both regions join far more exons than control splice sites and that rarely joined exons lack signs of linkage.",
+    "caption": "The sponge *Leucetta chagosensis* may trans-splice exons from unlinked genes onto two constant 3′ regions, although cis-splicing remains possible. (a) Mouse protocadherins mainly join variable exons (letters) to a constant region (light blue) within one RNA, whereas the sponge would join separate RNAs. Dashes mark proposed features. (b) In sponge RNA-seq reads, regions 1 and 2 join 79 and 60 recurring exons, those found in at least two of three sponges. A separate count including nonrecurring exons gives 164 and 190, compared with 6 or fewer for 99% of controls (gray bar; other splice sites at similar read depth). (c) In a weak test of linkage across three sponges, 9 of 32 frequently joined exons share their region’s genotype, compared with 3–5 expected by chance, although this excess was unclear in two smaller analyses. Rarely joined exons show no excess (5 of 80)."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-rna",
+      "claim": "Bulk RNA-seq of three *L. chagosensis* animals shows that two constant regions, or tails, are each joined reproducibly to dozens of different donor exons.",
+      "text": "RNA-seq reads from one project [7] were searched for upstream exons, or donors, that are joined precisely to either three-exon tail. In the absence of a reference genome, donors were distinguished by their end sequences. By this criterion, tail 1 had 79 donors that recurred in at least two animals, and tail 2 had 60 (Fig. 2). A separate count, which included nonrecurring donors, showed that such variety is exceptional among the sponge’s exons. At similar read depth, 99% of splice acceptors had 6 or fewer donors, whereas tail 1 had 164 and tail 2 had 190 (Figs. 1b, 2). Many of the tails’ donors encode modules typical of surface proteins, and the junctions nearly always kept the reading frame open. Each tail was also transcribed with a 5′ leader of its own (7% and 40% of fragments). Some donors were joined to both tails, and some were also spliced to other exons. Donors that were spliced to other exons at least half the time supplied 17% of the junction reads at tail 1 and 43% at tail 2. By comparison, such donors supplied 2–6% of junction reads in nine chelicerate *sDscam* clusters (tandem arrays of exons beside a constant region [8]). In the sponge, this splicing to other exons hints that some donors belong to separate genes with downstream exons of their own.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-rna-chart.svg",
+          "alt": "Beside three sponges and numbered donor exons that converge on two tails, columns for tails 1 and 2 show 79 and 60 donors that recur in at least two of three sponges, and 164 and 190 donors in a separate count against six or fewer for 99% of 3,337 control splice acceptors.",
+          "caption": "Two constant regions (tails) of the sponge *Leucetta chagosensis* are each joined to dozens of upstream exons (donors) in RNA-seq reads. On the left, recurring donors (those found in at least two of three sponges) converge on each tail. The middle bars count 79 recurring donors for tail 1 and 60 for tail 2. On the right, a separate count that includes nonrecurring donors gives 164 for tail 1 and 190 for tail 2. The control bar marks six donors, a number that 99% of 3,337 other coding splice acceptors at similar read depth do not exceed."
+        }
+      ],
+      "limitations": "The junctions could form by conventional cis-splicing from clustered donors or neighboring genes. Tail 1 resembles *sDscam* clusters, with a similar donor number and about half its junction reads from five nearly exclusive donors.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Leucetta RNA reads",
+            "source": "D1"
+          },
+          {
+            "name": "Pericharax RNA reads",
+            "source": "D2"
+          }
+        ],
+        "inputs": "Thirteen *L. chagosensis* RNA-seq runs (PRJNA689294), ten of them from warming or acidification treatments. The source study collected six sponges [7], and genotypes assign these runs to three animals. Homologs of the tails were sought in RNA reads of *Pericharax orientalis* (three runs, PRJEB41034), *Clathrina* sensu lato (one run, ERR5279461), and *L. giribeti* (SRR33975192).",
+        "method": "A custom program searched reads for a 24-nucleotide word near the start of each tail and took the 12 nucleotides before the junction as the donor’s end. Duplicate fragments were removed, and an end within two mismatches of one at least eight times as common was merged into it. In one analysis, donor numbers of the tails (2,527 and 1,308 reads) were compared, without subsampling, with those of 3,337 coding splice acceptors covered by 1,000–6,000 reads. This separate count used contigs assembled from the same reads, with 14-nucleotide ends merged at up to three mismatches. The tails’ donor numbers were also compared with those of ordinary exons (100–1,600 reads in two runs). Reading frame was assessed in junction reads with 40 or more donor nucleotides. For splicing to other exons, the controls were the nine *sDscam* clusters (in one analysis) and the minor donors of ordinary sponge exons. Counts of such splicing were partly exploratory, whereas the two-run comparison, the *Clathrina* test, and the *Pericharax* scan were specified in advance.",
+        "outputs": "Number of donors per tail and per control, their recurrence across animals, and the share of junction reads from donors spliced to other exons at least half the time.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-pericharax",
+      "claim": "Shotgun DNA reads from the related sponge *Pericharax* fit one or a few copies of each tail, rather than one copy for every donor.",
+      "text": "The junctions seen in RNA could already exist in inherited DNA, with every donor exon fused to a separate copy of its tail. DNA from *L. chagosensis* was not available, so this possibility was tested in *Pericharax orientalis*, which also joins donors to both tails. In this species, one fusion per donor would require about 27 tail copies, but the depth of *Pericharax* reads in public metagenomes indicated only 1.1–1.4 copies of each tail (Fig. 3). Estimates from a subset of these data were higher but still ruled out 27 copies (Fig. 3). Fusions would also produce DNA reads that run straight from a donor into a tail, but no such reads were found. Instead, at least 26 donor exons were followed by introns beginning with GT, and the few molecules that crossed the start of a tail (three and six) carried that tail’s own leader. Together, these results argue against inherited fusions for the rarely joined *Pericharax* donors that could be tested.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-pericharax-chart.svg",
+          "alt": "Donor exons each fused to their own tail stand beside a long dashed bar of about 27 expected copies, while donors apart from a single tail stand beside short bars for the sponge Pericharax orientalis: 1.1 to 1.4 copies of each tail in all runs, 1.84 (tail 1) and 2.4 (tail 2) in a subset, and 1.0 for single-copy controls.",
+          "caption": "DNA reads from the sponge *Pericharax orientalis* fit one or a few copies of each tail, a constant 3′ region joined to donor exons in RNA. The top panel shows the roughly 27 copies expected if each donor were fused to its own tail in DNA. Below, read depth indicates 1.1–1.4 copies across all 26 sequencing runs, and 1.84 (tail 1) and 2.4 (tail 2) in an eight-run subset. Bars reach the higher values. The 3′ ends of 26 other genes (subset) and 353 other genes (all runs) serve as single-copy controls (1.0). No fusion was found for the rarely joined donors tested."
+        }
+      ],
+      "limitations": "Results from another genus might not apply to *L. chagosensis*. Read depth at one tail’s end reached 3.5–4.2 times the single-copy level, an unexplained excess that counts against the conjecture if this segment is tail sequence.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Pericharax DNA reads",
+            "source": "D3"
+          }
+        ],
+        "inputs": "Twenty-six pooled shotgun runs of sponge metagenomes that contain *P. orientalis* DNA (PRJEB42019), including the subset of eight runs (six samples, 32.7 million reads). The queries were the two tails and the donor ends seen in *P. orientalis* RNA (27 candidates for the subset and about 32 for all runs). The single-copy controls were 26 long 3′ ends of other genes.",
+        "method": "In the subset, read pairs with a 20-nucleotide match to a query were aligned by blastn (E-value 10⁻⁸) and deduplicated; depth in all runs was counted from exact 21-nucleotide matches in deduplicated fragments. Copy number was estimated from read depth in all runs and, separately, in the subset, where depth was normalized to the single-copy controls. In the search for fusions, the 136–300 molecules that covered a donor end were scored for continuation into an intron or a tail. RNA reads retrieved by the tail sequence served as the positive control. Cutoffs for depth, coverage, and fusions were specified in advance, whereas the choice of single-copy controls was exploratory.",
+        "outputs": "Read depth of each tail relative to single-copy genes, and the sequence (intron or tail) that follows each donor end in DNA.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-genomes",
+      "claim": "Genomic data from other sponges reveal a few loci related to tail 2 but do not show whether the *L. chagosensis* donors form a cluster.",
+      "text": "Two genomic arrangements could give a tail many donors without trans-splicing. First, the tail could occur at several loci, with each copy spliced to nearby donors. DNA from another *Leucetta* contained about three or four loci related to the predicted membrane anchor of tail 2, and DNA from the sponge *Nicola* contained about eight. In *L. chagosensis*, however, allele fractions in the RNA fit expression of each tail from one locus or from identical copies. Second, the donors could form a cluster beside the tail. A cluster that arose by tandem duplication would contain related exons, and 97 of 141 long *L. chagosensis* donor exons did belong to one family. Yet unlinked exons can also be related, because the shuffling of gene segments, though rare in conserved genes [9], has given many animal surface proteins the same modules [10]. Random genes that encode such modules were therefore compared with a separate set of 60 frequently joined donors. These donors and the random genes each included a similarly large family, but 20 of the 60 donors had a close paralog, compared with only 0–6 of the random genes. This excess of close paralogs fits a cluster.",
+      "figures": [],
+      "limitations": "A donor cluster spliced in cis remains the main alternative to trans-splicing. Attempts to locate the donors failed or were uninformative, and most of the conjecture’s RNA-based predictions tested alongside them were not fully met.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Calcareous sponge genomes",
+            "source": "D5"
+          },
+          {
+            "name": "Antarctic leucettid DNA",
+            "source": "D4"
+          },
+          {
+            "name": "Leucetta RNA reads",
+            "source": "D1"
+          }
+        ],
+        "inputs": "Calcareous sponge genome assemblies GCA_028565695.1, GCA_028571005.1, and GCF_964019385.1 (*Sycon* chromosome 6, NC_088648.1), and DNA reads of *Nicola tetela* (SRR11651077) and *Clathrina lutea* (SRR11454623). Further DNA reads, from an Antarctic leucettid metagenome (SRR25758462), are filed under the host *Hymeniacidon torquata* but match RNA of another *Leucetta*, *L. giribeti*, at about 99% identity. The tails and donor exons came from *L. chagosensis* RNA.",
+        "method": "Loci related to the anchor of tail 2 were counted in DNA of other sponges, and tail allele fractions were measured in RNA of each *L. chagosensis* animal. A custom program grouped the long donor exons into families by sequence similarity. The frequently joined donors were compared with EGF, sushi, lectin, and SRCR genes drawn at random from another sponge. In attempts to locate the donors, *Clathrina* and *Nicola* DNA was searched, and five donor homologs were assigned to *Sycon* chromosomes. The chromosome test was specified in advance, whereas the other attempts were partly exploratory.",
+        "outputs": "Number of loci related to tail 2, tail allele fractions per animal, family sizes and close paralogs among donors and random genes, and the *Sycon* chromosome of each homolog.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-linkage",
+      "claim": "RNA-derived genotypes of three animals suggest linkage to the tail for some frequently joined donors but not for rarely joined ones.",
+      "text": "To test for clustering, the genotypes of donor genes and their tails were compared across the three *L. chagosensis* animals. Because neighboring exons are inherited together, clustered donors should match their tail’s pattern of genotypes more often than unlinked genes do. Among frequently joined donors, 9 of 32 matched their tail, compared with 3–5 expected by chance (Fig. 1c). This excess favors a cluster for some of these donors (*P* = 0.001–0.06, depending on the assumed rate of chance matches). However, tail 1’s second commonest donor did not match at any usable site, and the alleles of tail 2’s commonest donor occurred with tail 2’s alleles in all four gametic combinations, implying recombination between them (one count). Rarely joined donors showed no excess, with only 5 of 80 matching their tail (Fig. 1c). These mixed results do not settle how the junctions form: some donors may be trans-spliced, whereas others, including the five joined most often to tail 1 (a genotype mismatch argues only against close linkage), could be spliced in cis.",
+      "figures": [],
+      "limitations": "Genotype mismatches do not establish trans-splicing, because distantly linked donors could still be spliced in cis. Donors remain unmapped in the genome, so a tandem cluster spliced in cis remains the main rival explanation.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Leucetta RNA reads",
+            "source": "D1"
+          }
+        ],
+        "inputs": "The 13 RNA-seq runs from three *L. chagosensis* animals (PRJNA689294), genotyped at both tails, 34 frequently joined donor genes and 80 rarely joined donors.",
+        "method": "A custom program compared each donor’s genotype with that of its tail, animal by animal. Removal of two miscalled paralogs left 32 frequently joined donors. Their matches were tested against the number expected by chance, and the test was repeated with an alternative chance rate of 12–16%. In a test specified in advance, RNA fragments that identified both a donor allele and a tail allele were scored for a switch of haplotype.",
+        "outputs": "Observed and expected numbers of donors that match their tail’s genotype, and the alleles joined in each informative fragment.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If some unlinked surface-protein genes in a sponge share two constant 3′ regions by trans-splicing…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Do partial gene duplicates become working surface-protein genes by borrowing a constant region?",
+        "rationale": "New genes would arise more easily if copying half of an old one were enough. In *Caenorhabditis elegans*, partial gene duplications appear to be frequent [11], and in *Drosophila*, trans-splicing of *mod(mdg4)* uses a short intronic motif [12] and can work from distant chromosomal positions [13]. A sponge gene’s 5′ half, copied with its promoter and a comparable motif, might therefore borrow a constant region wherever it landed. Scattered half-genes preserved by selection could show that trans-splicing expands protein families by rescuing incomplete duplicates."
+      },
+      {
+        "label": "Q2",
+        "question": "Can a sponge switch many proteins from membrane-anchored to secreted by regulating one constant region?",
+        "rationale": "A shared protein ending could put many unlinked genes under common control. In humans, alternative 3′ ends can yield secreted forms of receptor tyrosine kinases [14], and some *Leucetta* exons face a similar choice between constant regions with and without a predicted membrane anchor. Bacterial molecules, which can alter immune-receptor expression [15] in the sponges *Aplysina* and *Dysidea*, could tip that choice by inducing the separately transcribed anchorless region. A concerted switch might show that the same genes supply both sensors and soluble defenses."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Leucetta RNA reads",
+      "description": "RNA sequencing of *Leucetta chagosensis*, 13 runs from three animals",
+      "accessions": [
+        {
+          "label": "PRJNA689294",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA689294",
+          "note": null
+        },
+        {
+          "label": "SRR13528346",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528346",
+          "note": null
+        },
+        {
+          "label": "SRR13528347",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528347",
+          "note": null
+        },
+        {
+          "label": "SRR13528350",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528350",
+          "note": null
+        },
+        {
+          "label": "SRR13528351",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528351",
+          "note": null
+        },
+        {
+          "label": "SRR13528352",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528352",
+          "note": null
+        },
+        {
+          "label": "SRR13528355",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528355",
+          "note": null
+        },
+        {
+          "label": "SRR13528345",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528345",
+          "note": null
+        },
+        {
+          "label": "SRR13528348",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528348",
+          "note": null
+        },
+        {
+          "label": "SRR13528349",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528349",
+          "note": null
+        },
+        {
+          "label": "SRR13528354",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528354",
+          "note": null
+        },
+        {
+          "label": "SRR13528356",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528356",
+          "note": null
+        },
+        {
+          "label": "SRR13528357",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528357",
+          "note": null
+        },
+        {
+          "label": "SRR13528358",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13528358",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Pericharax RNA reads",
+      "description": "RNA sequencing of *Pericharax orientalis*, 3 runs",
+      "accessions": [
+        {
+          "label": "PRJEB41034",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB41034",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Pericharax DNA reads",
+      "description": "Shotgun runs of nine samples from four sponges labeled *P. heteroraphis*, the former name of Indo-Pacific *Pericharax orientalis* (13114.thomas.18.s021–025 and s050–053), 26 runs",
+      "accessions": [
+        {
+          "label": "PRJEB42019",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB42019",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Antarctic leucettid DNA",
+      "description": "Shotgun DNA of an Antarctic sponge metagenome with a leucettid host",
+      "accessions": [
+        {
+          "label": "SRR25758462",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25758462",
+          "note": null
+        },
+        {
+          "label": "PRJNA874040",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA874040",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Calcareous sponge genomes",
+      "description": "Genome assemblies and DNA of *Sycon*, *Nicola tetela*, *Clathrina lutea*, and other sponges",
+      "accessions": [
+        {
+          "label": "GCA_028565695.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028565695.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_028571005.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028571005.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_964019385.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964019385.1/",
+          "note": null
+        },
+        {
+          "label": "NC_088648.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_088648.1",
+          "note": null
+        },
+        {
+          "label": "SRR11651077",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR11651077",
+          "note": null
+        },
+        {
+          "label": "SRR11454623",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR11454623",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Roy 2016, bioRxiv. “On the origins and evolution of trans-splicing of bursicon in mosquitos.” Trans versus cis encoding of bursicon across Culicomorpha was traced, with intronic trans-splicing within coding regions described as rare, bursicon trans-splicing originating in ancestral mosquitos and concluded to be retained across *Anopheles* (exons on different DNA molecules in 15 of 19 species).",
+      "authors": "Roy",
+      "year": 2016,
+      "venue": "bioRxiv",
+      "title": "On the origins and evolution of trans-splicing of bursicon in mosquitos.",
+      "finding": "Trans versus cis encoding of bursicon across Culicomorpha was traced, with intronic trans-splicing within coding regions described as rare, bursicon trans-splicing originating in ancestral mosquitos and concluded to be retained across *Anopheles* (exons on different DNA molecules in 15 of 19 species).",
+      "doi": "10.1101/050625",
+      "url": "https://doi.org/10.1101/050625"
+    },
+    {
+      "number": 2,
+      "citation": "Kong et al. 2015, Nature Communications. “The evolutionary landscape of intergenic trans-splicing events in insects.” Across eight insect species, 1,627 intergenic trans-splicing events involved only about 1.58% of genes; most chimeric proteins joined donor and acceptor in frame, and *mod(mdg4)*, sharing 5′ donor exons, was uniquely conserved.",
+      "authors": "Kong et al.",
+      "year": 2015,
+      "venue": "Nature Communications",
+      "title": "The evolutionary landscape of intergenic trans-splicing events in insects.",
+      "finding": "Across eight insect species, 1,627 intergenic trans-splicing events involved only about 1.58% of genes; most chimeric proteins joined donor and acceptor in frame, and *mod(mdg4)*, sharing 5′ donor exons, was uniquely conserved.",
+      "doi": "10.1038/ncomms9734",
+      "url": "https://doi.org/10.1038/ncomms9734"
+    },
+    {
+      "number": 3,
+      "citation": "Shimizu et al. 1991, The Journal of Experimental Medicine. “Trans-splicing as a possible molecular mechanism for the multiple isotype expression of the immunoglobulin gene.” Mouse B cells made mRNA joining a transgenic human VDJ exon to endogenous Cγ exons without apparent DNA rearrangement, which the authors attributed to trans-splicing onto germline transcripts.",
+      "authors": "Shimizu et al.",
+      "year": 1991,
+      "venue": "The Journal of Experimental Medicine",
+      "title": "Trans-splicing as a possible molecular mechanism for the multiple isotype expression of the immunoglobulin gene.",
+      "finding": "Mouse B cells made mRNA joining a transgenic human VDJ exon to endogenous Cγ exons without apparent DNA rearrangement, which the authors attributed to trans-splicing onto germline transcripts.",
+      "doi": "10.1084/jem.173.6.1385",
+      "url": "https://doi.org/10.1084/jem.173.6.1385"
+    },
+    {
+      "number": 4,
+      "citation": "Wang et al. 2002, Genes & Development. “Molecular mechanisms governing Pcdh-γ gene expression: Evidence for a multiple promoter and cis-alternative splicing model.” Mouse protocadherin-γ transcripts came mainly from cis-splicing; rare transcripts joining variable exons to another cluster’s constant exons were attributed to trans-splicing.",
+      "authors": "Wang et al.",
+      "year": 2002,
+      "venue": "Genes & Development",
+      "title": "Molecular mechanisms governing Pcdh-γ gene expression: Evidence for a multiple promoter and cis-alternative splicing model.",
+      "finding": "Mouse protocadherin-γ transcripts came mainly from cis-splicing; rare transcripts joining variable exons to another cluster’s constant exons were attributed to trans-splicing.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC186422/"
+    },
+    {
+      "number": 5,
+      "citation": "Hou et al. 2022, Science Advances. “Trans-splicing facilitated by RNA pairing greatly expands sDscam isoform diversity but not homophilic binding specificity.” In the spider mite *Tetranychus urticae*, every *sDscamβ* variable exon cassette trans-spliced with constant exons from another cluster, aided by RNA pairing, greatly expanding isoforms from one locus.",
+      "authors": "Hou et al.",
+      "year": 2022,
+      "venue": "Science Advances",
+      "title": "Trans-splicing facilitated by RNA pairing greatly expands sDscam isoform diversity but not homophilic binding specificity.",
+      "finding": "In the spider mite *Tetranychus urticae*, every *sDscamβ* variable exon cassette trans-spliced with constant exons from another cluster, aided by RNA pairing, greatly expanding isoforms from one locus.",
+      "doi": "10.1126/sciadv.abn9458",
+      "url": "https://doi.org/10.1126/sciadv.abn9458"
+    },
+    {
+      "number": 6,
+      "citation": "Ruperti et al. 2024, Proceedings of the National Academy of Sciences. “Proteomic analysis of the sponge Aggregation Factor implicates an ancient toolkit for allorecognition and adhesion in animals.” Proteomics of the aggregation factor of the demosponge *Clathria prolifera* found many copurified proteins sharing a conserved C-terminus with divergent immunoglobulin and fibronectin type III domains, predicted to bind the factor.",
+      "authors": "Ruperti et al.",
+      "year": 2024,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "Proteomic analysis of the sponge Aggregation Factor implicates an ancient toolkit for allorecognition and adhesion in animals.",
+      "finding": "Proteomics of the aggregation factor of the demosponge *Clathria prolifera* found many copurified proteins sharing a conserved C-terminus with divergent immunoglobulin and fibronectin type III domains, predicted to bind the factor.",
+      "doi": "10.1073/pnas.2409125121",
+      "url": "https://doi.org/10.1073/pnas.2409125121"
+    },
+    {
+      "number": 7,
+      "citation": "Posadas & Conaco 2024, Ecology and Evolution (reads first reported by Posadas et al. 2022, ISME Journal, 10.1038/s41396-021-01050-5). “Gene networks governing the response of a calcareous sponge to future ocean conditions reveal lineage‐specific XBP1 regulation of the unfolded protein response.” Source of the *L. chagosensis* RNA-seq: six specimens, cut into fragments and held under five temperature and pH conditions.",
+      "authors": "Posadas & Conaco",
+      "year": 2024,
+      "venue": "Ecology and Evolution (reads first reported by Posadas et al. 2022, ISME Journal, 10.1038/s41396-021-01050-5)",
+      "title": "Gene networks governing the response of a calcareous sponge to future ocean conditions reveal lineage‐specific XBP1 regulation of the unfolded protein response.",
+      "finding": "Source of the *L. chagosensis* RNA-seq: six specimens, cut into fragments and held under five temperature and pH conditions.",
+      "doi": "10.1002/ece3.11652",
+      "url": "https://doi.org/10.1002/ece3.11652"
+    },
+    {
+      "number": 8,
+      "citation": "Yue et al. 2016, Nature Communications. “A large family of Dscam genes with tandemly arrayed 5′ cassettes in Chelicerata.” Chelicerate shortened *Dscam* genes carried tandem 5′ cassettes, each with its own promoter, alternatively spliced onto constant downstream exons, resembling clustered protocadherin organization.",
+      "authors": "Yue et al.",
+      "year": 2016,
+      "venue": "Nature Communications",
+      "title": "A large family of Dscam genes with tandemly arrayed 5′ cassettes in Chelicerata.",
+      "finding": "Chelicerate shortened *Dscam* genes carried tandem 5′ cassettes, each with its own promoter, alternatively spliced onto constant downstream exons, resembling clustered protocadherin organization.",
+      "doi": "10.1038/ncomms11252",
+      "url": "https://doi.org/10.1038/ncomms11252"
+    },
+    {
+      "number": 9,
+      "citation": "Conant & Wagner 2005, Genome Biology. “The rarity of gene shuffling in conserved genes.” Surveying conserved genes in ten genomes across three domains of life, the study found successfully preserved gene shuffling very rare, especially relative to gene duplication in eukaryotes.",
+      "authors": "Conant & Wagner",
+      "year": 2005,
+      "venue": "Genome Biology",
+      "title": "The rarity of gene shuffling in conserved genes.",
+      "finding": "Surveying conserved genes in ten genomes across three domains of life, the study found successfully preserved gene shuffling very rare, especially relative to gene duplication in eukaryotes.",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1175970/"
+    },
+    {
+      "number": 10,
+      "citation": "Patthy 2021, Genes. “Exon Shuffling Played a Decisive Role in the Evolution of the Genetic Toolkit for the Multicellular Body Plan of Metazoa.” This review argued that multidomain extracellular and transmembrane proteins built by exon shuffling of class 1–1 modules occur across Metazoa from sponges to chordates but scarcely elsewhere.",
+      "authors": "Patthy",
+      "year": 2021,
+      "venue": "Genes",
+      "title": "Exon Shuffling Played a Decisive Role in the Evolution of the Genetic Toolkit for the Multicellular Body Plan of Metazoa.",
+      "finding": "This review argued that multidomain extracellular and transmembrane proteins built by exon shuffling of class 1–1 modules occur across Metazoa from sponges to chordates but scarcely elsewhere.",
+      "doi": "10.3390/genes12030382",
+      "url": "https://doi.org/10.3390/genes12030382"
+    },
+    {
+      "number": 11,
+      "citation": "Katju and Lynch 2003, Genetics. “The Structure and Early Evolution of Recently Arisen Gene Duplicates in the Caenorhabditis elegans Genome.” Recent duplications in *Caenorhabditis elegans* had a median span of 1.4 kb, below the average gene length of 2.5 kb, suggesting that partial gene duplications are frequent.",
+      "authors": "Katju and Lynch",
+      "year": 2003,
+      "venue": "Genetics",
+      "title": "The Structure and Early Evolution of Recently Arisen Gene Duplicates in the Caenorhabditis elegans Genome.",
+      "finding": "Recent duplications in *Caenorhabditis elegans* had a median span of 1.4 kb, below the average gene length of 2.5 kb, suggesting that partial gene duplications are frequent.",
+      "doi": "10.1093/genetics/165.4.1793",
+      "url": "https://doi.org/10.1093/genetics/165.4.1793"
+    },
+    {
+      "number": 12,
+      "citation": "Gao et al. 2015, Genes & Development. “A conserved intronic U1 snRNP-binding sequence promotes trans-splicing in Drosophila.” In *Drosophila*, a conserved 13-nucleotide intronic motif bound the spliceosome component U1 snRNP and promoted trans-splicing of the gene *mod(mdg4)*.",
+      "authors": "Gao et al.",
+      "year": 2015,
+      "venue": "Genes & Development",
+      "title": "A conserved intronic U1 snRNP-binding sequence promotes trans-splicing in Drosophila.",
+      "finding": "In *Drosophila*, a conserved 13-nucleotide intronic motif bound the spliceosome component U1 snRNP and promoted trans-splicing of the gene *mod(mdg4)*.",
+      "doi": "10.1101/gad.258863.115",
+      "url": "https://doi.org/10.1101/gad.258863.115"
+    },
+    {
+      "number": 13,
+      "citation": "Dorn et al. 2001, Proceedings of the National Academy of Sciences. “Transgene analysis proves mRNA trans-splicing at the complex mod(mdg4) locus in Drosophila.” *Drosophila* produced *mod(mdg4)* mRNAs by trans-splicing precursor RNAs made from transgenes inserted at distant chromosomal positions.",
+      "authors": "Dorn et al.",
+      "year": 2001,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "Transgene analysis proves mRNA trans-splicing at the complex mod(mdg4) locus in Drosophila.",
+      "finding": "*Drosophila* produced *mod(mdg4)* mRNAs by trans-splicing precursor RNAs made from transgenes inserted at distant chromosomal positions.",
+      "doi": "10.1073/pnas.151268698",
+      "url": "https://doi.org/10.1073/pnas.151268698"
+    },
+    {
+      "number": 14,
+      "citation": "Vorlová et al. 2011, Molecular Cell. “Induction of Antagonistic Soluble Decoy Receptor Tyrosine Kinases by Intronic PolyA Activation.” Activation of polyadenylation sites within introns produced 31 secreted, dominant-negative isoforms of receptor tyrosine kinases.",
+      "authors": "Vorlová et al.",
+      "year": 2011,
+      "venue": "Molecular Cell",
+      "title": "Induction of Antagonistic Soluble Decoy Receptor Tyrosine Kinases by Intronic PolyA Activation.",
+      "finding": "Activation of polyadenylation sites within introns produced 31 secreted, dominant-negative isoforms of receptor tyrosine kinases.",
+      "doi": "10.1016/j.molcel.2011.08.009",
+      "url": "https://doi.org/10.1016/j.molcel.2011.08.009"
+    },
+    {
+      "number": 15,
+      "citation": "Pita et al. 2018, Scientific Reports. “Differential expression of immune receptors in two marine sponges upon exposure to microbial-associated molecular patterns.” A mixture of lipopolysaccharide and peptidoglycan changed immune-receptor gene expression in the sponges *Aplysina aerophoba* and *Dysidea avara*, with different receptor families responding in each.",
+      "authors": "Pita et al.",
+      "year": 2018,
+      "venue": "Scientific Reports",
+      "title": "Differential expression of immune receptors in two marine sponges upon exposure to microbial-associated molecular patterns.",
+      "finding": "A mixture of lipopolysaccharide and peptidoglycan changed immune-receptor gene expression in the sponges *Aplysina aerophoba* and *Dysidea avara*, with different receptor families responding in each.",
+      "doi": "10.1038/s41598-018-34330-w",
+      "url": "https://doi.org/10.1038/s41598-018-34330-w"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

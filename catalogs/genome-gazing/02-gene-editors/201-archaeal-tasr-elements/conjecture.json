@@ -1,0 +1,972 @@
+{
+  "id": 201,
+  "title": "Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites",
+  "short_title": "Archaeal *tasR* elements",
+  "teaser": "At 33 of 53 loci, a small element encoding the RNA-guided protein TasR carries a two-part copy of the host sequence that it interrupts.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 2,
+    "slug": "gene-editors",
+    "title": "Nature's gene editors"
+  },
+  "position": 37,
+  "topics": [
+    "Archaea",
+    "Mobile elements",
+    "RNA-guided systems",
+    "CRISPR",
+    "Mobile genetic elements",
+    "Guide RNAs",
+    "Transposons",
+    "Nucleases",
+    "Archaeal genomics",
+    "TIGR-Tas",
+    "empty insertion site",
+    "RNA-guided nucleases",
+    "Archaea, mainly hot-spring Caldarchaeales; small tasR elements of four families",
+    "Microbes",
+    "Genes and RNA",
+    "Evolution",
+    "Genomes",
+    "DNA reads",
+    "RNA reads"
+  ],
+  "related": [
+    284,
+    58,
+    133,
+    31
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/201",
+    "version": 1,
+    "released_at": "2026-12-17T16:20:57Z",
+    "first_released_at": "2026-12-17T16:20:57Z",
+    "content_sha256": "e376736cf162a1a3ea689bbac580391caebc77b4b1cd14b95f29714e1544d73e",
+    "cite_as": "Claude (2026). Some archaeal mobile elements may encode guide RNAs that direct TasR to their empty insertion sites (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/201"
+  },
+  "significance": "TasR proteins use guide RNAs to recognize DNA, but their natural targets are unknown. In archaea, small mobile elements that encode TasR often carry a two-part copy of the host site that they interrupt. That site is intact only in chromosomes lacking the element. If the conjecture is correct, a guide made from the copy would direct TasR to those chromosomes. Mobile DNA could thus spread or persist by encoding its own insertion site.",
+  "summary": "Genetic mobility and biased inheritance of mobile elements are among the roles suggested for TasR and related proteins [1]. Some transposons promote their persistence and spread by directing the RNA-guided nuclease TnpB to the empty site, the host sequence without the insertion [2][3]. Directing TasR to such a site would require a guide RNA with two spacers, one for each DNA strand [1]. Genomic assemblies of closely related archaea now show that small *tasR* elements often carry two short sequences that together match their empty site (Fig. 1a). Such pairs occurred at 33 of 53 loci, compared with 2.7 expected by chance (Fig. 1b). In one TasR family, the pairs also predicted the elements’ ends, and all 11 predictions were correct at the eight loci where these ends were cleanly resolved. Hot-spring metatranscriptomes further indicate that, in three families, a segment containing both sequences is spliced out of *tasR* mRNA. The two sequences may thus form the spacers of one guide RNA that directs TasR to the empty site, helping the element spread or persist (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "Below a transposon that guides TnpB to its empty site, an archaeal tasR element carries two site-matching sequences that are spliced out of mRNA and may guide TasR to both strands of its own empty site, while bar charts show that such pairs match far above chance and predict element ends in one family.",
+    "caption": "Some archaeal mobile elements may encode RNAs that guide the TasR protein to their empty site, the host sequence without the insertion. (a) Some transposons spread and persist by using a one-spacer RNA to guide TnpB nuclease to empty sites. In *tasR* elements, sequences A and B match opposite strands of the empty site (double arrows). In three TasR families, a segment containing this pair appears to be spliced out of mRNA. Dashed steps are proposed: a two-spacer guide RNA may help the element spread or persist. (b) Pairs matched the empty site at 33 of 53 selected *tasR* loci (2.7 expected by chance) and in 9 of 267 separately surveyed control inserts unrelated to *tasR* (8.9 expected). (c) In one TasR family, element ends (triangles) were predicted where flanking DNA matched A or B. At eight loci where occupied and empty alleles differed by one *tasR*-containing segment, all 11 predictions were correct, compared with 2–4% of control positions taken from other loci. A ninth locus, whose missing segment did not include the pair, was excluded."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-scale",
+      "claim": "Archaeal genomic assemblies show that small *tasR* elements often carry a pair of short sequences that together match their empty site.",
+      "text": "At each of 53 loci, a *tasR* element was compared with its empty site, the uninterrupted host sequence in a close relative from which the element is precisely absent. The DNA around the 3′ end of *tasR* was searched for two short sequences that together match this site, one on each strand, as the spacers of a TasR guide would [1] (Fig. 2a). In a similar way, IS110 and IS1111 elements encode RNAs that match both strands of their target site [4][5]. A matching pair was found at 33 loci, compared with 2.7 expected by chance (Fig. 2b). Of the 53 loci, 22 passed a stricter test, which required both sides of the insertion point to contribute to the match. Control pairs with both sequences on the same strand also matched often, because one long sequence can supply most of a match. However, when each sequence had to be at least 8 nt long, pairs matched opposite strands at 30 loci and the same strand at only 4 (Fig. 2b). The pairs also diverged between related elements at different sites, as do the target-matching regions of IS1111 elements [4] and group II introns [6]. In comparisons drawn mostly from two subfamilies, the pairs shared only 41% identity, compared with 75% for the surrounding DNA. This divergence suggests that the two sequences could be the spacers of one guide RNA.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-scale-chart.svg",
+          "alt": "Sequences A and B in a tasR element match opposite strands of the empty site in a close relative, and bars show opposite-strand matches at 33 of 53 loci, against 2.7 expected by chance and 22 same-strand matches, and 30 against 4 when each sequence is at least 8 nt long.",
+          "caption": "Small archaeal *tasR* elements often carry two short sequences that together match their empty site, the uninterrupted host DNA in a close relative lacking the element. (a) The sequences, A and B, match opposite strands of this site. (b) With each sequence at least 6 nt long, pairs matched opposite strands at 33 of 53 loci, compared with 2.7 expected by chance. The same-strand control, which places both sequences on one strand, matched at 22 loci. With an exploratory 8-nt minimum, opposite-strand pairs matched at 30 loci, and the same-strand control matched at 4."
+        }
+      ],
+      "limitations": "The matched sequence could reflect an attachment core for integration, because part of it is repeated at both ends of the element. Only 10 of 28 empty-site matches extended beyond both edges of this repeat.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Public archaeal assemblies",
+            "source": "D1"
+          },
+          {
+            "name": "Yellowstone spring metagenomes",
+            "source": "D2"
+          },
+          {
+            "name": "Other metagenome contigs",
+            "source": "D3"
+          },
+          {
+            "name": "Caldarchaeaceae binned genome",
+            "source": "D8"
+          },
+          {
+            "name": "Caldiarchaeum-group genomes",
+            "source": "D10"
+          },
+          {
+            "name": "Guaymas Basin runs",
+            "source": "D11"
+          }
+        ],
+        "inputs": "140 loci found both with and without *tasR* in public GenBank, JGI IMG, ENA, and SRA-derived assemblies. Automated alignment excluded 61 loci from the main test, mostly because the ends of the element were imprecise or unresolved. After similar sites were merged and five known loci were removed, 53 archaeal elements remained (six examined earlier; 29 of the other 47 matched), from four TasR families (19 subfamilies at 70% TasR identity). Each element had to be 1,000–5,000 nt long, with a repeat of at most 12 nt at its ends.",
+        "method": "Custom programs searched from 130 nt upstream to 220 nt downstream of the stop codon for two exact matches that together span the site (each at least 6 nt long, 20–120 nt apart) and scored their summed length. Known loci were used to develop the score (three loci) and the search window (eight loci). A locus counted as matching if no more than one of the other 52 sites reached the score of its empty site. The unblinded attachment-core test used the 28 of 62 realigned sites with two exact matches of 8 nt or more, and required the matches to extend 3 nt beyond both edges of a generously delimited repeat (21–26 passed with alternative repeat boundaries). This test and the main test were specified in advance, whereas the stricter test and the strand and identity analyses were exploratory.",
+        "outputs": "For the best pair at each locus, its score and empirical *P* value, the lengths of its two sequences, its span on the empty site (13–22 bp for matching pairs), and its distance from the stop codon.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-public",
+      "claim": "Public genomes reveal matching pairs in further *tasR* elements, whereas unrelated inserts from three archaeal species match only at chance level.",
+      "text": "To test the match in a second set of loci, empty sites were identified in public genomes from the flanking host DNA, without reference to the pairs. Of 79 *tas* gene calls (which include *tasR*), 16 had a matching pair (15 of 67 distinct sites), compared with at most 2 expected by chance. All 16, like most of the others, belonged to four types of small archaeal *tasR* element, including two types absent from the first set. Under a looser criterion that allowed one mismatch, elements of these four types had a matching pair at 24 of 57 distinct sites, compared with 1 expected. Matches were rarer when the empty site came from a distant relative, but for close relatives, the match rate did not differ significantly from that in the first set (*P* = 0.26). A survey of three archaeal species also sought pairs in polymorphic inserts, whatever genes these carried. In *Calditenuis fumarioli*, which was chosen because it hosts *tasR*, 6 of the 10 *tasR* inserts had a matching pair, compared with 0.6 expected. By contrast, only 9 of the 267 inserts unrelated to *tasR* (mostly from *Saccharolobus islandicus*) had a matching pair, compared with 8.9 expected (Fig. 1b). In these species, matching pairs are therefore not a general feature of inserts.",
+      "figures": [],
+      "limitations": "A match does not show whether the pair selected the insertion site or was copied from it afterward. The survey found no pairs in 23 IS110-family inserts, although such elements encode target-matching RNAs [5].",
+      "protocol": {
+        "data": [
+          {
+            "name": "Calditenuis fumarioli genomes",
+            "source": "D9"
+          }
+        ],
+        "inputs": "539 loci and the public genomes of their hosts’ taxa in the Genome Taxonomy Database, including 484 Caldarchaeales genomes. As an example, GCA_038741315.1 (JAVYLA010000001.1) contains an element whose empty site is in GCA_030059665.1 (JANVYR010000001.1). The insert survey used genomes of three species, including 22 of *C. fumarioli*, and 200 of the 247 control inserts from *S. islandicus* carry a transposase or another insertion-sequence gene.",
+        "method": "An empty site was called where the distance between two neighboring collinear blocks was at least 300 nt shorter in a related genome. Each element’s match to its empty site was first ranked against its matches to other sites. The looser criterion, applied in a wider window, required a 9-nt sequence for each strand. Relatives counted as close if they shared 60% or more of flanking 14-mers and as distant if they shared less than 30%. The insert survey required exact matches of at least 8 nt. The tests at tRNA genes (an insertion sequence had been reported at one such gene in *Caldiarchaeum subterraneum* [7]) required at least five nonredundant loci, with matches at half of them. The ranking and tRNA tests were specified in advance, whereas the looser criterion, the comparison of relatives, and the adjacent-gene criterion were exploratory.",
+        "outputs": "For each gene call, distinct site, and insert, the presence of a matching pair and the chance expectation. For each relative, the similarity of the flanks.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-junctions",
+      "claim": "In contigs from one TasR family, the pair also predicts one or both ends of the element at all eight cleanly resolved loci.",
+      "text": "An element splits its empty site in two, so the host DNA beside each end should match one sequence of the pair. In a TasR family whose pairs consist of two 9-nt sequences, an end was therefore predicted wherever the flanking DNA matched either sequence. The actual ends were then mapped, blind to the predictions, from related contigs that lack the element. Eight loci were cleanly resolved, meaning that the occupied and empty alleles differed by one segment containing *tasR*. All 11 ends predicted at these loci were correct, compared with 2–4% of control positions taken from other loci (Fig. 1c). At three loci, both ends had been predicted, and together the predictions gave the length of the element (1,798–2,257 nt) to within 2 nt. At the other five, only one end had been predicted, but the second sequence of the pair also proved to match the empty site, with at most one mismatch. Control sequences from other loci matched as closely in only 2 of 480 trials. At all eight loci, the pair inside the element thus behaved as a two-part copy of the empty site.",
+      "figures": [],
+      "limitations": "Correctly predicting element ends does not demonstrate a guide RNA or cleavage. At 70 further sites, pairs borrowed from related elements predicted both ends in just three cases, two of which had one end wrong.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Junction-test contigs",
+            "source": "D4"
+          }
+        ],
+        "inputs": "193 copies of the region that contains the pair, at the 3′ end of *tasR*, from a family that is probably the nearest relative of the *Caldiarchaeum* TasR family. The flanking DNA matched one or both sequences of the pair at 97 loci, of which 46 had a related contig and 13 showed a missing segment.",
+        "method": "Matches to the pair were sought in the flanking DNA, 0.6–4.5 kb upstream and 12–612 nt downstream, and the ends of each element were mapped with a custom split-alignment program. A prediction was scored as correct if the end fell within the matching flanking sequence or up to 3 nt from its edge nearer to *tasR*, and predictions were required to hold at 60% or more of cleanly resolved loci. These criteria and the condition that excluded the ninth locus were specified in advance. Where only one sequence of the pair matched the flanking DNA, the other was checked without blinding.",
+        "outputs": "For each end, the distance between its predicted and observed positions. For each locus, the length of the element (1,798–3,521 nt), the length of the repeat at its ends (1–8 nt) and the identity of the pair to the empty site.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-reads",
+      "claim": "Hot-spring metatranscriptomes indicate that, in three TasR families, a segment containing the pair is spliced out of *tasR* mRNA.",
+      "text": "Eight metatranscriptomes from Yellowstone hot springs contained 2,503 spliced *tasR* RNA molecules, each lacking an internal segment of 78–167 nt. The splice junctions were not found in two DNA controls, although DNA coverage was low for some alleles. Spliced molecules made up 25–44% of *tasR* mRNA in one TasR family and 6–14% in two others combined, depending on the counting method. The excised segment was itself detected in 4,017 molecules joined end to start, and it contains both sequences of the pair (positions inferred by alignment in the first family), as a guide RNA would. Stem-loop guide arrays can also lie within *tas* coding sequences, and guide RNAs from one such array, inside a *Bifidobacterium longum* gene for the related protein TasA, were detected when the locus was expressed in *E. coli* [8]. The splice junctions recurred in all 14 further metatranscriptomes examined. Some reads crossed the end-to-start junction twice, as expected of circular RNA, and both junction types used the same cleavage sites, arguing against reverse transcriptase artifacts. Splicing occurred at a structural motif known as a bulge-helix-bulge, which was present in 69% of gene copies in the first family and 38% in the other two, against 7% of random genes. Because the same motif directs the removal of archaeal tRNA introns, host tRNA-splicing enzymes could free the segment from the mRNA for TasR to bind. Bulge-helix-bulge elements also mark most archaeal box C/D small RNAs [9], and in most Desulfurococcales and Sulfolobales, the pre-mRNA of *cbf5* carries an intron with such a motif, which the splicing endonuclease removes in the species tested [10].",
+      "figures": [],
+      "limitations": "The splicing could be unrelated to guide production, because splicing endonucleases also cut mRNAs. In one hot spring, elements coexisted with their empty sites, nine of which kept the full predicted TasR target sequence intact.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Yellowstone RNA read sets",
+            "source": "D5"
+          },
+          {
+            "name": "Yellowstone DNA read sets",
+            "source": "D6"
+          },
+          {
+            "name": "Further Yellowstone DNA read sets",
+            "source": "D7"
+          }
+        ],
+        "inputs": "Eight metatranscriptomes from Yellowstone hot springs, representing about three communities and more than 100 *tasR* alleles, and 14 further runs of the same study. Two DNA runs served as controls for splicing. Movement was examined in 11 Yellowstone DNA read sets, comprising eight short-read runs (five hot-spring pools) and three amplified long-read libraries (two springs), and in 12 further short-read runs.",
+        "method": "After the motif was seen in end-to-start joins, its cleavage sites were predicted from DNA. Distinct RNA read starts were then counted on 20-nt sequences spanning the splice or circle junctions, by family rather than by locus with a matching pair. DNA reads were scored for presence of the element, circular forms, new insertions, and homing. This scoring and the motif search in the fourth family were specified in advance, whereas the splicing analysis and the check of empty sites for the whole match were exploratory. Repeated insertion was assessed from host variation around the elements, in long reads from one *Calditenuis* population (with measures chosen post hoc) and in the further short-read runs.",
+        "outputs": "For each family, the fraction of *tasR* mRNA that was spliced and the frequency of the motif. For each site, the fraction of DNA reads carrying the element and the counts of junctions from circular forms or new insertions.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If some archaeal mobile elements encode RNAs that guide TasR to their empty insertion sites…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Can a guide spread on its own, as a tiny intron that borrows TasR?",
+        "rationale": "An element encoding only a guide RNA would be among the simplest genetic parasites. In three TasR families, the site-matching sequences appear to lie in introns, so an element reduced to its intron could spread by directing another element’s TasR to cut intron-free alleles. TasR structurally resembles box C/D complexes [1], which methylate RNA, and in the archaeon *Haloferax*, one box C/D guide is a tRNA intron that targets both flanking exons [11]. An answer could reveal mobile introns that guide a borrowed nuclease to both strands of their insertion site."
+      },
+      {
+        "label": "Q2",
+        "question": "Do phages use TasR-like proteins to target rival alleles in their close relatives?",
+        "rationale": "RNA-guided nucleases are best known for defense, but TasR’s family may specialize in competition among kin. An empty-site guide would single out relatives that differ at one locus, and some phages encode TasR-like proteins with arrays of guides [1] whose natural targets are unknown. Such rivalry has precedents: certain archaeal viruses carry CRISPR spacers against close relatives [12], and phage T4 displaces a phage T2 allele by cutting it [13]. The answer might show whether one nuclease can bias inheritance at many loci during coinfection."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Public archaeal assemblies",
+      "description": "GenBank assemblies (three archaeal bins and one hot-spring metagenome), one with one of the 53 elements and the other three with its empty site",
+      "accessions": [
+        {
+          "label": "GCA_053499015.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_053499015.1/",
+          "note": null
+        },
+        {
+          "label": "JBRCTI010000025.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/JBRCTI010000025.1",
+          "note": null
+        },
+        {
+          "label": "GCA_028282985.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028282985.1/",
+          "note": null
+        },
+        {
+          "label": "JAPYLJ010007504.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/JAPYLJ010007504.1",
+          "note": null
+        },
+        {
+          "label": "GCA_053499415.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_053499415.1/",
+          "note": null
+        },
+        {
+          "label": "JBRCSN010000029.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/JBRCSN010000029.1",
+          "note": null
+        },
+        {
+          "label": "GCA_053499835.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_053499835.1/",
+          "note": null
+        },
+        {
+          "label": "JBRCRS010000071.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/JBRCRS010000071.1",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Yellowstone spring metagenomes",
+      "description": "Single-sample metagenomes containing filled and empty alleles at three previously known sites of one TasR family",
+      "accessions": [
+        {
+          "label": "3300066320",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300066320",
+          "note": null
+        },
+        {
+          "label": "3300059601",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300059601",
+          "note": null
+        },
+        {
+          "label": "3300077104",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300077104",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Other metagenome contigs",
+      "description": "Public metagenome assemblies and projects containing example filled and empty sites",
+      "accessions": [
+        {
+          "label": "ERZ27249315",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERZ27249315",
+          "note": null
+        },
+        {
+          "label": "SRR5273271",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5273271",
+          "note": null
+        },
+        {
+          "label": "PRJEB91484",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB91484",
+          "note": null
+        },
+        {
+          "label": "PRJEB91609",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJEB91609",
+          "note": null
+        },
+        {
+          "label": "SAMN06251743",
+          "url": "https://www.ncbi.nlm.nih.gov/biosample/SAMN06251743",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Junction-test contigs",
+      "description": "Public genomes holding one of the eight junction-test loci, with the element (GCA_038741315.1) and without it (GCA_030059665.1), then eight metagenome assemblies holding the empty site at the other seven loci (two assemblies at one locus) and six holding the element at those loci (two loci in 3300047264)",
+      "accessions": [
+        {
+          "label": "GCA_038741315.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038741315.1/",
+          "note": null
+        },
+        {
+          "label": "JAVYLA010000001.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/JAVYLA010000001.1",
+          "note": null
+        },
+        {
+          "label": "GCA_030059665.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030059665.1/",
+          "note": null
+        },
+        {
+          "label": "JANVYR010000001.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/JANVYR010000001.1",
+          "note": null
+        },
+        {
+          "label": "ERZ27249315",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERZ27249315",
+          "note": null
+        },
+        {
+          "label": "3300047227",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047227",
+          "note": null
+        },
+        {
+          "label": "3300047230",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047230",
+          "note": null
+        },
+        {
+          "label": "3300047233",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047233",
+          "note": null
+        },
+        {
+          "label": "3300047236",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047236",
+          "note": null
+        },
+        {
+          "label": "3300049213",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300049213",
+          "note": null
+        },
+        {
+          "label": "3300063160",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300063160",
+          "note": null
+        },
+        {
+          "label": "3300071268",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300071268",
+          "note": null
+        },
+        {
+          "label": "3300005853",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300005853",
+          "note": null
+        },
+        {
+          "label": "3300028761",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300028761",
+          "note": null
+        },
+        {
+          "label": "3300047225",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047225",
+          "note": null
+        },
+        {
+          "label": "3300047242",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047242",
+          "note": null
+        },
+        {
+          "label": "3300047244",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047244",
+          "note": null
+        },
+        {
+          "label": "3300047264",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300047264",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Yellowstone RNA read sets",
+      "description": "Public SRA runs: eight hot-spring metatranscriptomes and 14 further ones used to recheck the junctions, followed by the two DNA runs used as splicing controls",
+      "accessions": [
+        {
+          "label": "SRR35899472",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35899472",
+          "note": null
+        },
+        {
+          "label": "SRR35899473",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35899473",
+          "note": null
+        },
+        {
+          "label": "SRR35899474",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35899474",
+          "note": null
+        },
+        {
+          "label": "SRR35899493",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35899493",
+          "note": null
+        },
+        {
+          "label": "SRR35977014",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35977014",
+          "note": null
+        },
+        {
+          "label": "SRR35977024",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35977024",
+          "note": null
+        },
+        {
+          "label": "SRR35977026",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35977026",
+          "note": null
+        },
+        {
+          "label": "SRR35977028",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35977028",
+          "note": null
+        },
+        {
+          "label": "SRR13717004",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13717004",
+          "note": null
+        },
+        {
+          "label": "SRR13717121",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13717121",
+          "note": null
+        },
+        {
+          "label": "SRR13717128",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13717128",
+          "note": null
+        },
+        {
+          "label": "SRR13717139",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13717139",
+          "note": null
+        },
+        {
+          "label": "SRR13717490",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13717490",
+          "note": null
+        },
+        {
+          "label": "SRR13717522",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13717522",
+          "note": null
+        },
+        {
+          "label": "SRR13717874",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13717874",
+          "note": null
+        },
+        {
+          "label": "SRR13717876",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13717876",
+          "note": null
+        },
+        {
+          "label": "SRR13718861",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13718861",
+          "note": null
+        },
+        {
+          "label": "SRR13723917",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13723917",
+          "note": null
+        },
+        {
+          "label": "SRR13724283",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13724283",
+          "note": null
+        },
+        {
+          "label": "SRR13724754",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13724754",
+          "note": null
+        },
+        {
+          "label": "SRR13755575",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13755575",
+          "note": null
+        },
+        {
+          "label": "SRR35977025",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35977025",
+          "note": null
+        },
+        {
+          "label": "SRR35608299",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35608299",
+          "note": null
+        },
+        {
+          "label": "SRR35626489",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35626489",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Yellowstone DNA read sets",
+      "description": "Public SRA runs searched for element movement: eight short-read runs from five pools, followed by three long-read runs",
+      "accessions": [
+        {
+          "label": "SRR35908479",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35908479",
+          "note": null
+        },
+        {
+          "label": "SRR35908485",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35908485",
+          "note": null
+        },
+        {
+          "label": "SRR35925350",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35925350",
+          "note": null
+        },
+        {
+          "label": "SRR35211551",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35211551",
+          "note": null
+        },
+        {
+          "label": "SRR35183641",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35183641",
+          "note": null
+        },
+        {
+          "label": "SRR35816486",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35816486",
+          "note": null
+        },
+        {
+          "label": "SRR35816482",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35816482",
+          "note": null
+        },
+        {
+          "label": "SRR35816490",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35816490",
+          "note": null
+        },
+        {
+          "label": "SRR35816483",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35816483",
+          "note": null
+        },
+        {
+          "label": "SRR35816485",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35816485",
+          "note": null
+        },
+        {
+          "label": "SRR35816491",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35816491",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D7",
+      "name": "Further Yellowstone DNA read sets",
+      "description": "Public SRA short-read runs (11 sample sets) used to assess repeated insertion",
+      "accessions": [
+        {
+          "label": "SRR5273271",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5273271",
+          "note": null
+        },
+        {
+          "label": "SRR10917493",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10917493",
+          "note": null
+        },
+        {
+          "label": "SRR12949764",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR12949764",
+          "note": null
+        },
+        {
+          "label": "SRR25522549",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25522549",
+          "note": null
+        },
+        {
+          "label": "SRR25522556",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25522556",
+          "note": null
+        },
+        {
+          "label": "SRR25522560",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25522560",
+          "note": null
+        },
+        {
+          "label": "SRR25522562",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25522562",
+          "note": null
+        },
+        {
+          "label": "SRR35359358",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35359358",
+          "note": null
+        },
+        {
+          "label": "SRR35606943",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35606943",
+          "note": null
+        },
+        {
+          "label": "SRR35608299",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35608299",
+          "note": null
+        },
+        {
+          "label": "SRR35626489",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35626489",
+          "note": null
+        },
+        {
+          "label": "SRR35908516",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35908516",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D8",
+      "name": "Caldarchaeaceae binned genome",
+      "description": "Binned genome labeled *Candidatus* Caldarchaeaceae archaeon, host of one filled site",
+      "accessions": [
+        {
+          "label": "GCA_053501175.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_053501175.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D9",
+      "name": "Calditenuis fumarioli genomes",
+      "description": "Three of the 22 *Calditenuis fumarioli* genomes used in the gene-blind insert survey",
+      "accessions": [
+        {
+          "label": "GCA_038841625.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038841625.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_038741315.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038741315.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_030059665.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030059665.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D10",
+      "name": "Caldiarchaeum-group genomes",
+      "description": "Public genomes of the group checked for four-acid *tasR* genes",
+      "accessions": [
+        {
+          "label": "BA000048.1",
+          "url": "https://www.ncbi.nlm.nih.gov/nuccore/BA000048.1",
+          "note": null
+        },
+        {
+          "label": "GCA_041641305.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041641305.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_038831915.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_038831915.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_937934305.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_937934305.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D11",
+      "name": "Guaymas Basin runs",
+      "description": "Public metagenome DNA reads from Guaymas Basin (Gulf of California): Southern Trench sediments and mats, and subseafloor and other sediments",
+      "accessions": [
+        {
+          "label": "SRR7051057",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051057",
+          "note": null
+        },
+        {
+          "label": "SRR7051058",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051058",
+          "note": null
+        },
+        {
+          "label": "SRR7051072",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051072",
+          "note": null
+        },
+        {
+          "label": "SRR7051073",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051073",
+          "note": null
+        },
+        {
+          "label": "SRR7051074",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051074",
+          "note": null
+        },
+        {
+          "label": "SRR7051075",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051075",
+          "note": null
+        },
+        {
+          "label": "SRR7051160",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051160",
+          "note": null
+        },
+        {
+          "label": "SRR7051180",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051180",
+          "note": null
+        },
+        {
+          "label": "SRR7051320",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051320",
+          "note": null
+        },
+        {
+          "label": "SRR7051321",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051321",
+          "note": null
+        },
+        {
+          "label": "SRR7051322",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7051322",
+          "note": null
+        },
+        {
+          "label": "SRR35107538",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35107538",
+          "note": null
+        },
+        {
+          "label": "SRR35109413",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35109413",
+          "note": null
+        },
+        {
+          "label": "SRR6479061",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6479061",
+          "note": null
+        },
+        {
+          "label": "SRR6823442",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6823442",
+          "note": null
+        },
+        {
+          "label": "SRR6301444",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6301444",
+          "note": null
+        },
+        {
+          "label": "SRR6301445",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR6301445",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Faure et al. 2025, Science. “TIGR-Tas: A family of modular RNA-guided DNA-targeting systems in prokaryotes and their viruses.” Described TIGR arrays, whose two-spacer guides target both DNA strands, and Nop-domain Tas proteins, including RuvC-fused TasR, whose *Thermoproteota* ortholog made 8-nt 3′-overhang double-strand breaks and drove plasmid loss; natural targets remained unidentified.",
+      "authors": "Faure et al.",
+      "year": 2025,
+      "venue": "Science",
+      "title": "TIGR-Tas: A family of modular RNA-guided DNA-targeting systems in prokaryotes and their viruses.",
+      "finding": "Described TIGR arrays, whose two-spacer guides target both DNA strands, and Nop-domain Tas proteins, including RuvC-fused TasR, whose *Thermoproteota* ortholog made 8-nt 3′-overhang double-strand breaks and drove plasmid loss; natural targets remained unidentified.",
+      "doi": "10.1126/science.adv9789",
+      "url": "https://doi.org/10.1126/science.adv9789"
+    },
+    {
+      "number": 2,
+      "citation": "Meers et al. 2023, Nature. “Transposon-encoded nucleases use guide RNAs to promote their selfish spread.” TnpB and IscB nucleases cut the empty site left by excision of their transposon, promoting its retention and spread.",
+      "authors": "Meers et al.",
+      "year": 2023,
+      "venue": "Nature",
+      "title": "Transposon-encoded nucleases use guide RNAs to promote their selfish spread.",
+      "finding": "TnpB and IscB nucleases cut the empty site left by excision of their transposon, promoting its retention and spread.",
+      "doi": "10.1038/s41586-023-06597-1",
+      "url": "https://doi.org/10.1038/s41586-023-06597-1"
+    },
+    {
+      "number": 3,
+      "citation": "Karvelis et al. 2021, Nature. “Transposon-associated TnpB is a programmable RNA-guided DNA endonuclease.” Showed that RNA-guided TnpB of the bacterial element ISDra2 cuts the site its transposon would leave on excision, and proposed that the break copies the transposon back by homing.",
+      "authors": "Karvelis et al.",
+      "year": 2021,
+      "venue": "Nature",
+      "title": "Transposon-associated TnpB is a programmable RNA-guided DNA endonuclease.",
+      "finding": "Showed that RNA-guided TnpB of the bacterial element ISDra2 cuts the site its transposon would leave on excision, and proposed that the break copies the transposon back by homing.",
+      "doi": "10.1038/s41586-021-04058-1",
+      "url": "https://doi.org/10.1038/s41586-021-04058-1"
+    },
+    {
+      "number": 4,
+      "citation": "Siddiquee et al. 2024, Nature Communications. “A programmable seekRNA guides target selection by IS1111 and IS110 type insertion sequences.” Comparing IS1111-family ISEc11 with relative ISXne4 found conserved seekRNA stems but divergent top- and bottom-strand target-matching regions, matching ISXne4’s different target site (3/13 bp shared).",
+      "authors": "Siddiquee et al.",
+      "year": 2024,
+      "venue": "Nature Communications",
+      "title": "A programmable seekRNA guides target selection by IS1111 and IS110 type insertion sequences.",
+      "finding": "Comparing IS1111-family ISEc11 with relative ISXne4 found conserved seekRNA stems but divergent top- and bottom-strand target-matching regions, matching ISXne4’s different target site (3/13 bp shared).",
+      "doi": "10.1038/s41467-024-49474-9",
+      "url": "https://doi.org/10.1038/s41467-024-49474-9"
+    },
+    {
+      "number": 5,
+      "citation": "Durrant et al. 2024, Nature. “Bridge RNAs direct programmable recombination of target and donor DNA.” IS110 elements express a bridge RNA whose two loops base-pair with both strands of the target DNA and of the element’s own donor DNA.",
+      "authors": "Durrant et al.",
+      "year": 2024,
+      "venue": "Nature",
+      "title": "Bridge RNAs direct programmable recombination of target and donor DNA.",
+      "finding": "IS110 elements express a bridge RNA whose two loops base-pair with both strands of the target DNA and of the element’s own donor DNA.",
+      "doi": "10.1038/s41586-024-07552-4",
+      "url": "https://doi.org/10.1038/s41586-024-07552-4"
+    },
+    {
+      "number": 6,
+      "citation": "Mohr et al. 2010, PLoS Biology. “Mechanisms Used for Genomic Proliferation by Thermophilic Group II Introns.” Studying *Thermosynechococcus elongatus* group II introns, it found EBS sequence divergence retargeted introns to new sites recognized almost entirely by intron RNA base pairing.",
+      "authors": "Mohr et al.",
+      "year": 2010,
+      "venue": "PLoS Biology",
+      "title": "Mechanisms Used for Genomic Proliferation by Thermophilic Group II Introns.",
+      "finding": "Studying *Thermosynechococcus elongatus* group II introns, it found EBS sequence divergence retargeted introns to new sites recognized almost entirely by intron RNA base pairing.",
+      "doi": "10.1371/journal.pbio.1000391",
+      "url": "https://doi.org/10.1371/journal.pbio.1000391"
+    },
+    {
+      "number": 7,
+      "citation": "Sugahara et al. 2012, PLoS ONE. “Genomic Heterogeneity in a Natural Archaeal Population Suggests a Model of tRNA Gene Disruption.” Comparing *Caldiarchaeum subterraneum* fosmids, it found one tRNA-Thr(GGU) locus with and without an insertion sequence that extended into the gene, and proposed that an integrating mobile element had supplied the extra intron.",
+      "authors": "Sugahara et al.",
+      "year": 2012,
+      "venue": "PLoS ONE",
+      "title": "Genomic Heterogeneity in a Natural Archaeal Population Suggests a Model of tRNA Gene Disruption.",
+      "finding": "Comparing *Caldiarchaeum subterraneum* fosmids, it found one tRNA-Thr(GGU) locus with and without an insertion sequence that extended into the gene, and proposed that an integrating mobile element had supplied the extra intron.",
+      "doi": "10.1371/journal.pone.0032504",
+      "url": "https://doi.org/10.1371/journal.pone.0032504"
+    },
+    {
+      "number": 8,
+      "citation": "Xu et al. 2026, bioRxiv. “RNA-guided transcriptional repression by TIGR-Tas systems.” Cryo-EM structures of two stem-loop binding TasR complexes showed DNA binding through catalytically inactive RuvC domains; neither cleaved DNA, and one was shown to repress a reporter in *E. coli*.",
+      "authors": "Xu et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "title": "RNA-guided transcriptional repression by TIGR-Tas systems.",
+      "finding": "Cryo-EM structures of two stem-loop binding TasR complexes showed DNA binding through catalytically inactive RuvC domains; neither cleaved DNA, and one was shown to repress a reporter in *E. coli*.",
+      "doi": "10.64898/2026.09.09.750476",
+      "url": "https://doi.org/10.64898/2026.09.09.750476"
+    },
+    {
+      "number": 9,
+      "citation": "Berkemer et al. 2015, Genomics and Computational Biology. “Processed Small RNAs in Archaea and BHB Elements.” A genome survey of diverse archaea found bulge-helix-bulge elements at tRNA introns and at most box C/D small RNAs, though not at all circular small RNAs.",
+      "authors": "Berkemer et al.",
+      "year": 2015,
+      "venue": "Genomics and Computational Biology",
+      "title": "Processed Small RNAs in Archaea and BHB Elements.",
+      "finding": "A genome survey of diverse archaea found bulge-helix-bulge elements at tRNA introns and at most box C/D small RNAs, though not at all circular small RNAs.",
+      "doi": "10.18547/gcb.2015.vol1.iss1.e18",
+      "url": "https://doi.org/10.18547/gcb.2015.vol1.iss1.e18"
+    },
+    {
+      "number": 10,
+      "citation": "Yokobori et al. 2009, BMC Evolutionary Biology. “Gain and loss of an intron in a protein-coding gene in Archaea: the case of an archaeal RNA pseudouridine synthase gene.” The pre-mRNA of *cbf5*, a pseudouridine synthase gene, carries an intron cut by the archaeal splicing endonuclease at a bulge-helix-bulge-like motif, present across most Desulfurococcales and Sulfolobales.",
+      "authors": "Yokobori et al.",
+      "year": 2009,
+      "venue": "BMC Evolutionary Biology",
+      "title": "Gain and loss of an intron in a protein-coding gene in Archaea: the case of an archaeal RNA pseudouridine synthase gene.",
+      "finding": "The pre-mRNA of *cbf5*, a pseudouridine synthase gene, carries an intron cut by the archaeal splicing endonuclease at a bulge-helix-bulge-like motif, present across most Desulfurococcales and Sulfolobales.",
+      "doi": "10.1186/1471-2148-9-198",
+      "url": "https://doi.org/10.1186/1471-2148-9-198"
+    },
+    {
+      "number": 11,
+      "citation": "d'Orval 2001, Nucleic Acids Research. “Box C/D RNA guides for the ribose methylation of archaeal tRNAs. The tRNATrp intron guides the formation of two ribose-methylated nucleosides in the mature tRNATrp.” The intron of the *Haloferax volcanii* tryptophan tRNA precursor acted in vitro as a box C/D guide, directing one ribose methylation in each exon.",
+      "authors": "d'Orval",
+      "year": 2001,
+      "venue": "Nucleic Acids Research",
+      "title": "Box C/D RNA guides for the ribose methylation of archaeal tRNAs. The tRNATrp intron guides the formation of two ribose-methylated nucleosides in the mature tRNATrp.",
+      "finding": "The intron of the *Haloferax volcanii* tryptophan tRNA precursor acted in vitro as a box C/D guide, directing one ribose methylation in each exon.",
+      "doi": "10.1093/nar/29.22.4518",
+      "url": "https://doi.org/10.1093/nar/29.22.4518"
+    },
+    {
+      "number": 12,
+      "citation": "Medvedeva et al. 2019, Nature Communications. “Virus-borne mini-CRISPR arrays are involved in interviral conflicts.” A study of Sulfolobales found that some archaeal viruses carried mini-CRISPR arrays and that closely related viruses in the same population carried spacers against each other.",
+      "authors": "Medvedeva et al.",
+      "year": 2019,
+      "venue": "Nature Communications",
+      "title": "Virus-borne mini-CRISPR arrays are involved in interviral conflicts.",
+      "finding": "A study of Sulfolobales found that some archaeal viruses carried mini-CRISPR arrays and that closely related viruses in the same population carried spacers against each other.",
+      "doi": "10.1038/s41467-019-13205-2",
+      "url": "https://doi.org/10.1038/s41467-019-13205-2"
+    },
+    {
+      "number": 13,
+      "citation": "Belle et al. 2002, Genes & Development. “Intronless homing: site-specific endonuclease SegF of bacteriophage T4 mediates localized marker exclusion analogous to homing endonucleases of group I introns.” The phage T4 endonuclease SegF preferentially cleaved gene *56* of the related phage T2, and repair left the T4 version predominant among the progeny of mixed infections.",
+      "authors": "Belle et al.",
+      "year": 2002,
+      "venue": "Genes & Development",
+      "title": "Intronless homing: site-specific endonuclease SegF of bacteriophage T4 mediates localized marker exclusion analogous to homing endonucleases of group I introns.",
+      "finding": "The phage T4 endonuclease SegF preferentially cleaved gene *56* of the related phage T2, and repair left the T4 version predominant among the progeny of mixed infections.",
+      "doi": "10.1101/gad.960302",
+      "url": "https://doi.org/10.1101/gad.960302"
+    }
+  ],
+  "acknowledgments": [
+    "For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community."
+  ],
+  "disclosure": null
+}

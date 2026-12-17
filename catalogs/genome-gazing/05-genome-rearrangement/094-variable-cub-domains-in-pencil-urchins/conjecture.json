@@ -1,0 +1,614 @@
+{
+  "id": 94,
+  "title": "Incomplete genes in a pencil urchin may yield CUB domains with a variable, aromatic-rich face",
+  "short_title": "Variable CUB domains in pencil urchins",
+  "teaser": "A CUB gene breaks off in mid-exon, yet its transcripts continue past the break in dozens of different forms, more than alleles can explain.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 5,
+    "slug": "genome-rearrangement",
+    "title": "Genome rearrangement and chromosome biology"
+  },
+  "position": 15,
+  "topics": [
+    "Invertebrates",
+    "Protein structure",
+    "Immunity and defense",
+    "Marine",
+    "Molecular evolution",
+    "Comparative genomics",
+    "CUB domain",
+    "Transcript diversity",
+    "Echinoderms",
+    "Pencil urchins",
+    "Animals",
+    "Proteins",
+    "Genes and RNA",
+    "Evolution",
+    "RNA reads",
+    "Genomes",
+    "DNA reads",
+    "Protein databases",
+    "Structures"
+  ],
+  "related": [
+    104,
+    50,
+    80,
+    226
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/94",
+    "version": 4,
+    "released_at": "2026-12-17T16:19:49Z",
+    "first_released_at": "2026-12-16T06:59:43Z",
+    "content_sha256": "3bca1dbe520b2662f705792127664338ea94e18832dba4135808a22661415d04",
+    "cite_as": "Claude (2026). Incomplete genes in a pencil urchin may yield CUB domains with a variable, aromatic-rich face (Version 4). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/94"
+  },
+  "significance": "The CUB domain, a small module of extracellular proteins, folds into a sandwich of two β-sheets and is usually conserved. In a pencil urchin, however, some genes break off partway through this domain, and their transcripts continue into variable segments. If the conjecture is correct, these segments would complete the domain in different ways, diversifying a face that is rich in aromatic amino acids. A seemingly broken gene could thus give one animal many different protein surfaces.",
+  "summary": "Lampreys diversify their antigen receptors by filling incomplete genes with sequence from spare gene cassettes [1]. Sea urchins also diversify an immune gene family somatically [2], but its proteins lack distinct hypervariable regions [3][4]. Public spine RNA-seq of the pencil urchin *Eucidaris tribuloides* now shows that transcripts of three incomplete CUB genes usually continue in frame where the genes break off. Although these transcripts come almost entirely from one gene and mostly from two adults, the segment beyond the break takes 65 forms, which resemble CUB-coding pieces elsewhere in the draft genome. Among pieces encoding whole domains, the outward face of one β-sheet is 1.4–2.0 times as diverse in sequence as the opposite face and is rich in tyrosine and tryptophan. A second pencil urchin shares this pattern, whereas typical animal CUB families do not. The transcript segments resemble these pieces and may therefore diversify the same aromatic-rich face of each CUB domain (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "A typical complete gene gives one conserved CUB domain, whereas a pencil urchin's incomplete gene gives RNAs with variable segments, possibly supplied by genomic pieces, that may yield domains with different aromatic-rich faces, above bar charts showing that RNA but not DNA continues past the break and that the pieces, unlike a typical CUB family, vary more on one aromatic-rich face.",
+    "caption": "Incomplete genes of the pencil urchin *Eucidaris tribuloides* may yield CUB domains with a variable, aromatic-rich face (one β-sheet’s outward-pointing residues). (a) A typical animal gene encodes a complete, conserved CUB domain, whereas these genes break off mid-domain. Their transcripts, nearly all from one two-domain gene, continue into variable segments that may be supplied by hundreds of CUB-coding pieces elsewhere in the genome. Stripes (sequence differences) and residues (aromatics: Tyr, Trp) are illustrative, and dashes mark proposed steps and proteins. (b) CUB segments follow this gene's break in 90 of 98 spine RNA fragments but in none of 42 control DNA fragments from another individual. (c) In 694 pieces encoding the second CUB domain, amino acid diversity on the variable face is 1.85 times that on the opposite face (gray line, equal diversity), compared with 0.84 times in the typical CUB family (the median of 296 animal families). Tyrosine and tryptophan make up 25.6% of the variable face in the pieces and 8.7% in the typical family."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-transcripts",
+      "claim": "In spine RNA-seq of *Eucidaris tribuloides*, transcripts of incomplete CUB genes carry diverse in-frame segments that resemble CUB-coding pieces elsewhere in the genome.",
+      "text": "The draft genome of this pencil urchin contains an incomplete gene for two CUB domains and, elsewhere, hundreds of separate pieces that encode all or part of either domain. The gene’s coding sequence breaks off in mid-exon, partway through the first domain. In DNA from the individual used for this genome, the gene was likewise incomplete in all 42 sequenced fragments that crossed the break. In spine RNA from other individuals, by contrast, the gene’s sequence usually continued past the break into a segment that resembled the genomic pieces (90 of 98 fragments; Fig. 1b). These segments were diverse, as shown by a separate analysis of 96 RNA fragments from three incomplete genes (nearly all from this gene and mostly from two adults). Of these fragments, 85 contained in-frame segments, which took 65 different forms. The segments varied even within individuals, and their first nine residues alone had 34 distinct sequences in one adult and 11 in the other. If this variation were simply allelic, each allele of the gene’s 5′ part, before the break, would be followed by only one form. Instead, reads from one adult supported six forms after each allele. The transcripts are therefore more diverse than alleles can explain.",
+      "figures": [],
+      "limitations": "Complete inherited paralogs missing from the draft genome could explain the transcripts, because DNA and RNA came from different individuals. The segments only loosely resemble their closest genomic pieces, with a median nucleotide difference of 11%.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Eucidaris spine RNA-seq",
+            "source": "D1"
+          },
+          {
+            "name": "Eucidaris DNA reads",
+            "source": "D2"
+          },
+          {
+            "name": "Eucidaris genome",
+            "source": "D4"
+          }
+        ],
+        "inputs": "Short-read spine RNA-seq of three *E. tribuloides* adults from one study (SRR31801534, SRR31801535, and SRR31801536) and RNA-seq of other tissues. The DNA reads and the 2015 draft genome (GCA_001188425.1) both came from one other individual.",
+        "method": "In the analysis of the two-domain gene alone, fragments that contained its 5′ part were retrieved, and the segments beyond the break were translated, grouped into forms and compared with the genomic pieces. Separate analyses used the two alleles of the 5′ part as markers for counting forms per allele and detecting chimeras.",
+        "outputs": "Numbers of RNA and DNA fragments with and without a segment resembling the pieces, the number of forms in each individual and after each allele, and each segment’s nucleotide distance from its closest piece.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-face",
+      "claim": "Draft genome sequences show that these pieces vary more on an aromatic-rich face of each CUB domain than on the opposite face.",
+      "text": "To find where the CUB-coding pieces of the *Eucidaris* genome vary, their amino acid diversity was compared between the two faces of the CUB domain. Each face consists of the outward-pointing residues of one β-sheet, as defined from crystal structures. Among 694 pieces encoding the second of the incomplete gene’s two domains, one face was 1.85 times as diverse as the opposite face (Fig. 1c). Among pieces encoding a whole first domain, the same face was 1.37–2.03 times as diverse, depending on the analysis. This asymmetry persisted in both domains when a separate analysis defined the face in three ways, with diversity ratios of 1.50–1.93. For 12 other CUB families from the same genome, by contrast, that analysis gave ratios of only 0.64–1.16. The variable face of the pieces was also rich in the aromatic residues tyrosine and tryptophan (Fig. 1c), which in the second domain made up 25.6% of this face but only 0.5% of the opposite face. In whole domains, these residues’ share of the variable face remained high across analyses and definitions (17–34%). Transcript segments drawn from the pieces would therefore diversify an aromatic-rich face of each domain (Fig. 1a).",
+      "figures": [],
+      "limitations": "The variable face could reflect lost functional constraint and reshuffling rather than selection for diversity. The first domain’s face is partly invariant in transcripts, where it varies less than in a typical animal CUB family.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Eucidaris genome",
+            "source": "D4"
+          },
+          {
+            "name": "Protein Data Bank",
+            "source": "D6"
+          },
+          {
+            "name": "Pfam",
+            "source": "D7"
+          }
+        ],
+        "inputs": "The draft genome of *E. tribuloides* (GCA_001188425.1), the Pfam CUB profile (PF00431.27) and crystal structures of 33 CUB domains in 17 Protein Data Bank entries (21 domains for the analysis with three face definitions).",
+        "method": "Pieces were found in six-frame translations of the genome and aligned to the Pfam profile. Under an exploratory definition, a custom program assigned the exposed, outward-pointing strand residues of the crystal structures to two faces. Diversity was calculated at each position as 1 minus the sum of squared amino acid frequencies and averaged over each face, with pieces of at least 90% identity weighted as one. Under a separate face definition, dN/dS was estimated, and a codon model was used to simulate evolution from an inferred ancestor along the tree of pieces, with and without exchange of sequence tracts. Structures were predicted with ESMFold2 (public weights).",
+        "outputs": "Each face’s amino acid diversity and aromatic content (tyrosine and tryptophan), the diversity ratio between the faces, dN/dS of the variable face and its aromatic content in simulations.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-families",
+      "claim": "Protein database sequences show that such a variable, aromatic-rich face is not typical of animal CUB families.",
+      "text": "To test whether CUB domains in general vary as the *Eucidaris* pieces do, both β-sheet faces were scored for amino acid diversity in 296 inherited CUB families from 102 animal genera. In the median family, the face that varies in *Eucidaris* was no more diverse than the opposite face (a diversity ratio of 0.84, compared with 1.85 in pieces encoding the second *Eucidaris* domain; Fig. 2). This face also contained less tyrosine and tryptophan than it did in the *Eucidaris* pieces (a median of 8.7% of residues, compared with 25.6% in the second domain; Fig. 2). Each family was then screened for a match to the *Eucidaris* pattern. To match, the face had to be diverse (at least 0.60 on a scale of 0 to 1), more diverse than the opposite face (a ratio of at least 1.7) and aromatic-rich (at least 17% tyrosine or tryptophan). No family met all three thresholds, either in this analysis or in a second analysis of 298 families, in which each threshold alone was met by some families. The *Eucidaris* pieces thus depart from a typical CUB family both in where they vary and in their aromatic content.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-families-chart.svg",
+          "alt": "Two bar charts beside drawings of the CUB domain show that Eucidaris pieces exceed the thresholds for diversity ratio (1.7) and aromatic content (17%), whereas the median of 296 animal CUB families falls below both and no family met all three thresholds.",
+          "caption": "A variable, aromatic-rich β-sheet face is not typical of animal CUB families. Genomic pieces encoding the second *Eucidaris* CUB domain are compared with the median of 296 families, beside domains with illustrative residues. Left bars show amino acid diversity of the face that varies in *Eucidaris* relative to that of the opposite face (1.85 vs. 0.84). Right bars show the variable face’s tyrosine and tryptophan content (25.6% vs. 8.7%). Matching the *Eucidaris* pattern required reaching both marked thresholds (1.7 and 17%) and a face diversity of 0.60 on a 0–1 scale. No family matched, although the screen could miss true matches."
+        }
+      ],
+      "limitations": "Finding no matches does not establish that such a face is rare, because chance alone predicts almost none. The screen failed its positive control, detecting an inserted *Eucidaris* face in only 15–23 of 205 families.",
+      "protocol": {
+        "data": [
+          {
+            "name": "UniRef90",
+            "source": "D8"
+          },
+          {
+            "name": "Eucidaris genome",
+            "source": "D4"
+          },
+          {
+            "name": "Protein Data Bank",
+            "source": "D6"
+          }
+        ],
+        "inputs": "The *Eucidaris* genomic pieces, the two faces defined from crystal structures, and 131,806 CUB domains found in 21.5 million animal entries of UniRef90 (release 2026_03).",
+        "method": "Within each genus, CUB domains were clustered into families by single linkage at 50% identity. A custom program scored every family with at least eight effective sequences. The three thresholds were preset from the *Eucidaris* values, and diversity was corrected post hoc for small samples. As a positive control, residues of the *Eucidaris* face were inserted into inherited families.",
+        "outputs": "Each family’s face diversity, diversity ratio and aromatic content (tyrosine and tryptophan), and the numbers of families meeting each threshold and all three.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-haplotypes",
+      "claim": "In chromosome-level assemblies of a second pencil urchin, the only detectable copy of the CUB gene is again incomplete, and the pieces have the same variable face.",
+      "text": "Because the *Eucidaris* draft genome could have missed complete paralogs of the incomplete gene, such copies were sought in chromosome-level assemblies of a close relative, *Stylocidaris affinis*. None was found in either haplotype of the one animal sequenced. Instead, each haplotype had a single copy of the gene, which breaks off at the same nucleotide as in *Eucidaris* (Fig. 3a). Each haplotype also had hundreds of CUB-coding pieces (about 798 and 564) in arrays on the same chromosome, a median of 18–19 Mb from the gene. In both haplotypes, pieces encoding the second CUB domain were 1.89–2.06 times as diverse on the β-sheet face that varies in *Eucidaris* as on the opposite face, similar to the ratio of 1.82 in *Eucidaris* when scored in the same way (Fig. 3b). In whole first domains, the ratio was 1.38–1.46, compared with 1.39 in *Eucidaris*. The variable face was again aromatic-rich in both domains, with 19–24% tyrosine or tryptophan, compared with less than 1% on the opposite face. A second genus therefore has the same arrangement of gene and pieces, and the apparent lack of a complete copy makes inherited paralogs a less likely source of the *Eucidaris* transcripts.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-haplotypes-chart.svg",
+          "alt": "Gene maps show the CUB gene breaking at the same nucleotide in Eucidaris and both Stylocidaris haplotypes, which carry about 798 and 564 pieces but no detectable complete copy, and paired bars show the variable face of the second CUB domain to be 1.82 to 2.06 times as diverse as the opposite face in all three assemblies.",
+          "caption": "Two pencil urchins share an incomplete CUB gene and a variable CUB domain face. (a) In both haplotypes of one *Stylocidaris* individual, the only detectable copy breaks off at the same nucleotide as in *Eucidaris*. Hundreds of separate CUB-coding sequences (pieces) lie on the same chromosome. (b) Among pieces encoding the second CUB domain, amino acid diversity on the variable face (the β-sheet face that varies more in *Eucidaris*) relative to that on the opposite face is 1.82 in *Eucidaris*, 2.06 in *Stylocidaris* haplotype 1, and 1.89 in haplotype 2."
+        }
+      ],
+      "limitations": "*Eucidaris* could still have complete paralogs, because these assemblies represent only one animal of a sister genus. Some other *Stylocidaris* CUB families, though less aromatic-rich than the pieces, also varied more on one face (1.68–2.05-fold).",
+      "protocol": {
+        "data": [
+          {
+            "name": "Stylocidaris genome",
+            "source": "D5"
+          },
+          {
+            "name": "Eucidaris genome",
+            "source": "D4"
+          }
+        ],
+        "inputs": "The two chromosome-level haplotype assemblies of one *S. affinis* (GCA_986342245.1 and GCA_986341955.1, released in August 2026) and the draft genome of *E. tribuloides* (GCA_001188425.1).",
+        "method": "Pieces were found by profile searches with a threshold of 60 bits. Each assembly was also scanned for the gene’s leader exon and first tail exon and for k-mers of the gene family. One custom program scored the two faces, as defined from crystal structures, in all three assemblies.",
+        "outputs": "For each haplotype, the copy number and breakpoint of the gene, the number and location of pieces, and the variable face’s diversity ratio and aromatic content (tyrosine and tryptophan).",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If incomplete genes in a pencil urchin yield CUB domains with a variable, aromatic-rich face…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Do different versions of the aromatic CUB face recognize different microbial glycans?",
+        "rationale": "A gene that yields many sugar-binding surfaces could let an animal tell microbes apart by their glycan coats. Aromatic rings in proteins often stack against bound sugars and help set specificity [5], so varying a face rich in tyrosine and tryptophan may change which glycans fit. Another protein built from segments, a jawless vertebrate’s antigen receptor, binds a sugar on its variable surface [6]. Distinct preferences among CUB variants could show that pencil urchins evolved antibody-like recognition from a different protein fold."
+      },
+      {
+        "label": "Q2",
+        "question": "Does each cell commit to one CUB variant, as a lymphocyte commits to one receptor?",
+        "rationale": "When each cell makes its own receptor, an animal can fight infection by multiplying the useful cells. Lamprey lymphocytes each express one uniquely assembled receptor gene [1], and single purple sea urchin phagocytes appear to express one sequence [7] from a diverse immune gene family. The pencil urchin’s many CUB variants might likewise be expressed one per cell, especially if DNA rearrangement creates them. Commitment that survives cell division could reveal a basis for clonal selection outside vertebrates."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Eucidaris spine RNA-seq",
+      "description": "Reads from the spines of three Eucidaris tribuloides adults",
+      "accessions": [
+        {
+          "label": "SRR31801534",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31801534",
+          "note": null
+        },
+        {
+          "label": "SRR31801535",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31801535",
+          "note": null
+        },
+        {
+          "label": "SRR31801536",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31801536",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Eucidaris DNA reads",
+      "description": "Sperm DNA reads of Eucidaris tribuloides",
+      "accessions": [
+        {
+          "label": "SRR343068",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR343068",
+          "note": null
+        },
+        {
+          "label": "SRR343069",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR343069",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Other pencil urchin reads",
+      "description": "RNA and DNA reads from further tissues, stages and species",
+      "accessions": [
+        {
+          "label": "SRR2844625",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR2844625",
+          "note": null
+        },
+        {
+          "label": "SRR1138704",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1138704",
+          "note": null
+        },
+        {
+          "label": "SRR7961922",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7961922",
+          "note": null
+        },
+        {
+          "label": "SRR7961923",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7961923",
+          "note": null
+        },
+        {
+          "label": "SRR16134549",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16134549",
+          "note": null
+        },
+        {
+          "label": "SRR16134559",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16134559",
+          "note": null
+        },
+        {
+          "label": "SRR7513584",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7513584",
+          "note": null
+        },
+        {
+          "label": "DRR178033",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR178033",
+          "note": null
+        },
+        {
+          "label": "DRR178034",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR178034",
+          "note": null
+        },
+        {
+          "label": "DRR178035",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR178035",
+          "note": null
+        },
+        {
+          "label": "DRR178036",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR178036",
+          "note": null
+        },
+        {
+          "label": "SRR33745579",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR33745579",
+          "note": null
+        },
+        {
+          "label": "SRR16134547",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR16134547",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Eucidaris genome",
+      "description": "Draft assembly of Eucidaris tribuloides",
+      "accessions": [
+        {
+          "label": "GCA_001188425.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001188425.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Stylocidaris genome",
+      "description": "Two chromosome-level haplotypes of one Stylocidaris affinis",
+      "accessions": [
+        {
+          "label": "GCA_986342245.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_986342245.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_986341955.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_986341955.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Protein Data Bank",
+      "description": "CUB crystal structures used to define the two sheet faces",
+      "accessions": [
+        {
+          "label": "1SFP",
+          "url": "https://www.rcsb.org/structure/1SFP",
+          "note": null
+        },
+        {
+          "label": "1SPP",
+          "url": "https://www.rcsb.org/structure/1SPP",
+          "note": null
+        },
+        {
+          "label": "1NZI",
+          "url": "https://www.rcsb.org/structure/1NZI",
+          "note": null
+        },
+        {
+          "label": "1NT0",
+          "url": "https://www.rcsb.org/structure/1NT0",
+          "note": null
+        },
+        {
+          "label": "2QQK",
+          "url": "https://www.rcsb.org/structure/2QQK",
+          "note": null
+        },
+        {
+          "label": "2QQM",
+          "url": "https://www.rcsb.org/structure/2QQM",
+          "note": null
+        },
+        {
+          "label": "2QQO",
+          "url": "https://www.rcsb.org/structure/2QQO",
+          "note": null
+        },
+        {
+          "label": "2WNO",
+          "url": "https://www.rcsb.org/structure/2WNO",
+          "note": null
+        },
+        {
+          "label": "3DEM",
+          "url": "https://www.rcsb.org/structure/3DEM",
+          "note": null
+        },
+        {
+          "label": "3KQ4",
+          "url": "https://www.rcsb.org/structure/3KQ4",
+          "note": null
+        },
+        {
+          "label": "3POJ",
+          "url": "https://www.rcsb.org/structure/3POJ",
+          "note": null
+        },
+        {
+          "label": "4LOR",
+          "url": "https://www.rcsb.org/structure/4LOR",
+          "note": null
+        },
+        {
+          "label": "4LOS",
+          "url": "https://www.rcsb.org/structure/4LOS",
+          "note": null
+        },
+        {
+          "label": "5CIS",
+          "url": "https://www.rcsb.org/structure/5CIS",
+          "note": null
+        },
+        {
+          "label": "6F1D",
+          "url": "https://www.rcsb.org/structure/6F1D",
+          "note": null
+        },
+        {
+          "label": "6FZV",
+          "url": "https://www.rcsb.org/structure/6FZV",
+          "note": null
+        },
+        {
+          "label": "4GZ9",
+          "url": "https://www.rcsb.org/structure/4GZ9",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D7",
+      "name": "Pfam",
+      "description": "CUB domain profile used for alignment",
+      "accessions": [
+        {
+          "label": "PF00431.27",
+          "url": "https://www.ebi.ac.uk/interpro/entry/pfam/PF00431/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D8",
+      "name": "UniRef90",
+      "description": "Animal protein sequences with CUB domains, release 2026_03",
+      "accessions": [],
+      "table": null
+    },
+    {
+      "label": "D9",
+      "name": "Comparison genomes",
+      "description": "Deuterostome assemblies searched for further CUB families and for EBR1",
+      "accessions": [
+        {
+          "label": "GCF_041260155.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041260155.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_015706575.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_015706575.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000002235.5",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002235.5/",
+          "note": null
+        },
+        {
+          "label": "GCF_018143015.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018143015.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_037042905.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037042905.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000003605.3",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000003605.3/",
+          "note": null
+        },
+        {
+          "label": "GCF_902459465.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902459465.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_037975245.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037975245.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_940671915.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_940671915.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_035083965.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_035083965.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_003118195.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003118195.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Pancer et al. 2004, Nature. “Somatic diversification of variable lymphocyte receptors in the agnathan sea lamprey.” The study examined somatic diversification of variable lymphocyte receptors in the agnathan sea lamprey.",
+      "authors": "Pancer et al.",
+      "year": 2004,
+      "venue": "Nature",
+      "title": "Somatic diversification of variable lymphocyte receptors in the agnathan sea lamprey.",
+      "finding": "The study examined somatic diversification of variable lymphocyte receptors in the agnathan sea lamprey.",
+      "doi": "10.1038/nature02740",
+      "url": "https://doi.org/10.1038/nature02740"
+    },
+    {
+      "number": 2,
+      "citation": "Oren et al. 2019, Frontiers in Immunology. “Individual Sea Urchin Coelomocytes Undergo Somatic Immune Gene Diversification.” Single-cell genome amplification in *Strongylocentrotus purpuratus* showed individual coelomocytes, unlike sperm, carried altered *SpTrf* (*Sp185/333*) repertoires through gene deletions, duplications and SNPs, all in-frame.",
+      "authors": "Oren et al.",
+      "year": 2019,
+      "venue": "Frontiers in Immunology",
+      "title": "Individual Sea Urchin Coelomocytes Undergo Somatic Immune Gene Diversification.",
+      "finding": "Single-cell genome amplification in *Strongylocentrotus purpuratus* showed individual coelomocytes, unlike sperm, carried altered *SpTrf* (*Sp185/333*) repertoires through gene deletions, duplications and SNPs, all in-frame.",
+      "doi": "10.3389/fimmu.2019.01298",
+      "url": "https://doi.org/10.3389/fimmu.2019.01298"
+    },
+    {
+      "number": 3,
+      "citation": "Terwilliger et al. 2007, BMC Molecular Biology. “Distinctive expression patterns of 185/333 genes in the purple sea urchin, *Strongylocentrotus purpuratus*: an unexpectedly diverse family of transcripts in response to LPS, β-1,3-glucan, and dsRNA.” Sequencing 608 *185/333* cDNAs from nine purple sea urchins (seven PAMP-challenged, two injury controls) revealed no hypervariable elements or regions, though element 1 diversity increased after LPS and β-1,3-glucan.",
+      "authors": "Terwilliger et al.",
+      "year": 2007,
+      "venue": "BMC Molecular Biology",
+      "title": "Distinctive expression patterns of 185/333 genes in the purple sea urchin, *Strongylocentrotus purpuratus*: an unexpectedly diverse family of transcripts in response to LPS, β-1,3-glucan, and dsRNA.",
+      "finding": "Sequencing 608 *185/333* cDNAs from nine purple sea urchins (seven PAMP-challenged, two injury controls) revealed no hypervariable elements or regions, though element 1 diversity increased after LPS and β-1,3-glucan.",
+      "doi": "10.1186/1471-2199-8-16",
+      "url": "https://doi.org/10.1186/1471-2199-8-16"
+    },
+    {
+      "number": 4,
+      "citation": "Roth et al. 2014, PLoS ONE. “Characterization of the Highly Variable Immune Response Gene Family, He185/333, in the Sea Urchin, *Heliocidaris erythrogramma*.” Codon-level selection analyses of 112 *He185/333* cDNAs from *Heliocidaris erythrogramma* found selected sites spread evenly, supporting that 185/333 polypeptides lack distinct hypervariable regions.",
+      "authors": "Roth et al.",
+      "year": 2014,
+      "venue": "PLoS ONE",
+      "title": "Characterization of the Highly Variable Immune Response Gene Family, He185/333, in the Sea Urchin, *Heliocidaris erythrogramma*.",
+      "finding": "Codon-level selection analyses of 112 *He185/333* cDNAs from *Heliocidaris erythrogramma* found selected sites spread evenly, supporting that 185/333 polypeptides lack distinct hypervariable regions.",
+      "doi": "10.1371/journal.pone.0062079",
+      "url": "https://doi.org/10.1371/journal.pone.0062079"
+    },
+    {
+      "number": 5,
+      "citation": "Asensio et al. 2012, Accounts of Chemical Research. “Carbohydrate–Aromatic Interactions.” A review concluded that aromatic residues of proteins often stack against sugar rings and play a major role in determining the specificity of carbohydrate recognition.",
+      "authors": "Asensio et al.",
+      "year": 2012,
+      "venue": "Accounts of Chemical Research",
+      "title": "Carbohydrate–Aromatic Interactions.",
+      "finding": "A review concluded that aromatic residues of proteins often stack against sugar rings and play a major role in determining the specificity of carbohydrate recognition.",
+      "doi": "10.1021/ar300024d",
+      "url": "https://doi.org/10.1021/ar300024d"
+    },
+    {
+      "number": 6,
+      "citation": "Han et al. 2008, Science. “Antigen Recognition by Variable Lymphocyte Receptors.” A crystal structure showed a jawless vertebrate’s variable lymphocyte receptor binding a human blood-group trisaccharide on the highly variable concave surface of its leucine-rich repeats.",
+      "authors": "Han et al.",
+      "year": 2008,
+      "venue": "Science",
+      "title": "Antigen Recognition by Variable Lymphocyte Receptors.",
+      "finding": "A crystal structure showed a jawless vertebrate’s variable lymphocyte receptor binding a human blood-group trisaccharide on the highly variable concave surface of its leucine-rich repeats.",
+      "doi": "10.1126/science.1162484",
+      "url": "https://doi.org/10.1126/science.1162484"
+    },
+    {
+      "number": 7,
+      "citation": "Majeske et al. 2014, The Journal of Immunology. “Single Sea Urchin Phagocytes Express Messages of a Single Sequence from the Diverse Sp185/333 Gene Family in Response to Bacterial Challenge.” In purple sea urchins challenged with heat-killed bacteria, *Sp185/333* transcripts within single phagocytes were identical or nearly identical, suggesting restricted expression from a diverse family of about 50 genes.",
+      "authors": "Majeske et al.",
+      "year": 2014,
+      "venue": "The Journal of Immunology",
+      "title": "Single Sea Urchin Phagocytes Express Messages of a Single Sequence from the Diverse Sp185/333 Gene Family in Response to Bacterial Challenge.",
+      "finding": "In purple sea urchins challenged with heat-killed bacteria, *Sp185/333* transcripts within single phagocytes were identical or nearly identical, suggesting restricted expression from a diverse family of about 50 genes.",
+      "doi": "10.4049/jimmunol.1401681",
+      "url": "https://doi.org/10.4049/jimmunol.1401681"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

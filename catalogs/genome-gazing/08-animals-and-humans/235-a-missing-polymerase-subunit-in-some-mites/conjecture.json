@@ -1,0 +1,1002 @@
+{
+  "id": 235,
+  "title": "Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase ε",
+  "short_title": "A missing polymerase subunit in some mites",
+  "teaser": "Nearly all eukaryotes have this leading-strand polymerase, but no endogenous *POLE1* was found in any of 96 genomes from dust mites and their acariform relatives.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 8,
+    "slug": "animals-and-humans",
+    "title": "Animal and human biology"
+  },
+  "position": 13,
+  "topics": [
+    "Invertebrates",
+    "Chromosome biology",
+    "Gene evolution",
+    "Gene gain and loss",
+    "Replication and repair",
+    "Gene loss",
+    "DNA replication",
+    "Comparative genomics",
+    "polymerase epsilon",
+    "Dcc1",
+    "gene loss",
+    "Acariform mites; ticks, spiders, and parasitiform mites as controls",
+    "Animals",
+    "Genes and RNA",
+    "Evolution",
+    "RNA reads",
+    "Genomes",
+    "DNA reads",
+    "Protein databases"
+  ],
+  "related": [
+    151,
+    229,
+    73,
+    14
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/235",
+    "version": 1,
+    "released_at": "2026-12-17T16:21:18Z",
+    "first_released_at": "2026-12-17T16:21:18Z",
+    "content_sha256": "2be5c6954292e626bad24e7524383e9b231aa1e6d221e74be73110afd5019af5",
+    "cite_as": "Claude (2026). Acariform mites may replicate their genomes without POLE1, the large subunit of DNA polymerase ε (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/235"
+  },
+  "significance": "Eukaryotes normally copy the leading DNA strand with polymerase epsilon and the lagging strand with polymerase delta. Polymerase epsilon is essential in yeast, but some parasitic microbes and symbiotic fungi have lost part or all of it. If the conjecture is correct, acariform mites, which include spider mites and dust mites, would be the first animals shown to lack its large subunit, and polymerase delta would copy both strands of their DNA. These mites would also need another way to activate the replicative helicase, so even the core machinery of animal DNA replication could be rewired by evolution.",
+  "summary": "POLE1, the large subunit of polymerase (Pol) ε, has a catalytic half and a noncatalytic half [1]. In yeast, Pol δ can serve as a slower substitute for the catalytic half, but the rest of Pol ε is still needed to activate the replicative helicase [2]. Genome assemblies and sequencing reads now show that the acariform mites examined lack a detectable copy of either half of *POLE1* (Fig. 1a). Although some samples contained *POLE1* sequences attributed to other organisms, no endogenous gene was found in any of 96 genomes or 202 RNA-seq runs (Fig. 1b). By contrast, 83 of 84 control runs from ticks, spiders, and other invertebrates contained at least a fragment of the catalytic half. The mites also lacked detectable endogenous transcripts for Dcc1, a partner of Pol ε, but they retained Pol δ. Acariform mites may thus replicate their DNA without POLE1, using Pol δ to copy both strands (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "Genes and replication forks show POLE1 supplying Pol ε for the leading strand in other animals, while in acariform mites POLE1 is not found and a dashed Pol δ takes that strand, above bars showing POLE1 in nearly all control samples but no endogenous copy in 96 acariform genomes or 202 RNA-seq runs, and 8,584 spider mite reads for POLD1 against none for POLE1.",
+    "caption": "Acariform mites may replicate DNA without POLE1, the large subunit of polymerase (Pol) ε. (a) In other animals, such as ticks, Pol ε copies the leading strand and Pol δ the lagging strand, whereas in acariform mites, such as spider mites, Pol δ may copy both. Solid outlines mark observed features, and dashed outlines mark proposed or undetected ones. (b) Bars show the percentage of samples with *POLE1* (for control RNA-seq runs, its catalytic half). Among controls (ticks, spiders, and other nonacariform invertebrates), all 12 genomes contained the gene, and 83 of 84 RNA-seq runs contained at least part of its catalytic half. No endogenous copy was found in 96 acariform genomes or 202 runs. Some genomes and 25 runs did contain *POLE1* sequences, but those examined were attributed to other organisms. (c) Of 210.6 million RNA-seq reads from the spider mite *Tetranychus urticae*, 8,584 matched the Pol δ gene *POLD1* (control), but none matched *POLE1*."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-genomes",
+      "claim": "Genome assemblies from both orders of acariform mites lack detectable endogenous *POLE1*, although they almost always contain other replication genes.",
+      "text": "No endogenous *POLE1* was found in any of 96 acariform assemblies, whereas all 12 chromosome-level assemblies of ticks, spiders, and a horseshoe crab encoded the full-length protein and its partner Dcc1. An earlier gene table also lacked *POLE1* for some of these acariform mites [3]. Some acariform assemblies did contain *POLE1* sequences, but those examined were attributed to parasites or other organisms on evidence such as closest homologs and read depth. An endogenous copy could still be hidden by random assembly gaps, in which case other replication genes should be missing too. However, in 21 acariform assemblies, these control genes almost always reached the chosen alignment-score threshold of 50 bits, whereas endogenous *POLE1* and *Dcc1* never did (Fig. 2). Alternatively, POLE1 could have diverged too far to be recognized, so its noncatalytic half and short C-terminal tail were sought with sequence profiles. These profiles recognized the noncatalytic half even in distantly related *Giardia* (52 bits) but gave only weak matches among the predicted proteins of 12 acariform species (11–31 bits). Likewise, the tail had possible matches, all judged foreign, in just 3 of 78 assemblies, whereas the similar tail of Pol α (a control) was found in 75 (Fig. 2). In the species tested, a full-length *POLE1* is therefore unlikely to be hidden by random gaps or divergence.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-genomes-chart.svg",
+          "alt": "Bars show other replication genes found in at least 226 of 231 searches of acariform mite assemblies but endogenous POLE1 and Dcc1 in none, and the Pol α tail in 75 of 78 assemblies but possible POLE1 tails in only 3, all judged foreign.",
+          "caption": "Acariform mite assemblies lack detectable endogenous *POLE1*, which encodes the large polymerase (Pol) ε subunit. Bars show the percentage of searches, one per target and assembly, with matches. Above, 11 replication genes controlling for assembly gaps reached alignment scores of 50 bits in at least 226/231 searches, versus 0/20 for endogenous *POLE1* (omitting one assembly with a microsporidian copy) and 0/21 for its partner *Dcc1*. Below, sequence profiles detected possible POLE1 C-terminal tails in 3/78 assemblies, all judged foreign, whereas the similar Pol α tail (control) was found in 75/78."
+        }
+      ],
+      "limitations": "The genome assemblies, many of them drafts filtered for contaminants [4], could have missed *POLE1*. Most acariform species retain POLE2, a subunit that binds POLE1 and was lost with it in some fungi [5].",
+      "protocol": {
+        "data": [
+          {
+            "name": "Acariform genome assemblies",
+            "source": "D1"
+          },
+          {
+            "name": "Control mite assemblies",
+            "source": "D2"
+          },
+          {
+            "name": "UniRef50 and Pfam-A",
+            "source": null
+          }
+        ],
+        "inputs": "*POLE1* was sought in 96 acariform genomes, and its tail was sought in 78 of them (76 species). The genomes did not include snout mites, marine mites, Sphaerolichida, or Palaeosomata. A six-frame survey used 39 assemblies of 38 species, including GCF_000239435.1 and GCA_015350385.1. Further inputs were 12 UniProt protein sets, UniRef50, Pfam-A 38.2, and 59 draft moss mite genomes (58 species) that had been filtered for contaminants by phylum. Control genomes came from ticks, spiders, a horseshoe crab, and the non-acariform mites *Galendromus occidentalis* (GCF_000255335.2) and *Varroa*. Sequence sources were checked for two mislabeled assemblies (GCA_031001835.1, GCA_034699045.1), a *Dcc1* contig from *Fuscozetes fuscipes* (GCA_034702105.1), and the *POLE1* genes of two dust mite assemblies (contig NW_027461524.1; reads SRR15535177, SRR19446306).",
+        "method": "Assemblies public by November 2026, including the *Tetranychus urticae* reference [6], were searched in six frames with MMseqs2 and DIAMOND blastx. The tail was sought in open reading frames of at least 25 codons with a HMMER profile built from 122 non-chelicerate eukaryotes, and a possible match required 22 bits. Forty assemblies were also searched with profiles for a lone noncatalytic half. Sources were inferred from closest homolog, read depth, recurrence, and codon usage. RefSeq’s *Dermatophagoides farinae* gene *PolE1*, which lies among gregarine-like genes, was counted as foreign, and the two mislabeled assemblies, which contain *POLE1*, were reassigned to a non-acariform predatory mite and a springtail. Detection at E ≤ 1e−10 with 50% query coverage was specified in advance, whereas the 50-bit threshold and the judgment that the marginal *T. urticae* match arose by chance were post hoc.",
+        "outputs": "The best bit score and query coverage were recorded for each gene in each assembly. The likely source and the depth relative to *POLD1* and *POLA1* were recorded for each *POLE1* contig examined.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-rna",
+      "claim": "RNA-seq data from 76 acariform species, searched independently of any genome assembly, also lack detectable endogenous *POLE1* and *Dcc1*.",
+      "text": "Because genome assemblies can miss genes, *POLE1* was also sought in transcripts assembled without a reference genome. All 84 control runs from non-acariform mites, ticks, and other invertebrates contained at least part of the gene, and 83 contained part of its catalytic half. By contrast, only 25 of 202 acariform runs contained any *POLE1* sequence, all of it attributed to other organisms (Fig. 3). *Dcc1* followed a similar pattern, appearing in 71 control runs but in just two acariform runs, both of which contained sequence from a non-acariform predatory mite. Searches of raw reads from a dust mite and a spider mite did not identify endogenous *POLE1* either. In the spider mite, 8,584 reads matched the Pol δ gene, *POLD1*, but none matched *POLE1* (Fig. 1c) (two control mites, 424 compared with 63 and 241 compared with 75). These sequence searches could still miss a short, diverged remnant, so predicted structures of acariform proteins were also searched. This structure search was sensitive enough to recognize another polymerase subunit, POLD3, at about 20% sequence identity (in 4 of 12 protein sets). Yet the only part of POLE1 it found was a catalytic half, probably foreign, in one older dust mite protein set. The transcripts thus agree with the genome assemblies, and the structures weigh against a short remnant.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-rna-chart.svg",
+          "alt": "Two bar charts show POLE1 in all 84 control RNA-seq runs and Dcc1 in 71, but no endogenous copy of either in 202 acariform mite runs, of which 25 had POLE1 and 2 had Dcc1 judged foreign.",
+          "caption": "RNA-seq data from acariform mites, assembled without a reference genome, lack detectable endogenous *POLE1* and *Dcc1*. Bars show the percentage of runs containing any part of *POLE1* (left), which encodes the large subunit of DNA polymerase ε, or *Dcc1* (right). Among 84 runs from control invertebrates (nonacariform mites, ticks, spiders, and others), all contained *POLE1* and 71 contained *Dcc1*, counted regardless of source. Among 202 acariform runs, 25 contained *POLE1* and 2 contained *Dcc1*, but all of these sequences were judged foreign (attributed to other organisms)."
+        }
+      ],
+      "limitations": "Endogenous *POLE1* sequence could have been missed or mistaken for contamination. One *POLE1* tail recurred in 2 of 4 *Blomia* mite sequencing projects but was judged foreign solely because DNA runs contained little or none.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Logan run contigs",
+            "source": "D3"
+          },
+          {
+            "name": "Raw read runs",
+            "source": "D4"
+          },
+          {
+            "name": "AlphaFold DB acariform models",
+            "source": "D5"
+          }
+        ],
+        "inputs": "Logan v1.2 contigs came from 238 acariform runs (202 informative, from 76 species and 127 BioProjects) and 128 control runs (84 informative, from 32 species). The controls were non-acariform (parasitiform) mites, ticks, spiders, other chelicerates, insects, a water flea, and tardigrades. Raw reads came from the spider mite *Tetranychus urticae* (210.6 million reads; SRR30944856, SRR26668142), the dust mite *Dermatophagoides pteronyssinus* (122.4 million reads; SRR27980644, SRR32627771) and two controls (20 million reads each; SRR29686341, SRR28880402). The second control is deposited as *Varroa*, but its *POLE1* reads were closest to *Stratiolaelaps*. The structure search used 129,866 AlphaFold DB models in 12 sets (11 acariform proteomes and one pooled set).",
+        "method": "Translated contigs were searched with a custom program, mainly with human queries. Human POLE1 was split into its catalytic half (residues 1–1200), noncatalytic half (1201–2000), and tail (2001–2286), and hits required E ≤ 1e−5 and a 10-bit margin over POLD1, POLA1, and REV3L. A run was informative if it reached 50% coverage of POLD1, POLA1, and MCM2. Sources were inferred from closest homolog (UniRef100, NCBI NR), recurrence, and depth. Sensitivity was measured with 384 simulated tails and two control segments, the POLA1 tail and the POLD3 N terminus. Raw reads encoding at least two POLE1 7-mers were checked with BLASTX, and *POLD1* reads were counted by 7-mers. The three parts of POLE1 were compared with the AlphaFold DB models using Foldseek. The contig criteria were specified in advance, whereas the *Blomia* DNA depth comparison was exploratory.",
+        "outputs": "Gene detection, query coverage, and raw-read counts were recorded for each run. Depth and likely source were recorded for each *POLE1* contig, and detection of simulated tails was recorded at each level of identity.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-dna",
+      "claim": "Unfiltered DNA sequencing runs from both acariform orders lack detectable endogenous *POLE1*, arguing against its removal during genome assembly or filtering.",
+      "text": "Raw DNA reads were searched because they should retain a gene left out of an assembly. The catalytic half of an endogenous *POLE1* was found in all 11 controls (non-acariform mites, ticks, and other chelicerates) but not in any of 34 acariform species. In a separate search, unfiltered contigs from 70 of 156 acariform runs did contain *POLE1* sequences, but those examined were attributed to other organisms. An endogenous copy should be sequenced about as deeply as the mite’s Pol δ gene, *POLD1*, yet the 360 *POLE1* contigs typically reached only a small fraction of that depth (median *POLE1*-to-*POLD1* ratio, 0.0545). The strongest candidate, in the moss mite *Fuscozetes fuscipes*, approached the expected depth (ratio, 0.86) but looked foreign in other respects. It matched a fungus slightly better than any animal and lay among intronless open reading frames on a contig with elevated GC content. Moreover, the sample seems to contain a fungus, because 66 of 68 universal genes had a second, usually fungal, copy within twofold of this contig’s depth and within 0.06 of its GC fraction. Even the strongest candidate thus appears to come from another organism.",
+      "figures": [],
+      "limitations": "An endogenous *POLE1* could hide among contigs not traced to their source. The short-read search covered only the gene’s catalytic half, which yeast can lose, and not the noncatalytic half, which yeast requires.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Logan run contigs",
+            "source": "D3"
+          },
+          {
+            "name": "Raw read runs",
+            "source": "D4"
+          },
+          {
+            "name": "Named mite runs",
+            "source": "D6"
+          },
+          {
+            "name": "Raw DNA read runs",
+            "source": "D7"
+          }
+        ],
+        "inputs": "Logan v1.2 contigs came from 228 acariform DNA runs (156 informative, from 117 species by label). Runs examined individually included SRR22812167 (*Fuscozetes*), SRR33927369 (*Aculops*), SRR17308057 and SRR8453802 (*Atropacarus*), SRR13742053 (*Blomia*), and SRR22764661 and ERR15978952 (*Nothrus*). Raw DNA reads came from 34 acariform species with detectable *POLD1* and from 11 controls (non-acariform mites, ticks, spiders, a scorpion, and horseshoe crabs).",
+        "method": "Contigs from at most four runs per species were searched with the same custom program, queries, and criteria as the RNA-seq contigs. Sources were inferred from closest homolog (10-bit margin), recurrence, GC content at third codon positions, and depth relative to *POLD1* and *POLA1*. Raw reads were matched to 9-residue peptides from non-mite proteins. Each species needed 30 *POLD1* reads, and *POLE1* reads counted as endogenous if they reached a quarter of the rate expected from controls, unless they were at least 70% identical to a non-mite organism. This analysis, which classified 32 species, was blinded, although its thresholds were set when the results of other analyses were known. The tests that classified the other two species (*Nothrus palustris* and *Platynothrus peltifer*), the depth comparison, and the *Fuscozetes* attribution were exploratory.",
+        "outputs": "The *POLE1* contigs of each run were recorded with their depth and, for those examined, their likely source.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-labels",
+      "claim": "In TrEMBL protein annotations of 888 animal gene sets, only acariform mites lack endogenous POLE1 together with two of its partners.",
+      "text": "Acariform gene sets were compared with those of other animals, because annotation gaps can mimic the true gene losses that occur in arthropods [7]. Only one of the seven acariform sets, from a dust mite, had POLE1 entries, and these were attributed to other organisms. All seven also lacked annotations for Dcc1 and Ctf8, two subunits of a clamp loader that binds Pol ε (Fig. 4). By contrast, POLE1 and Dcc1 were annotated in all 15 sets from the mites’ closest relatives, the other chelicerates. Individual gaps did occur among the 881 non-acariform sets, 4.8% of which lacked a POLE1 entry. However, none of the 881 lacked POLE1, Dcc1, and Ctf8 together (95% upper bound, 0.4% of sets; Fig. 4). The comparison therefore provides weak evidence against routine annotation gaps as the explanation for the acariform pattern.",
+      "figures": [
+        {
+          "number": 4,
+          "file": "figures/ev-labels-chart.svg",
+          "alt": "POLE1, Dcc1 and Ctf8 are drawn solid for other animals and dashed for acariform mites, beside bars showing that 4.8% of 881 control gene sets lack a POLE1 entry and none lacks all three, whereas all 7 acariform sets lack endogenous entries for all three.",
+          "caption": "Animal gene sets in TrEMBL are compared for annotations of POLE1, the large subunit of DNA polymerase ε, and its partners Dcc1 and Ctf8. Shapes show usual patterns, although Ctf8 is often unannotated in controls (nonacariform animals). Bars show that 42 of 881 control sets (top) lack POLE1 and none lacks all three proteins. All 7 acariform mite sets (bottom) lack all three, excluding one set’s POLE1 entries attributed to other organisms. This contrast is weak evidence against routine annotation gaps, which produced the same pattern in 2 of 374 nonacariform sets in the Ensembl database."
+        }
+      ],
+      "limitations": "Missing annotations alone do not establish gene loss. In another database, annotation gaps produced the same pattern in 2 of 374 non-acariform gene sets, including one from a tick whose genome encodes POLE1 and Dcc1.",
+      "protocol": {
+        "data": [
+          {
+            "name": "UniProt TrEMBL gene sets",
+            "source": "D8"
+          }
+        ],
+        "inputs": "UniProt TrEMBL supplied 1,313 animal gene sets of at least 8,000 entries, of which 888 were informative (7 from acariform mites, 15 from other chelicerates and 866 from other animals). The two dust mite entries were A0A6P6YC66 and A0A6P6Y4D8 (*Dermatophagoides pteronyssinus*). Ensembl Metazoa supplied the 374 non-acariform gene sets of the separate check.",
+        "method": "A custom program scored the existing Pfam annotations of each gene set. A set was informative if six control replication proteins were all annotated (CDC45, Pol α, PCNA, MCM2, a GINS subunit and the primase large subunit). POLE1 was counted if either of two POLE1-specific domains (DUF1744 or POL2_thumb) was annotated, and Dcc1 and Ctf8 were counted by their family annotations.",
+        "outputs": "The presence of each annotation was recorded for each gene set, and the sets lacking annotations singly or jointly were counted by taxonomic group.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If acariform mites replicate their genomes without POLE1, the large subunit of DNA polymerase ε…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Has the leftover subunit POLE2 switched partners to tether polymerase δ to the replicative helicase?",
+        "rationale": "A subunit that outlasts its enzyme can reveal how evolution rewires essential machinery. Most acariform species retain POLE1’s partner POLE2, whose yeast counterpart helps polymerase ε, but not δ, work with the helicase [8] in vitro. A newly evolved contact might let POLE2 couple polymerase δ to DNA unwinding, much as the archaeon *Thermococcus kodakarensis* tethers its own polymerase [9] through a helicase-binding subunit. An answer could show whether mites reinvented a dedicated leading-strand polymerase or kept POLE2 only to start replication."
+      },
+      {
+        "label": "Q2",
+        "question": "Do these mites use polymerase δ to deliver old histones to both new DNA strands?",
+        "rationale": "Changing how DNA is copied may also change how cells pass on epigenetic memory. In budding yeast, two polymerase ε subunits help supply the leading strand [10] with old, marked histones, whereas a polymerase δ subunit supplies the lagging strand [11]. Without POLE1, the leading-strand route would lose its usual anchor, risking uneven sharing of old histones, which can disrupt this memory [12] in helicase-mutant mammalian embryonic stem cells. Lacking the usual leading-strand polymerase, these mites could reveal whether histone delivery follows the polymerase or the strand."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Acariform genome assemblies",
+      "description": "Public genome assemblies of 36 of the 38 acariform mite species searched in six frames (all except *Sarcoptes scabiei* and *Dermatophagoides farinae*)",
+      "accessions": [
+        {
+          "label": "GCA_003076615.3",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003076615.3/",
+          "note": null
+        },
+        {
+          "label": "GCA_905397405.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905397405.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_000239435.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000239435.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_003675995.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003675995.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_002135145.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002135145.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_029204025.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_029204025.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_021730765.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_021730765.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_028296485.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_028296485.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_014898815.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014898815.1/",
+          "note": null
+        },
+        {
+          "label": "GCF_050580445.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_050580445.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_022750525.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_022750525.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_019968535.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_019968535.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_905368565.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905368565.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_015350385.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_015350385.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_022876805.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_022876805.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_040055235.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040055235.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_000988845.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000988845.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_000988905.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000988905.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_003675905.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003675905.2/",
+          "note": null
+        },
+        {
+          "label": "GCA_051106175.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051106175.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_050580425.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_050580425.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_051106155.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051106155.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_023373905.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_023373905.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_023170135.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_023170135.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_051403075.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051403075.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_048013815.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048013815.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_003956705.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003956705.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_013372475.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_013372475.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_049115135.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_049115135.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_036759885.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036759885.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_028476895.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028476895.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_032467915.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_032467915.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_964342145.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964342145.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_025882695.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025882695.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_025170145.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025170145.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_034698365.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_034698365.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Control mite assemblies",
+      "description": "*Galendromus occidentalis* genome and a phytoseiid genome filed under *Lepidoglyphus destructor*",
+      "accessions": [
+        {
+          "label": "GCF_000255335.2",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000255335.2/",
+          "note": null
+        },
+        {
+          "label": "GCA_031001835.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_031001835.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "Logan run contigs",
+      "description": "Reference-free contigs of public SRA, ENA, and DDBJ RNA and DNA runs of mites and chelicerate controls",
+      "accessions": [],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Raw read runs",
+      "description": "RNA runs of *Tetranychus urticae*, *Dermatophagoides pteronyssinus*, and two parasitiform controls (20 million reads each)",
+      "accessions": [
+        {
+          "label": "SRR30944856",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30944856",
+          "note": null
+        },
+        {
+          "label": "SRR26668142",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26668142",
+          "note": null
+        },
+        {
+          "label": "SRR27980644",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR27980644",
+          "note": null
+        },
+        {
+          "label": "SRR32627771",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32627771",
+          "note": null
+        },
+        {
+          "label": "SRR29686341",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29686341",
+          "note": null
+        },
+        {
+          "label": "SRR28880402",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28880402",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "AlphaFold DB acariform models",
+      "description": "AlphaFold DB models of acariform proteins searched with Foldseek (129,866 models)",
+      "accessions": [],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Named mite runs",
+      "description": "Mite RNA and DNA runs containing other organisms’ *POLE1*, the *Blomia* tail, or open *Ctf8* hits, and comparison runs lacking them",
+      "accessions": [
+        {
+          "label": "PRJNA702011",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA702011",
+          "note": null
+        },
+        {
+          "label": "SRR13742053",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13742053",
+          "note": null
+        },
+        {
+          "label": "SRR26067960",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26067960",
+          "note": null
+        },
+        {
+          "label": "SRR11560400",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR11560400",
+          "note": null
+        },
+        {
+          "label": "SRR26067961",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26067961",
+          "note": null
+        },
+        {
+          "label": "SRR22812167",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22812167",
+          "note": null
+        },
+        {
+          "label": "SRR33927369",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR33927369",
+          "note": null
+        },
+        {
+          "label": "SRR21762743",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21762743",
+          "note": null
+        },
+        {
+          "label": "SRR17308057",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR17308057",
+          "note": null
+        },
+        {
+          "label": "SRR8453802",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8453802",
+          "note": null
+        },
+        {
+          "label": "SRR15533141",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15533141",
+          "note": null
+        },
+        {
+          "label": "SRR26331722",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR26331722",
+          "note": null
+        },
+        {
+          "label": "SRR18036331",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR18036331",
+          "note": null
+        },
+        {
+          "label": "SRR32966884",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32966884",
+          "note": null
+        },
+        {
+          "label": "SRR21659844",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21659844",
+          "note": null
+        },
+        {
+          "label": "SRR22764661",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22764661",
+          "note": null
+        },
+        {
+          "label": "ERR15978952",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15978952",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D7",
+      "name": "Raw DNA read runs",
+      "description": "DNA runs filed under 35 acariform species (34 informative; SRR2175485, filed under *Halotydeus destructor* but from a *Bacillus* genome project, had no *POLD1* reads and was not counted) and 11 controls whose raw reads were counted, with the second samples of *Platynothrus peltifer* and *Nothrus palustris*",
+      "accessions": [
+        {
+          "label": "SRR30666556",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30666556",
+          "note": null
+        },
+        {
+          "label": "SRR23341998",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23341998",
+          "note": null
+        },
+        {
+          "label": "SRR23622211",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23622211",
+          "note": null
+        },
+        {
+          "label": "SRR9323028",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR9323028",
+          "note": null
+        },
+        {
+          "label": "SRR31118780",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR31118780",
+          "note": null
+        },
+        {
+          "label": "SRR10854645",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR10854645",
+          "note": null
+        },
+        {
+          "label": "SRR5313423",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5313423",
+          "note": null
+        },
+        {
+          "label": "SRR5311039",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5311039",
+          "note": null
+        },
+        {
+          "label": "SRR2175485",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR2175485",
+          "note": null
+        },
+        {
+          "label": "SRR7825318",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7825318",
+          "note": null
+        },
+        {
+          "label": "SRR15410508",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15410508",
+          "note": null
+        },
+        {
+          "label": "SRR12261230",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR12261230",
+          "note": null
+        },
+        {
+          "label": "SRR35262161",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35262161",
+          "note": null
+        },
+        {
+          "label": "SRR30894732",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30894732",
+          "note": null
+        },
+        {
+          "label": "SRR30894669",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30894669",
+          "note": null
+        },
+        {
+          "label": "SRR30894750",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR30894750",
+          "note": null
+        },
+        {
+          "label": "SRR35262127",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35262127",
+          "note": null
+        },
+        {
+          "label": "SRR13236589",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13236589",
+          "note": null
+        },
+        {
+          "label": "SRR23097372",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR23097372",
+          "note": null
+        },
+        {
+          "label": "SRR22764700",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22764700",
+          "note": null
+        },
+        {
+          "label": "SRR7617918",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7617918",
+          "note": null
+        },
+        {
+          "label": "SRR5000706",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5000706",
+          "note": null
+        },
+        {
+          "label": "SRR13742053",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13742053",
+          "note": null
+        },
+        {
+          "label": "SRR28415498",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR28415498",
+          "note": null
+        },
+        {
+          "label": "SRR33763638",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR33763638",
+          "note": null
+        },
+        {
+          "label": "SRR11566245",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR11566245",
+          "note": null
+        },
+        {
+          "label": "SRR22764636",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22764636",
+          "note": null
+        },
+        {
+          "label": "SRR22764661",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22764661",
+          "note": null
+        },
+        {
+          "label": "SRR22812177",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22812177",
+          "note": null
+        },
+        {
+          "label": "SRR32215492",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32215492",
+          "note": null
+        },
+        {
+          "label": "SRR32215493",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR32215493",
+          "note": null
+        },
+        {
+          "label": "SRR8453797",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR8453797",
+          "note": null
+        },
+        {
+          "label": "SRR21208378",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR21208378",
+          "note": null
+        },
+        {
+          "label": "SRR22764701",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22764701",
+          "note": null
+        },
+        {
+          "label": "SRR13837415",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR13837415",
+          "note": null
+        },
+        {
+          "label": "ERR14150121",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR14150121",
+          "note": null
+        },
+        {
+          "label": "DRR209118",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR209118",
+          "note": null
+        },
+        {
+          "label": "DRR292370",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR292370",
+          "note": null
+        },
+        {
+          "label": "DRR209102",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR209102",
+          "note": null
+        },
+        {
+          "label": "SRR24400925",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR24400925",
+          "note": null
+        },
+        {
+          "label": "SRR29674251",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR29674251",
+          "note": null
+        },
+        {
+          "label": "SRR19894970",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19894970",
+          "note": null
+        },
+        {
+          "label": "SRR19894967",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR19894967",
+          "note": null
+        },
+        {
+          "label": "SRR34134218",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34134218",
+          "note": null
+        },
+        {
+          "label": "SRR1177033",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1177033",
+          "note": null
+        },
+        {
+          "label": "SRR1177038",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1177038",
+          "note": null
+        },
+        {
+          "label": "SRR891580",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR891580",
+          "note": null
+        },
+        {
+          "label": "DRR054563",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR054563",
+          "note": null
+        },
+        {
+          "label": "SRR15403652",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR15403652",
+          "note": null
+        },
+        {
+          "label": "SRR786943",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR786943",
+          "note": null
+        },
+        {
+          "label": "SRR1209305",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1209305",
+          "note": null
+        },
+        {
+          "label": "SRR7239290",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7239290",
+          "note": null
+        },
+        {
+          "label": "SRR25621808",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25621808",
+          "note": null
+        },
+        {
+          "label": "ERR15978952",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR15978952",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D8",
+      "name": "UniProt TrEMBL gene sets",
+      "description": "Animal gene sets with Pfam annotations, including two foreign *D. pteronyssinus* POLE1 entries since removed from UniProt",
+      "accessions": [
+        {
+          "label": "A0A6P6YC66",
+          "url": "https://www.uniprot.org/uniprotkb/A0A6P6YC66",
+          "note": null
+        },
+        {
+          "label": "A0A6P6Y4D8",
+          "url": "https://www.uniprot.org/uniprotkb/A0A6P6Y4D8",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Kazlauskas et al. 2020, Nucleic Acids Research. “Diversity and evolution of B-family DNA polymerases.” All *Entamoeba* and some microsporidia lacked PolEpsilon entirely or its inactive C-terminal half, and their PolAlpha C-terminal domains resembled PolEpsilon’s.",
+      "authors": "Kazlauskas et al.",
+      "year": 2020,
+      "venue": "Nucleic Acids Research",
+      "title": "Diversity and evolution of B-family DNA polymerases.",
+      "finding": "All *Entamoeba* and some microsporidia lacked PolEpsilon entirely or its inactive C-terminal half, and their PolAlpha C-terminal domains resembled PolEpsilon’s.",
+      "doi": "10.1093/nar/gkaa760",
+      "url": "https://doi.org/10.1093/nar/gkaa760"
+    },
+    {
+      "number": 2,
+      "citation": "Yeeles et al. 2017, Molecular Cell. “How the Eukaryotic Replisome Achieves Rapid and Efficient DNA Replication.” In reconstituted yeast replisomes, Pol ε was required for CMG activation, and Pol δ-catalyzed leading-strand synthesis with Pol ε lacking its catalytic domain was over threefold slower.",
+      "authors": "Yeeles et al.",
+      "year": 2017,
+      "venue": "Molecular Cell",
+      "title": "How the Eukaryotic Replisome Achieves Rapid and Efficient DNA Replication.",
+      "finding": "In reconstituted yeast replisomes, Pol ε was required for CMG activation, and Pol δ-catalyzed leading-strand synthesis with Pol ε lacking its catalytic domain was over threefold slower.",
+      "doi": "10.1016/j.molcel.2016.11.017",
+      "url": "https://doi.org/10.1016/j.molcel.2016.11.017"
+    },
+    {
+      "number": 3,
+      "citation": "Greenhalgh et al. 2020, eLife. “Genome streamlining in a minute herbivore that manipulates its host plant.” Of 390 orthogroups containing *Drosophila* essential genes, 48 lacked members across Acariformes, including *Aculops lycopersici* and *Tetranychus urticae*, and 21 were absent only in *A. lycopersici*.",
+      "authors": "Greenhalgh et al.",
+      "year": 2020,
+      "venue": "eLife",
+      "title": "Genome streamlining in a minute herbivore that manipulates its host plant.",
+      "finding": "Of 390 orthogroups containing *Drosophila* essential genes, 48 lacked members across Acariformes, including *Aculops lycopersici* and *Tetranychus urticae*, and 21 were absent only in *A. lycopersici*.",
+      "doi": "10.7554/elife.56689",
+      "url": "https://doi.org/10.7554/elife.56689"
+    },
+    {
+      "number": 4,
+      "citation": "Collins et al. 2023, Communications Biology. “The MetaInvert soil invertebrate genome resource provides insights into below-ground biodiversity and evolution.” Across 54 oribatid mite drafts, 97 core metazoan genes went undetected, suggesting early losses; drafts retained only target-phylum and unassigned contigs.",
+      "authors": "Collins et al.",
+      "year": 2023,
+      "venue": "Communications Biology",
+      "title": "The MetaInvert soil invertebrate genome resource provides insights into below-ground biodiversity and evolution.",
+      "finding": "Across 54 oribatid mite drafts, 97 core metazoan genes went undetected, suggesting early losses; drafts retained only target-phylum and unassigned contigs.",
+      "doi": "10.1038/s42003-023-05621-4",
+      "url": "https://doi.org/10.1038/s42003-023-05621-4"
+    },
+    {
+      "number": 5,
+      "citation": "Dallaire et al. 2025, bioRxiv. “Reductive evolution of the DNA replication machinery in endosymbiotic fungi.” Glomeraceae arbuscular mycorrhizal fungi lost leading-strand replisome polymerase complexes, catalytic and noncatalytic subunits together, for about 360 My, with *Rhizophagus irregularis* cycling only in symbiosis.",
+      "authors": "Dallaire et al.",
+      "year": 2025,
+      "venue": "bioRxiv",
+      "title": "Reductive evolution of the DNA replication machinery in endosymbiotic fungi.",
+      "finding": "Glomeraceae arbuscular mycorrhizal fungi lost leading-strand replisome polymerase complexes, catalytic and noncatalytic subunits together, for about 360 My, with *Rhizophagus irregularis* cycling only in symbiosis.",
+      "doi": "10.1101/2025.09.02.673565",
+      "url": "https://doi.org/10.1101/2025.09.02.673565"
+    },
+    {
+      "number": 6,
+      "citation": "Grbić et al. 2011, Nature. “The genome of *Tetranychus urticae* reveals herbivorous pest adaptations.” Presented the completely sequenced and annotated 90-Mb *Tetranychus urticae* genome, the first complete chelicerate genome, revealing detoxification and polyphagy-associated gene families.",
+      "authors": "Grbić et al.",
+      "year": 2011,
+      "venue": "Nature",
+      "title": "The genome of *Tetranychus urticae* reveals herbivorous pest adaptations.",
+      "finding": "Presented the completely sequenced and annotated 90-Mb *Tetranychus urticae* genome, the first complete chelicerate genome, revealing detoxification and polyphagy-associated gene families.",
+      "doi": "10.1038/nature10640",
+      "url": "https://doi.org/10.1038/nature10640"
+    },
+    {
+      "number": 7,
+      "citation": "Thomas et al. 2020, Genome Biology. “Gene content evolution in the arthropods.” Across 76 arthropod genomes and 38,195 orthogroups, gene family gains and losses occurred at fairly stable rates, with emergent families at insect and lepidopteran origins.",
+      "authors": "Thomas et al.",
+      "year": 2020,
+      "venue": "Genome Biology",
+      "title": "Gene content evolution in the arthropods.",
+      "finding": "Across 76 arthropod genomes and 38,195 orthogroups, gene family gains and losses occurred at fairly stable rates, with emergent families at insect and lepidopteran origins.",
+      "doi": "10.1186/s13059-019-1925-7",
+      "url": "https://doi.org/10.1186/s13059-019-1925-7"
+    },
+    {
+      "number": 8,
+      "citation": "Langston et al. 2014, Proceedings of the National Academy of Sciences. “CMG helicase and DNA polymerase ε form a functional 15-subunit holoenzyme for eukaryotic leading-strand DNA replication.” With purified yeast proteins, the POLE2 counterpart Dpb2, which binds the helicase, allowed stable helicase-dependent synthesis by polymerase ε but gave polymerase δ no such help.",
+      "authors": "Langston et al.",
+      "year": 2014,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "CMG helicase and DNA polymerase ε form a functional 15-subunit holoenzyme for eukaryotic leading-strand DNA replication.",
+      "finding": "With purified yeast proteins, the POLE2 counterpart Dpb2, which binds the helicase, allowed stable helicase-dependent synthesis by polymerase ε but gave polymerase δ no such help.",
+      "doi": "10.1073/pnas.1418334111",
+      "url": "https://doi.org/10.1073/pnas.1418334111"
+    },
+    {
+      "number": 9,
+      "citation": "Oki et al. 2021, Nucleic Acids Research. “Family D DNA polymerase interacts with GINS to promote CMG-helicase in the archaeal replisome.” In *Thermococcus kodakarensis*, two copies of polymerase D attached to the helicase component GINS through their DP1 subunits, a type of link reported as conserved in eukaryotes.",
+      "authors": "Oki et al.",
+      "year": 2021,
+      "venue": "Nucleic Acids Research",
+      "title": "Family D DNA polymerase interacts with GINS to promote CMG-helicase in the archaeal replisome.",
+      "finding": "In *Thermococcus kodakarensis*, two copies of polymerase D attached to the helicase component GINS through their DP1 subunits, a type of link reported as conserved in eukaryotes.",
+      "doi": "10.1093/nar/gkab799",
+      "url": "https://doi.org/10.1093/nar/gkab799"
+    },
+    {
+      "number": 10,
+      "citation": "Karri et al. 2024, Nucleic Acids Research. “Defective transfer of parental histone decreases frequency of homologous recombination by increasing free histone pools in budding yeast.” In budding yeast, parental histone transfer to the leading strand involved the polymerase ε subunits Dpb3 and Dpb4 and appeared independent of transfer to the lagging strand.",
+      "authors": "Karri et al.",
+      "year": 2024,
+      "venue": "Nucleic Acids Research",
+      "title": "Defective transfer of parental histone decreases frequency of homologous recombination by increasing free histone pools in budding yeast.",
+      "finding": "In budding yeast, parental histone transfer to the leading strand involved the polymerase ε subunits Dpb3 and Dpb4 and appeared independent of transfer to the lagging strand.",
+      "doi": "10.1093/nar/gkae205",
+      "url": "https://doi.org/10.1093/nar/gkae205"
+    },
+    {
+      "number": 11,
+      "citation": "Tian et al. 2024, Proceedings of the National Academy of Sciences. “DNA polymerase delta governs parental histone transfer to DNA replication lagging strand.” The polymerase δ subunit Pol32 bound histones and mediated their transfer to the lagging strand, and its deletion sent parental histones predominantly to the leading strand.",
+      "authors": "Tian et al.",
+      "year": 2024,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "DNA polymerase delta governs parental histone transfer to DNA replication lagging strand.",
+      "finding": "The polymerase δ subunit Pol32 bound histones and mediated their transfer to the lagging strand, and its deletion sent parental histones predominantly to the leading strand.",
+      "doi": "10.1073/pnas.2400610121",
+      "url": "https://doi.org/10.1073/pnas.2400610121"
+    },
+    {
+      "number": 12,
+      "citation": "Wenger et al. 2023, Nature Genetics. “Symmetric inheritance of parental histones governs epigenome maintenance and embryonic stem cell identity.” In mammalian embryonic stem cells with mutant MCM2, asymmetric segregation of parental histones compromised the inheritance of histone modifications, and developmental competence was diminished.",
+      "authors": "Wenger et al.",
+      "year": 2023,
+      "venue": "Nature Genetics",
+      "title": "Symmetric inheritance of parental histones governs epigenome maintenance and embryonic stem cell identity.",
+      "finding": "In mammalian embryonic stem cells with mutant MCM2, asymmetric segregation of parental histones compromised the inheritance of histone modifications, and developmental competence was diminished.",
+      "doi": "10.1038/s41588-023-01476-x",
+      "url": "https://doi.org/10.1038/s41588-023-01476-x"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": null
+}

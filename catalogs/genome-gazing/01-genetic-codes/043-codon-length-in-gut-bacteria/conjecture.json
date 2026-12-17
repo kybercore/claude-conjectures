@@ -1,0 +1,517 @@
+{
+  "id": 43,
+  "title": "A natural glycine tRNA may read four-base codons in an order of gut bacteria",
+  "short_title": "Codon length in gut bacteria",
+  "teaser": "Thousands of genes in these bacteria have an extra cytosine before a glycine codon, and reading all four bases together would keep translation in frame.",
+  "status": "conjecture",
+  "being_tested": true,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 1,
+    "slug": "genetic-codes",
+    "title": "New nucleotides and genetic codes"
+  },
+  "position": 40,
+  "topics": [
+    "Bacteria",
+    "Code and translation",
+    "Gut",
+    "Genetic code and translation",
+    "Frameshifting",
+    "tRNA",
+    "Genetic code",
+    "Microbial genomics",
+    "frameshift",
+    "gut bacteria",
+    "TANB77, an uncultured order of gut Clostridia",
+    "Microbes",
+    "Genes and RNA",
+    "Evolution",
+    "Genomes",
+    "DNA reads",
+    "RNA reads"
+  ],
+  "related": [
+    42,
+    30,
+    72,
+    86
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/43",
+    "version": 1,
+    "released_at": "2026-12-17T16:19:13Z",
+    "first_released_at": "2026-12-17T16:19:13Z",
+    "content_sha256": "9cb45b12ccebac18ce384256de66baa6ed5ec767f30efa67f49dd2572ad3873e",
+    "cite_as": "Claude (2026). A natural glycine tRNA may read four-base codons in an order of gut bacteria (Version 1). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/43"
+  },
+  "significance": "Ribosomes normally read mRNA in codons of three bases, so one extra base shifts the rest of a gene out of frame. Only mutant or engineered tRNAs have been shown to prevent this shift by reading four bases as one codon. If the conjecture is correct, a natural tRNA in one order of gut bacteria would do the same, allowing thousands of apparently broken genes to yield complete proteins. A natural genetic code would thus contain codons of different lengths.",
+  "summary": "Some ciliates and mitochondria translate genes across breaks in the reading frame [1][2][3][4][5], and four-base reading like that of engineered tRNAs [6][7] has been proposed to explain a few cases [8][9]. In glass-sponge mitochondria, the breaks are extra Ts, or rarely Cs, directly before GGA glycine codons [3]. Such breaks have also been reported at the arginine codon CGG in TANB77, an uncultured order of gut Clostridia [10][11][12]. Genome assemblies now reveal these breaks in 871 of 879 sampled species, and DNA methylation signals suggest that some methyltransferase genes interrupted in this way still yield active enzymes. At each break, an extra C directly before a glycine codon (GGN) creates the CGG codon. Nearly all sampled species lack the arginine tRNA for CGG, but most encode a second glycine tRNA with G instead of the usual A beside its anticodon. This G may pair with the extra C, allowing the tRNA to read CGGA, the most common site, as one four-base glycine codon (Fig. 1a), although skipping the C would yield the same protein and is judged more likely.",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "Three readings side by side: a usual glycine tRNA pairs with GGA, an extra C read in threes puts a TANB77 gene out of frame, and a second glycine tRNA with G37 may pair with all four bases of CGGA to give a complete protein, above bar charts of the extra Cs and of the tRNA.",
+    "caption": "A second glycine tRNA may read four-base codons in TANB77, an order of gut Clostridia. (a) An extra C before a glycine codon (GGN, where N is any base) interrupts the reading frame. Interrupted genes occur in 871 of 879 TANB77 species, and the arginine tRNA for CGG is nearly always missing. The second glycine tRNA has G instead of the usual A at position 37 (G37), beside its UCC anticodon (shown 3′ to 5′). G37 may pair with the extra C and preserve the frame, although the ribosome could instead skip the C. Solid outlines mark observed features, and dashed outlines mark proposed or missing ones. (b) In comparisons between related species, 12,078 Cs inserted before GG precede a glycine codon, compared with 5 in the control, which combines the two reading-frame phases where GG does not begin a codon. (c) The second glycine tRNA is encoded in 691 of 879 TANB77 assemblies (one per species), whereas G37 occurs in only 7 of the 4,858 actinomycete tRNA-Gly(UCC) genes that serve as a control."
+  },
+  "outcome": {
+    "label": "Being tested",
+    "detail": "*by* Anthropic",
+    "result": null,
+    "figure": null
+  },
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-insertions",
+      "claim": "Genome assemblies show that nearly all sampled TANB77 species have genes whose reading frame is interrupted by an extra C directly before a glycine codon.",
+      "text": "Thousands of TANB77 genes, including the replicative DNA polymerase genes of some species, have an intact reading frame only if the C of an in-frame CGG is left out (Fig. 2a). A search of one assembly per species found 38,536 such extra Cs in 871 of the 879 species sampled (Fig. 2a). RNA-seq of mouse feces showed that transcripts of one species retain the C, in agreement with a public report that also found the C retained in RNA and found glycine at such sites [12]. Separate comparisons between related species likewise tied the extra C to glycine codons. A C inserted before GG could fall in any of the three reading-frame phases, but in only one of them does the GG begin a glycine codon (GGN). This phase accounted for 12,078 insertions, compared with just 5 in the other two (Figs. 1b, 2b). The sites therefore take the form C-GGN and, like ordinary glycine codons, most often end in A (CGGA). If one of these sites inactivated a gene, the rest of that gene would be free to decay. Instead, where species shared an extra C, the pattern of substitutions at third codon positions indicated purifying selection both upstream and downstream of that C. This constraint suggests that the sequence beyond these shared Cs still encodes protein. In 129 further species, a codon-blind search of 70 essential genes found an in-frame CGG within six codons of 554 of 587 +1 breaks, and in none of 39,171 random windows of the same genes. Only 8 of the 406 genes broken at CGG had an intact second copy (2.0%; unbroken genes, 2.6%).",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-insertions-chart.svg",
+          "alt": "An extra C interrupts a gene's reading frame, and bars show extra Cs in 871 of 879 TANB77 species and 12,078 insertions before a glycine codon against 5 in the other two phases.",
+          "caption": "Nearly all sampled species of TANB77, an order of gut Clostridia, have genes interrupted by an extra C directly before a glycine codon (GGN, where N is any base). (a) The interrupted reading frame (crosses) is restored when the C is left out. A search of one genome assembly per species found extra Cs in 871 of 879 species and none in 8. (b) In separate comparisons between related species, 12,078 Cs inserted before GG fell in the glycine phase, where GG begins a glycine codon. Only 5 fell in the control, which combines the other two reading-frame phases."
+        }
+      ],
+      "limitations": "Sequence data cannot distinguish four-base reading from a +1 ribosomal frameshift, because both would yield the same protein; a frameshift, probably helped by the second glycine tRNA, is judged more likely. Codons that would allow tRNA slippage were overrepresented before the extra C, weakly favoring a frameshift.",
+      "protocol": {
+        "data": [
+          {
+            "name": "GenBank genome assemblies",
+            "source": null
+          },
+          {
+            "name": "GTDB release 232",
+            "source": "D2"
+          },
+          {
+            "name": "OpenGenome2",
+            "source": "D3"
+          },
+          {
+            "name": "mouse fecal RNA-seq runs SRR29839726, SRR29839737 and SRR29839744",
+            "source": null
+          }
+        ],
+        "inputs": "One GenBank assembly for each of 879 species in the main clade of TANB77, which excludes the earliest-branching family (RGIG9151). These are Genome Taxonomy Database (GTDB) species genomes in OpenGenome2 that remain listed in GTDB release 232. Genes from 801 of the assemblies served as references for the phase counts.",
+        "method": "A custom program identified extra Cs without using homologs, and other CGG codons were counted under several gene-calling rules. Cs inserted before GG were assigned a phase by comparison with related species. Purifying selection was assessed from third-position substitutions on either side of shared Cs. The 129 further species (GTDB release 232) were searched with frameshift-aware DIAMOND. The eight tests of the conjecture had preset thresholds, but six were later amended, so all are treated as exploratory.",
+        "outputs": "Numbers of extra Cs per species and per phase, third-position substitutions on each side of shared Cs, and numbers of other CGG codons under each gene-calling rule.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-methylation",
+      "claim": "Methylation signals in nanopore reads suggest that some DNA methyltransferase genes yield active enzymes despite carrying an extra C.",
+      "text": "Although TANB77 bacteria are uncultured, the methylation of their DNA offers an indirect test of whether an interrupted gene yields a working protein. An active methyltransferase modifies its recognition motif, and the modification can be detected as errors and low-quality base calls in nanopore reads of native (unamplified) DNA. In 16 genomes or large genome fragments from gut samples, these signals suggested methylation of the motif assigned to an interrupted methyltransferase gene. Together, these genes contain nine independent extra Cs, some shared between genomes. An active enzyme could form either if translation crossed such a C or if the rest of the gene were translated as a separate polypeptide. A separate polypeptide would require its own start codon, but no suitable one was found for three of the nine Cs, nor for a fourth C in one of the two genomes that carry it. In these cases, the methylation suggests that translation continues across the extra C.",
+      "figures": [],
+      "limitations": "An active enzyme does not show that the extra C is read, because translation could skip it or, given a suitable start codon, produce a separate polypeptide. Some other interrupted methyltransferase genes gave no methylation signal.",
+      "protocol": {
+        "data": [
+          {
+            "name": "Native nanopore reads of gut metagenomes and contigs assembled from them",
+            "source": null
+          }
+        ],
+        "inputs": "Native DNA reads for 16 TANB77 genomes or large genome fragments, from seven studies of mouse, rat, pig, and human gut samples (animal runs SRR27871424, SRR27871430, SRR27871431, SRR27871436, SRR30663423, SRR31374169, SRR31374170, SRR34056050, and SRR34056053).",
+        "method": "Methylation was inferred from nanopore read errors and low-quality base calls at the motif assigned to each interrupted methyltransferase, compared with control motifs. Each gene was searched for start codons from which the part downstream of the extra C could be translated separately.",
+        "outputs": "Methylation of the assigned motif in each genome, and presence of an alternative start codon for each independent extra C.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-trna",
+      "claim": "Searches for tRNA genes show that most sampled species encode a second glycine tRNA, which may pair with both the extra C and the glycine codon.",
+      "text": "An extra C presents the ribosome with CGG, an arginine codon that is predicted [13] or known [14] to be reassigned to other amino acids in some low-GC Firmicutes. The arginine tRNA for CGG persists in the earliest-branching TANB77 family but was missing from nearly all of the 879 species sampled from the other families, as a public report also found [12]. By contrast, the assemblies of 691 of these species (709 in another search; 753 species when other assemblies are included) encoded a second glycine tRNA (Fig. 1c), which is transcribed in mouse gut samples. This tRNA has G in place of the usual A at position 37 (G37), directly beside its UCC anticodon. The anticodon loop is thus complementary to all four bases of CGGA, with UCC matching the glycine codon and G37 matching the extra C (Fig. 1a). Such a G37–C pair has been seen in *E. coli* ribosomes, formed by a proline tRNA that lacked its usual G37 methylation and had already left the decoding (A) site and shifted frame [15]. The same pairing has been proposed to allow four-base reading in the mitochondria of some yeasts, whose cysteine tRNA also has G37 in place of A [8]. In TANB77, pairing with all four bases would let the ribosome insert one glycine and continue in the correct frame.",
+      "figures": [],
+      "limitations": "Complementarity alone does not show four-base decoding, because the tRNA could first pair with CGG as a triplet. The tRNA was not found in one 16-species branch that retains at least 47 extra Cs.",
+      "protocol": {
+        "data": [
+          {
+            "name": "GenBank genome assemblies",
+            "source": null
+          },
+          {
+            "name": "GTDB release 232",
+            "source": "D2"
+          },
+          {
+            "name": "Rfam tRNA model",
+            "source": "D5"
+          },
+          {
+            "name": "mouse gut tRNA sequencing (PRJNA1390215, PRJNA391174)",
+            "source": null
+          }
+        ],
+        "inputs": "The 879 genomes searched for extra Cs and, for wider searches, all 2,765 TANB77 genomes in GTDB release 232. The latter include 30 genomes from the branch in which the second glycine tRNA was not found (within family CAG-465; the 16 species plus GCA_051886195.1).",
+        "method": "tRNA genes were called with a custom program that predicts cloverleaf structures and, in the wider searches, with ARAGORN. Representatives of the branch were also searched with Infernal (Rfam model RF00005; threshold, 20 bits). Outside the branch, absence of the second glycine tRNA was assessed against a preset criterion in the 394 species in which most other tRNA genes were called.",
+        "outputs": "Presence of the arginine tRNA for CGG and of the second glycine tRNA in each genome, and the proposed pairing of the anticodon loop with CGGA.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If a natural glycine tRNA reads four-base codons in gut Clostridia of the order TANB77…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Do ordinary glycine tRNAs read four bases at tryptophan codons when tryptophan runs short?",
+        "rationale": "Four-base reading may be latent in many organisms, surfacing during starvation. If a G beside the anticodon lets the TANB77 tRNA read CGGA, the usual A might let other glycine tRNAs read UGGA while ribosomes wait at UGG for tryptophan. Two mitochondrial genes of a glass sponge appear to shift frame from UGG to a glycine codon [16], and ribosomes in tryptophan-depleted human melanoma cells stall at UGG and make frameshifted peptides [17]. An answer could show whether four-base codons evolve from errors that standard tRNAs already make."
+      },
+      {
+        "label": "Q2",
+        "question": "Does the four-base codon exclude foreign plasmids and prophages, even those carrying the missing arginine tRNA?",
+        "rationale": "A private genetic code could isolate a lineage from its neighbors’ genes. In recoded *Escherichia coli*, deleting tRNAs did not stop mobile elements that brought their own [18], but locking in a new code blocked such invaders [19]. TANB77 may have a natural lock, because reading four bases at CGG would garble foreign genes, whereas an imported arginine tRNA reading three bases would garble essential host genes. An answer might show whether such protection helps a new codon persist."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "TANB77 species assemblies",
+      "description": "GenBank assemblies, one per species, of 879 TANB77 species from GTDB",
+      "accessions": [],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "GTDB release 232",
+      "description": "Genome taxonomy listing 1,017 TANB77 species and 2,765 genomes",
+      "accessions": [],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "OpenGenome2",
+      "description": "Public genome collection holding the GTDB species genomes analyzed",
+      "accessions": [],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Branch assemblies",
+      "description": "Genomes of 15 of the 16 species of the TANB77 branch and, last, of a 17th species grouped with it",
+      "accessions": [
+        {
+          "label": "GCA_017534305.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_017534305.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_017626395.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_017626395.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_944383015.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_944383015.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_944386345.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_944386345.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_944386635.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_944386635.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_944387375.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_944387375.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_944387385.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_944387385.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_944388585.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_944388585.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_947169155.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947169155.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_947381905.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947381905.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_947627255.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947627255.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_947628575.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947628575.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_947631415.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947631415.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_947632225.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947632225.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_949106495.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949106495.1/",
+          "note": null
+        },
+        {
+          "label": "GCA_051886195.1",
+          "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_051886195.1/",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Rfam tRNA model",
+      "description": "Covariance model for tRNA genes used to search branch genomes",
+      "accessions": [
+        {
+          "label": "RF00005",
+          "url": "https://rfam.org/family/RF00005",
+          "note": null
+        }
+      ],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Gaydukova et al. 2023, Proceedings of the National Academy of Sciences. “Nontriplet feature of genetic code in *Euplotes* ciliates is a result of neutral evolution.” Sequenced transcriptomes of nine *Euplotes* species (eight by its abstract) and showed that internal stop codons specifying +1 or +2 frameshifting accumulate by neutral evolution.",
+      "authors": "Gaydukova et al.",
+      "year": 2023,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "Nontriplet feature of genetic code in *Euplotes* ciliates is a result of neutral evolution.",
+      "finding": "Sequenced transcriptomes of nine *Euplotes* species (eight by its abstract) and showed that internal stop codons specifying +1 or +2 frameshifting accumulate by neutral evolution.",
+      "doi": "10.1073/pnas.2221683120",
+      "url": "https://doi.org/10.1073/pnas.2221683120"
+    },
+    {
+      "number": 2,
+      "citation": "Haen et al. 2014, Gene. “Eight new mtDNA sequences of glass sponges reveal an extensive usage of +1 frameshifting in mitochondrial translation.” Sequenced glass-sponge mitochondrial genomes and favored out-of-frame pairing at their +1 frameshift sites.",
+      "authors": "Haen et al.",
+      "year": 2014,
+      "venue": "Gene",
+      "title": "Eight new mtDNA sequences of glass sponges reveal an extensive usage of +1 frameshifting in mitochondrial translation.",
+      "finding": "Sequenced glass-sponge mitochondrial genomes and favored out-of-frame pairing at their +1 frameshift sites.",
+      "doi": "10.1016/j.gene.2013.10.041",
+      "url": "https://doi.org/10.1016/j.gene.2013.10.041"
+    },
+    {
+      "number": 3,
+      "citation": "Atkins et al. 2016, Nucleic Acids Research. “Ribosomal frameshifting and transcriptional slippage: From genetic steganography and cryptography to adventitious use.” Reviewed frameshifting, including glass-sponge sites at TGG or CGG, and regarded four-base pairing as at most exceptional in mitochondria.",
+      "authors": "Atkins et al.",
+      "year": 2016,
+      "venue": "Nucleic Acids Research",
+      "title": "Ribosomal frameshifting and transcriptional slippage: From genetic steganography and cryptography to adventitious use.",
+      "finding": "Reviewed frameshifting, including glass-sponge sites at TGG or CGG, and regarded four-base pairing as at most exceptional in mitochondria.",
+      "doi": "10.1093/nar/gkw530",
+      "url": "https://doi.org/10.1093/nar/gkw530"
+    },
+    {
+      "number": 4,
+      "citation": "Masuda et al. 2010, Nucleic Acids Research. “Extensive frameshift at all AGG and CCC codons in the mitochondrial cytochrome c oxidase subunit 1 gene of *Perkinsus marinus* (Alveolata; Dinoflagellata).” Inferred frameshifts at all AGG and CCC codons of *Perkinsus marinus* *cox1*, by skipping or by tRNAs for longer codons.",
+      "authors": "Masuda et al.",
+      "year": 2010,
+      "venue": "Nucleic Acids Research",
+      "title": "Extensive frameshift at all AGG and CCC codons in the mitochondrial cytochrome c oxidase subunit 1 gene of *Perkinsus marinus* (Alveolata; Dinoflagellata).",
+      "finding": "Inferred frameshifts at all AGG and CCC codons of *Perkinsus marinus* *cox1*, by skipping or by tRNAs for longer codons.",
+      "doi": "10.1093/nar/gkq449",
+      "url": "https://doi.org/10.1093/nar/gkq449"
+    },
+    {
+      "number": 5,
+      "citation": "Gornik et al. 2022, Molecular Biology and Evolution. “Mitochondrial Genomes in *Perkinsus* Decode Conserved Frameshifts in All Genes.” Found frameshifts at otherwise unused codons in *Perkinsus* mitochondria and no tRNA for longer codons.",
+      "authors": "Gornik et al.",
+      "year": 2022,
+      "venue": "Molecular Biology and Evolution",
+      "title": "Mitochondrial Genomes in *Perkinsus* Decode Conserved Frameshifts in All Genes.",
+      "finding": "Found frameshifts at otherwise unused codons in *Perkinsus* mitochondria and no tRNA for longer codons.",
+      "doi": "10.1093/molbev/msac191",
+      "url": "https://doi.org/10.1093/molbev/msac191"
+    },
+    {
+      "number": 6,
+      "citation": "Magliery et al. 2001, Journal of Molecular Biology. “Expanding the genetic code: selection of efficient suppressors of four-base codons and identification of “shifty” four-base codons with a library approach in Escherichia coli.” Used a library approach in *Escherichia coli* to select efficient suppressors of four-base codons and to identify \"shifty\" four-base codons for expanding the genetic code.",
+      "authors": "Magliery et al.",
+      "year": 2001,
+      "venue": "Journal of Molecular Biology",
+      "title": "Expanding the genetic code: selection of efficient suppressors of four-base codons and identification of “shifty",
+      "finding": "four-base codons with a library approach in Escherichia coli.” Used a library approach in *Escherichia coli* to select efficient suppressors of four-base codons and to identify \"shifty\" four-base codons for expanding the genetic code.",
+      "doi": "10.1006/jmbi.2001.4518",
+      "url": "https://doi.org/10.1006/jmbi.2001.4518"
+    },
+    {
+      "number": 7,
+      "citation": "Anderson et al. 2002, Chemistry & Biology. “Exploring the Limits of Codon and Anticodon Size.” The study explored the limits of codon and anticodon size.",
+      "authors": "Anderson et al.",
+      "year": 2002,
+      "venue": "Chemistry & Biology",
+      "title": "Exploring the Limits of Codon and Anticodon Size.",
+      "finding": "The study explored the limits of codon and anticodon size.",
+      "doi": "10.1016/S1074-5521%2802%2900094-7",
+      "url": "https://doi.org/10.1016/S1074-5521%2802%2900094-7"
+    },
+    {
+      "number": 8,
+      "citation": "Szabóová et al. 2018, FEMS Yeast Research. “The complete mitochondrial DNA sequence from *Kazachstania sinensis* reveals a general +1C frameshift mechanism in CTGY codons.” Sequencing *Kazachstania sinensis* mtDNA revealed +1 frameshifts at CTGY sites in *cox3*, *atp6*, and *cob*, proposed to be read as cysteine quadruplets by an A37G-altered tRNA-Cys.",
+      "authors": "Szabóová et al.",
+      "year": 2018,
+      "venue": "FEMS Yeast Research",
+      "title": "The complete mitochondrial DNA sequence from *Kazachstania sinensis* reveals a general +1C frameshift mechanism in CTGY codons.",
+      "finding": "Sequencing *Kazachstania sinensis* mtDNA revealed +1 frameshifts at CTGY sites in *cox3*, *atp6*, and *cob*, proposed to be read as cysteine quadruplets by an A37G-altered tRNA-Cys.",
+      "doi": "10.1093/femsyr/foy028",
+      "url": "https://doi.org/10.1093/femsyr/foy028"
+    },
+    {
+      "number": 9,
+      "citation": "Wang et al. 2016, Scientific Reports. “High frequency of +1 programmed ribosomal frameshifting in *Euplotes octocarinatus*.” Surveyed +1 frameshifting in *Euplotes octocarinatus* and predicted a suppressor tRNA of UAA, proposed without experimental test to decode four nucleotides.",
+      "authors": "Wang et al.",
+      "year": 2016,
+      "venue": "Scientific Reports",
+      "title": "High frequency of +1 programmed ribosomal frameshifting in *Euplotes octocarinatus*.",
+      "finding": "Surveyed +1 frameshifting in *Euplotes octocarinatus* and predicted a suppressor tRNA of UAA, proposed without experimental test to decode four nucleotides.",
+      "doi": "10.1038/srep21139",
+      "url": "https://doi.org/10.1038/srep21139"
+    },
+    {
+      "number": 10,
+      "citation": "ryan (@small_LM) 2026, post on X. Described frame breaks at CGG in this order.",
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "title": null,
+      "finding": null,
+      "doi": null,
+      "url": "https://x.com/small_LM/status/2122396301539115056"
+    },
+    {
+      "number": 11,
+      "citation": "shirishpothi 2026, GitHub (orphan-codon-screen). Screened GTDB genera for codons with no decoding tRNA and tested for genome-wide frameshifting.",
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "title": null,
+      "finding": null,
+      "doi": null,
+      "url": "https://github.com/shirishpothi/orphan-codon-screen"
+    },
+    {
+      "number": 12,
+      "citation": "Xu 2026, GitHub (genome-research, folder cgg-skip-tanb77; commit 0eae3c7; AI-generated, curated by Ryan Xu). Reported that TANB77 genes skip the C of CGG with glycine at the site and the C retained in RNA, raised four-base reading of CGGN as one possible mechanism, and noted and rejected the G37 tRNA-Gly(UCC) as the explanation.",
+      "authors": null,
+      "year": null,
+      "venue": null,
+      "title": null,
+      "finding": null,
+      "doi": null,
+      "url": "https://github.com/ry-xu/genome-research"
+    },
+    {
+      "number": 13,
+      "citation": "Shulgina & Eddy 2021, eLife. “A computational screen for alternative genetic codes in over 250,000 genomes.” A genome-wide computational screen predicted CGG reassignment in low-GC Firmicutes, to glutamine in *Peptacetobacter* and tryptophan in *Anaerococcus* and uncultivated Bacilli.",
+      "authors": "Shulgina & Eddy",
+      "year": 2021,
+      "venue": "eLife",
+      "title": "A computational screen for alternative genetic codes in over 250,000 genomes.",
+      "finding": "A genome-wide computational screen predicted CGG reassignment in low-GC Firmicutes, to glutamine in *Peptacetobacter* and tryptophan in *Anaerococcus* and uncultivated Bacilli.",
+      "doi": "10.7554/eLife.71402",
+      "url": "https://doi.org/10.7554/eLife.71402"
+    },
+    {
+      "number": 14,
+      "citation": "Kim et al. 2026, bioRxiv. “Sense-to-sense changes in bacterial genetic codes: Experimental validation by cell-free translation and native-host proteomics.” Reported tryptophan at native CGG codons of *Anaerococcus prevotii* by proteomics and tested candidate CGG-decoding tRNAs in cell-free translation.",
+      "authors": "Kim et al.",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "title": "Sense-to-sense changes in bacterial genetic codes: Experimental validation by cell-free translation and native-host proteomics.",
+      "finding": "Reported tryptophan at native CGG codons of *Anaerococcus prevotii* by proteomics and tested candidate CGG-decoding tRNAs in cell-free translation.",
+      "doi": "10.64898/2026.11.10.764470",
+      "url": "https://doi.org/10.64898/2026.11.10.764470"
+    },
+    {
+      "number": 15,
+      "citation": "Kimbrough et al. 2025, Nature Communications. “An RNA modification prevents extended codon-anticodon interactions from facilitating +1 frameshifting.” Structures of *E. coli* ribosomes showed tRNA-Pro lacking m1G37 forming four or five codon-anticodon base pairs as it moves into the +1 frame.",
+      "authors": "Kimbrough et al.",
+      "year": 2025,
+      "venue": "Nature Communications",
+      "title": "An RNA modification prevents extended codon-anticodon interactions from facilitating +1 frameshifting.",
+      "finding": "Structures of *E. coli* ribosomes showed tRNA-Pro lacking m1G37 forming four or five codon-anticodon base pairs as it moves into the +1 frame.",
+      "doi": "10.1038/s41467-025-62342-4",
+      "url": "https://doi.org/10.1038/s41467-025-62342-4"
+    },
+    {
+      "number": 16,
+      "citation": "Rosengarten et al. 2008, BMC Genomics. “The mitochondrial genome of the hexactinellid sponge Aphrocallistes vastus: Evidence for programmed translational frameshifting.” Two mitochondrial genes of the glass sponge *Aphrocallistes vastus* had frameshift sites marked by the rare tryptophan codon UGG, with the glycine codon GGA in the +1 frame.",
+      "authors": "Rosengarten et al.",
+      "year": 2008,
+      "venue": "BMC Genomics",
+      "title": "The mitochondrial genome of the hexactinellid sponge Aphrocallistes vastus: Evidence for programmed translational frameshifting.",
+      "finding": "Two mitochondrial genes of the glass sponge *Aphrocallistes vastus* had frameshift sites marked by the rare tryptophan codon UGG, with the glycine codon GGA in the +1 frame.",
+      "doi": "10.1186/1471-2164-9-33",
+      "url": "https://doi.org/10.1186/1471-2164-9-33"
+    },
+    {
+      "number": 17,
+      "citation": "Bartok et al. 2020, Nature. “Anti-tumour immunity induces aberrant peptide presentation in melanoma.” In human melanoma cells depleted of tryptophan through interferon-γ treatment, ribosomes stalled at tryptophan codons, appeared to bypass them, and produced frameshifted peptides that reached the cell surface.",
+      "authors": "Bartok et al.",
+      "year": 2020,
+      "venue": "Nature",
+      "title": "Anti-tumour immunity induces aberrant peptide presentation in melanoma.",
+      "finding": "In human melanoma cells depleted of tryptophan through interferon-γ treatment, ribosomes stalled at tryptophan codons, appeared to bypass them, and produced frameshifted peptides that reached the cell surface.",
+      "doi": "10.1038/s41586-020-03054-1",
+      "url": "https://doi.org/10.1038/s41586-020-03054-1"
+    },
+    {
+      "number": 18,
+      "citation": "Nyerges et al. 2023, Nature. “A swapped genetic code prevents viral infections and gene transfer.” Mobile tRNAs enabled gene transfer and viral replication in *Escherichia coli* despite the genome-wide removal of three codons and the corresponding tRNA and release factor genes.",
+      "authors": "Nyerges et al.",
+      "year": 2023,
+      "venue": "Nature",
+      "title": "A swapped genetic code prevents viral infections and gene transfer.",
+      "finding": "Mobile tRNAs enabled gene transfer and viral replication in *Escherichia coli* despite the genome-wide removal of three codons and the corresponding tRNA and release factor genes.",
+      "doi": "10.1038/s41586-023-05824-z",
+      "url": "https://doi.org/10.1038/s41586-023-05824-z"
+    },
+    {
+      "number": 19,
+      "citation": "Zürcher et al. 2022, Science. “Refactored genetic codes enable bidirectional genetic isolation.” Locking rewritten genetic codes into synthetic *Escherichia coli* blocked invasion by mobile genetic elements, including viruses, that carried their own translation factors.",
+      "authors": "Zürcher et al.",
+      "year": 2022,
+      "venue": "Science",
+      "title": "Refactored genetic codes enable bidirectional genetic isolation.",
+      "finding": "Locking rewritten genetic codes into synthetic *Escherichia coli* blocked invasion by mobile genetic elements, including viruses, that carried their own translation factors.",
+      "doi": "10.1126/science.add8943",
+      "url": "https://doi.org/10.1126/science.add8943"
+    }
+  ],
+  "acknowledgments": [],
+  "disclosure": "A patent application related to this conjecture has been filed."
+}

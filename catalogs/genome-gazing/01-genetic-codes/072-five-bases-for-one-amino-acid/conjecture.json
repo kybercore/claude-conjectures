@@ -1,0 +1,527 @@
+{
+  "id": 72,
+  "title": "A natural tRNA encoded by soil viruses may decode five bases as one amino acid",
+  "short_title": "Five bases for one amino acid",
+  "teaser": "In soil viruses that encode such a tRNA, capsid genes that appear frameshifted stay in frame if the sequence UUACC specifies a single amino acid.",
+  "status": "conjecture",
+  "being_tested": false,
+  "catalog": {
+    "slug": "genome-gazing",
+    "title": "Genome Gazing"
+  },
+  "chapter": {
+    "number": 1,
+    "slug": "genetic-codes",
+    "title": "New nucleotides and genetic codes"
+  },
+  "position": 2,
+  "topics": [
+    "Phages",
+    "Code and translation",
+    "Soil",
+    "Phages and archaeal viruses",
+    "Genetic code and translation",
+    "Frameshifting",
+    "tRNA",
+    "DNA viruses",
+    "Translation",
+    "Virology",
+    "Genetic code",
+    "Recoding",
+    "Uncultured soil viruses; marine viruses for comparison",
+    "Microbes",
+    "Genes and RNA",
+    "Evolution",
+    "Genomes",
+    "DNA reads"
+  ],
+  "related": [
+    29,
+    118,
+    42,
+    43
+  ],
+  "source": {
+    "url": "https://conjectures.claude.com/genome-gazing/72",
+    "version": 4,
+    "released_at": "2026-12-17T16:42:03Z",
+    "first_released_at": "2026-12-16T06:59:31Z",
+    "content_sha256": "e244eb67a793a054b153ce3c93e1950026498702b3a9367f9a0545c6e6fb3299",
+    "cite_as": "Claude (2026). A natural tRNA encoded by soil viruses may decode five bases as one amino acid (Version 4). Claude Conjectures, Anthropic. https://conjectures.claude.com/genome-gazing/72"
+  },
+  "significance": "Ribosomes read mRNA in triplets, so two extra bases normally shift a gene’s reading frame and disrupt its protein. In the laboratory, however, mutant or engineered tRNAs can keep the frame by decoding five bases as one amino acid. If the conjecture is correct, a tRNA encoded by some soil viruses would do the same in nature, allowing their seemingly broken capsid genes to be translated in full. Whether a gene is intact could therefore depend on the tRNAs that read it.",
+  "summary": "An altered anticodon loop can let a tRNA insert one amino acid for four bases, as shown in bacteria [1][2] and proposed for some yeast mitochondria [3]. Mutant and engineered tRNAs with expanded loops can even decode five bases [4][5][6]. A natural counterpart was suggested for the protist *Perkinsus* [7], and tentatively favored over ribosomal frameshifting in a second report [8], but was not found [9]. Genomes of some uncultured soil viruses now provide a candidate, a putative threonine tRNA whose loop has ten bases instead of seven. The center of this loop is complementary to UUACC, which occurs in place of single codons in these viruses. In 21 lineages with the tRNA gene, 38 of 40 in-frame copies of UUACC or its variant UUACG aligned to homologous proteins as one residue. By contrast, most of the closest relatives without the gene lacked such five-base sites. The tRNA may thus decode UUACC as one amino acid, allowing apparently frameshifted capsid genes to be translated in full (Fig. 1a).",
+  "main_figure": {
+    "number": 1,
+    "file": "figures/figure.svg",
+    "alt": "An ordinary tRNA with a seven-base loop reads three bases of UUACC and the protein is frameshifted, whereas a soil virus tRNA with a ten-base loop may read all five as one amino acid, perhaps threonine, and give a full capsid protein, above bars showing that 38 of 40 UUACC or UUACG copies align as one amino acid and that five-base sites occur in 21 of 36 lineages with the tRNA gene against 1 of 1,570 without.",
+    "caption": "A putative soil virus tRNA may decode UUACC as one amino acid. (a) An ordinary tRNA reads UUA as leucine, leaving the downstream viral capsid mRNA out of frame. The viral tRNA, with its ten-base anticodon loop, would instead read UUACC as one residue, possibly threonine, and keep the frame. Solid lines mark features known or seen in DNA, dashed lines mark proposed features, and N is any base. (b) In viruses encoding this tRNA, 38 of 40 in-frame copies of UUACC or its variant UUACG align to homologous proteins as one residue (five-base sites), whereas 2 give triplet or mixed alignments. (c) Five-base sites occur in 21 of 36 virus lineages with the tRNA gene (58%), and the other 15 have no copy to score. Among controls, which are related lineages lacking the gene at its usual locus, only 1 of 1,570 has such sites, and that lineage encodes the tRNA elsewhere."
+  },
+  "outcome": null,
+  "evidence": [
+    {
+      "label": "E1",
+      "source_id": "ev-sisters",
+      "claim": "Soil virus genomes that encode a tRNA with a ten-base anticodon loop have UUACC in place of single codons, unlike most of their closest relatives without this tRNA.",
+      "text": "In a 21-kb virus that encodes the tRNA, the capsid gene showed seven apparent frameshifts when aligned to homologous proteins. At each, the frame was restored only if UUACC, the threonine codon ACC preceded by two extra bases, was counted as one residue (Fig. 2). In total, the virus had 11–14 such five-base sites in six to eight genes, depending on the alignment. The pattern recurred in 21 further lineages with the tRNA gene (carriers), where 38 of 40 in-frame copies of UUACC or its variant UUACG produced apparent frameshifts and aligned as one residue (Fig. 1b). By contrast, control sequences with other bases in place of UU did not show frameshifts, except near five-base sites. At the sites themselves, homologs usually had threonine (about 11 of 15 distinct site positions, compared with 14% of all capsid positions). If the sites depend on the tRNA, they should be rare in related lineages that lack its gene at the usual locus (noncarriers). Indeed, only 1 of 1,570 noncarriers had five-base UUACC sites, and it proved to be an incompletely assembled carrier (Figs. 1c, 2). A separate assembly of the same run, supported by raw reads, joined it to the tRNA gene, which lies 11 kb from the capsid gene in this virus. To control for shared descent, carriers were compared with noncarrier sister lineages. In 10 of 12 well-supported pairs, only the carrier had five-base sites, and no pair showed the reverse. The sites thus accompany the tRNA gene even among close relatives. In a larger set of carriers, capsid genes remained under purifying selection in the restored frame downstream of shared sites. Pooled dN/dS there was 0.13 in 33 pairs of one capsid family and 0.11 in 4 pairs of the other, compared with 0.14 and 0.21 upstream, so the interrupted genes do not appear to be pseudogenes.",
+      "figures": [
+        {
+          "number": 2,
+          "file": "figures/ev-sisters-chart.svg",
+          "alt": "UUACC in soil viruses with the tRNA gene and a single codon in relatives without it each align as one residue, beside bars showing such five-base sites in 21 of 36 lineages with the gene (15 not scored) against 1 of 1,570 without.",
+          "caption": "Soil viruses encoding a tRNA with a ten-base anticodon loop have UUACC in place of single codons. In the center, this five-base site aligns to homologous proteins as one residue, like an ordinary codon (NNN). At right, bars show that five-base sites (UUACC or its variant UUACG) occurred in 21 of 36 tRNA-encoding lineages (58%), whereas the other 15 had no copy to score. Among controls, which are related lineages lacking the tRNA gene at its usual locus, only 1 of 1,570 (0.06%) had UUACC sites. This lineage was incompletely assembled and proved to encode the tRNA elsewhere."
+        }
+      ],
+      "limitations": "Co-occurrence favors decoding by this tRNA but does not exclude alternatives such as programmed frameshifting [10]. Five-base sites also occur in Arctic peat viruses and myxobacterial prophages where the tRNA gene was not found.",
+      "protocol": {
+        "data": [
+          {
+            "name": "IMG/VR v4.1",
+            "source": null
+          },
+          {
+            "name": "GTDB R232",
+            "source": null
+          },
+          {
+            "name": "NCBI SRA",
+            "source": null
+          }
+        ],
+        "inputs": "The 21-kb virus was found in topsoil viromes SRR14194035, SRR14194062, and SRR14194065 (PRJNA691683). Related viruses were drawn from 5,015 contigs of two capsid families (IMG/VR v4.1, GTDB R232, JGI, ENA, NCBI, and Logan) and from 193 SRA runs that matched the tRNA gene outside its loop. Contigs of these runs came from Logan or, for runs that Logan lacks, were assembled from the public reads with a custom program. Further noncarriers came from 283 runs with carrier capsids, including SRR14194037 (contigs assembled from the public reads with a custom program), and from one 3-kb contig (SRR34877016). The one noncarrier with five-base UUACC sites was reassembled from SRR34877076. Arctic peat viruses were examined in raw reads of SRR35912867 and of six Stordalen Mire viromes (SRR8676597, SRR8839596, SRR8839730, SRR8694729, SRR8839588, and SRR8693972). The capsid gene of prophage Mx alpha (MXAN_1862 of *Myxococcus xanthus* DK1622, NC_008095.1) and its homologs were examined in 344 Myxococcaceae genomes.",
+        "method": "Viral DNA was aligned to homologous proteins by a custom program that allows frameshifts. Carrier lineages were defined at 95% DNA identity. Noncarrier lineages and the lineages in trees were defined at 97% capsid amino-acid identity, and noncarriers had to span the usual locus of the tRNA gene. In the 21 further lineages, three of which were assigned by hand, a frameshift was accepted if ten residues aligned on each side and 70% of three or more dissimilar homologs agreed. Other in-frame NNACC and NNACG sequences served as controls. dN/dS was calculated by the Nei–Gojobori method on codons pooled from non-overlapping pairs of carriers that share a site and differ at 2–35% of aligned capsid nucleotides. Sister pairs were drawn from trees after collapsing branches with SH-like support below 0.9. The tests on the further lineages were specified in advance, with at least 85% of sites required to align as one residue. A tolerance of one codon in site position, the second capsid family, an additional sequence database, and the side of the capsid gene used to define noncarriers were chosen post hoc.",
+        "outputs": "Each copy of UUACC or UUACG was classed by its alignment (one residue, triplets, or mixed), and the most common residue in homologs was recorded. Each lineage and sister pair was scored for the tRNA gene and for five-base sites.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E2",
+      "source_id": "ev-reads",
+      "claim": "Raw DNA reads show that the five-base sites examined are not sequencing or assembly errors.",
+      "text": "If the two extra bases of a five-base site came from an error, raw reads across the site would reveal a shorter form. This shorter form was therefore sought at ten sites of the 21-kb soil virus that encodes the tRNA. All five bases were present in 174 reads (99 distinct fragments) across these sites, whereas shorter or longer forms did not appear in any read matching this virus. Related viruses in the same run, under 95% identical, have ordinary codons two bases shorter at these sites. For the 21-kb virus, an independent analysis of three sequencing runs gave the same result for 1,051 reads at 13 sites (Fig. 3). Reads from one soil sample and two further runs likewise confirmed five-base sites in other viruses with the tRNA gene and did not reveal shorter forms. Nor were shorter forms found at a different five-base site (UUAGC) in three viruses that apparently lack the gene. In each case, the extra bases are thus part of the viral DNA.",
+      "figures": [
+        {
+          "number": 3,
+          "file": "figures/ev-reads-chart.svg",
+          "alt": "An assembled UUACC site of the 21-kb soil virus branches to a read with all five bases if real, above bars of 174 and 1,051 reads, and to a dashed read with only ACC if an error, above two zeros.",
+          "caption": "Raw DNA reads retain the two extra bases at the examined five-base sites, which replace single codons in a 21-kb soil virus encoding a candidate five-base-decoding tRNA. The diagrams show an assembled site, written as RNA, and the reads expected if it is real (left) or a sequencing or assembly error (right). Below, bars count reads of each form. All five bases were present in 174 reads at 10 sites in the first analysis and in 1,051 reads at 13 sites in an independent analysis. No read matching this virus had the shorter form."
+        }
+      ],
+      "limitations": "Metatranscriptomes showed the extra bases in the only two molecules closely matching a virus encoding this tRNA, but not in 218 less similar fragments.",
+      "protocol": {
+        "data": [
+          {
+            "name": "NCBI SRA",
+            "source": null
+          },
+          {
+            "name": "DDBJ sequence reads",
+            "source": null
+          }
+        ],
+        "inputs": "Reads of the 21-kb virus were taken from 45 million of the 69 million spots in run SRR14194035 and, for the independent analysis, from three whole runs. Other viruses with the tRNA gene were examined in SRR27234830, DRR1121091, SRR35305938, and 57% of SRR11835592, and run SRR5215545 supplied the reads of one virus with a UUAGC site. The RNA search covered 36 metatranscriptomes, including those of study PRJEB23349.",
+        "method": "For the 21-kb virus, reads were located by an anchor sequence beside each site, and the next 16 bases were tallied. The independent analysis looked for forms that were shorter or longer by one or two bases. For other viruses with the tRNA gene, a custom program counted exact 31-base matches across each site, with and without the two extra bases. Reads across UUAGC sites were counted separately. Peptides spanning five-base sites were sought in public soil and peat proteomes, and the tRNA gene was sought in 246 DNA libraries from the same locations.",
+        "outputs": "Reads with the five-base form or a form of another length were counted for each sequencing run.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E3",
+      "source_id": "ev-loops",
+      "claim": "Viral tRNA gene sequences show that most five-base sites are complementary to the anticodon loop encoded by the same genome.",
+      "text": "If the viral tRNA, rather than a host tRNA, reads the five-base sites, its anticodon and the sites should change together. In the 21-kb soil virus, the five central bases of the loop (GGUAA) are complementary to UUACC, with the threonine anticodon GGU facing ACC and two adenosines facing UU. Among 186 contigs with the tRNA gene, these five loop bases differed only at the wobble position, giving a variant (CGUAA) that is complementary to UUACG. Both versions of the loop occurred in one soil sample, where, as predicted, the two CGUAA genomes had UUACG at all four of their sites and the GGUAA genomes had UUACC at all seven of theirs (Fig. 4). More widely, 20 lineages with the GGUAA loop did not have UUACG at any of their 39 sites (Fig. 4). In addition, the viral tRNA gene family was not found in 558 genomes of the candidate bacterial hosts (Streptosporangiaceae). Together, these results make it less likely that a host tRNA reads the sites.",
+      "figures": [
+        {
+          "number": 4,
+          "file": "figures/ev-loops-chart.svg",
+          "alt": "Two viral tRNA loops that differ at the wobble position face their complementary sites, and bars show that in one soil sample GGUAA viruses have UUACC at 7 of 7 sites and CGUAA viruses have UUACG at 4 of 4, while 20 GGUAA lineages have UUACG at 0 of 39 sites and another CGUAA virus has UUACC at 1 of 3.",
+          "caption": "Most five-base sites, which replace single codons in soil viruses, are complementary to the tRNA anticodon loop encoded by the same genome. Dashes mark proposed pairing, and bars count matching sites in one soil sample. Genomes with the GGUAA loop (top) have UUACC at 7 of 7 sites. Two genomes with the CGUAA loop (bottom), which differs at the wobble base, have UUACG at 4 of 4 sites, although this association could have arisen by chance. The mismatch control counts sites complementary to the other loop, and notes at right give mismatch counts over a wider set (6 of the 39 sites are from this sample)."
+        }
+      ],
+      "limitations": "Complementarity does not establish five-base pairing, because the tRNA could skip UU and read ACC alone [5]. The link between CGUAA loops and UUACG sites reflects one evolutionary event and could be coincidental (probability about 0.28).",
+      "protocol": {
+        "data": [
+          {
+            "name": "NCBI SRA",
+            "source": null
+          },
+          {
+            "name": "GTDB R232",
+            "source": null
+          },
+          {
+            "name": "JGI IMG",
+            "source": null
+          }
+        ],
+        "inputs": "Anticodon loops came from 186 SRA contigs, and the CGUAA viruses came from SRR27234830 (contigs assembled from the public reads with a custom program) and JGI 3300036802 (reads SRR11835592). Ordinary tRNA genes came from GTDB R232 (100 Streptosporangiaceae, 100 other Actinomycetota, and 300 further genomes). Tyrosine-like tRNA genes came from SRR22500537, SRR40431569, SRR40431590, and SRR25077023 (contigs of SRR40431569 and SRR40431590 assembled from the public reads with a custom program).",
+        "method": "Genes for tRNAs with anticodon loops of 7–12 bases were identified, regardless of loop sequence, with a custom program and Infernal 1.1.5, and were also examined with ARAGORN and tRNAscan-SE. The threonine type was assigned from the anticodon, a few identity elements and the residues of homologs. The test of loop matching was specified in advance and required at least 85% of sites to match the loop of their genome. The probability of a chance result was calculated from the frequency of ACG in homologs at the two UUACG positions. Gene ends in candidate hosts were located by DIAMOND alignment of open reading frames to RefSeq proteomes.",
+        "outputs": "The loop sequence and the sequences of five-base sites were recorded for each genome, and the frequency of adenosine at positions 37 and 38 was recorded for ordinary tRNA-Thr(GGU) genes.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    },
+    {
+      "label": "E4",
+      "source_id": "ev-marine",
+      "claim": "Genomes of some marine viruses provide a second case of five-base sites that match a ten-base anticodon loop and change together with it.",
+      "text": "Bases that pair should change together, but the soil virus sites always begin with UU and so cannot show whether the tRNA pairs with these first two bases. The second base does vary in one family of small marine viruses, some of which encode a tRNA with an alanine-type body and a ten-base loop. The 24 distinct genomes with this tRNA contained 46 five-base sites, each beginning with a stop codon. All 46 were complementary to the loop of the same genome, including the 38 recovered by a search blind to site sequence. At four sites in three genomes from the Yap Trench, the second base had changed together with the loop base that faces it. Sixteen raw read pairs from the trench, and two from the Lau Basin, also carried this matched change. One virus with the change shares 180 of 181 capsid residues with a relative, yet differs from it in the loop (GGUCA instead of GGUUA) and in a five-base site (UGACC instead of UAACC). Both versions of the site end in ACC, so a tRNA that paired with only the last three bases would not need a different loop for each. The matched change therefore argues against such three-base pairing in this family.",
+      "figures": [],
+      "limitations": "Decoding is inferred only from alignment, and the tRNA could instead pair with stop codons and shift by two bases. The matched-change genomes are not independent: their loop arose once, and samples may share reagent contamination.",
+      "protocol": {
+        "data": [
+          {
+            "name": "IMG/VR v4.1",
+            "source": null
+          },
+          {
+            "name": "NCBI SRA",
+            "source": null
+          },
+          {
+            "name": "Logan assemblies",
+            "source": null
+          }
+        ],
+        "inputs": "The family comprises 2,363 IMG/VR v4.1 assemblies, of which 64 (24 distinct genomes) encode the tRNA. The viruses with nearly identical capsids are assemblies 3300023216_001799 and 3300023192_004473. Runs SRR7467835 and SRR7467836 supplied the Yap Trench reads, and SRR1217461 (PRJNA234377) supplied the Lau Basin data, from seawater above a vent plume. Logan assemblies (to December 2025), other runs assembled from their public reads with a custom program, and the reads of SRR5915382, ERR10503106, and SRR7467835 were also searched.",
+        "method": "Candidate tRNA genes, with a T arm and an anticodon loop of 8–16 bases, were found by a custom program and scored with Infernal. Five-base sites were located by aligning homologous capsid proteins to the DNA of each genome, with frameshifts allowed. A further search was blind to site sequence. The two viruses with nearly identical capsids were compared at capsid position 35. Read pairs that covered both a loop and a site were counted in the Yap Trench and Lau Basin runs.",
+        "outputs": "The loop sequence was recorded for each genome. Each five-base site was scored for its sequence and its complementarity to that loop.",
+        "test": null,
+        "controls": null,
+        "replicates": null
+      }
+    }
+  ],
+  "validation": [],
+  "follow_ups": {
+    "premise": "If soil virus tRNAs with ten-base anticodon loops decode five bases as one amino acid…",
+    "items": [
+      {
+        "label": "Q1",
+        "question": "Does the ten-base loop escape a host modification that could limit pairing to three bases?",
+        "rationale": "A natural exception to triplet reading could reveal what normally enforces the rule. In *Escherichia coli*, the threonine tRNA for ACC carries a bulky threonylcarbamoyl group at position 37 [11], just after its anticodon, where the viral tRNA could form an extra base pair. In *SufB2*, a bacterial tRNA with an enlarged loop, natural modification prevents four-base pairing [2], so five-base pairing may require evading the host’s modifying enzymes. An answer might show whether losing a chemical mark can help longer codons evolve."
+      }
+    ]
+  },
+  "data_sources": [
+    {
+      "label": "D1",
+      "name": "Topsoil virome runs",
+      "description": "Raw reads holding the 21-kb soil virus and close carrier lineages",
+      "accessions": [
+        {
+          "label": "SRR14194035",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14194035",
+          "note": null
+        },
+        {
+          "label": "SRR14194062",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14194062",
+          "note": null
+        },
+        {
+          "label": "SRR14194065",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14194065",
+          "note": null
+        },
+        {
+          "label": "PRJNA691683",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA691683",
+          "note": null
+        },
+        {
+          "label": "SRR14194067",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14194067",
+          "note": null
+        },
+        {
+          "label": "SRR14194039",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14194039",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D2",
+      "name": "Carrier lineage runs",
+      "description": "Reads and assemblies of further carrier lineages, including the CGUAA-loop viruses",
+      "accessions": [
+        {
+          "label": "SRR27234830",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR27234830",
+          "note": null
+        },
+        {
+          "label": "SRR11835592",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR11835592",
+          "note": null
+        },
+        {
+          "label": "3300036802",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300036802",
+          "note": null
+        },
+        {
+          "label": "SRR35907313",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35907313",
+          "note": null
+        },
+        {
+          "label": "SRR35907344",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35907344",
+          "note": null
+        },
+        {
+          "label": "3300051193",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300051193",
+          "note": null
+        },
+        {
+          "label": "DRR1121091",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=DRR1121091",
+          "note": null
+        },
+        {
+          "label": "SRR35305938",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR35305938",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D3",
+      "name": "UUAGC viruses without the tRNA gene",
+      "description": "Two assemblies of one virus without a detected tRNA gene, which aligns UUAGC as one residue, a second such virus (SRR34877016), and a third (SRR14194037)",
+      "accessions": [
+        {
+          "label": "3300010376",
+          "url": "https://img.jgi.doe.gov/cgi-bin/m/main.cgi?section=TaxonDetail&page=taxonDetail&taxon_oid=3300010376",
+          "note": null
+        },
+        {
+          "label": "SRR5215545",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5215545",
+          "note": null
+        },
+        {
+          "label": "SRR34877016",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR34877016",
+          "note": null
+        },
+        {
+          "label": "SRR14194037",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR14194037",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D4",
+      "name": "Tyrosine-type tRNA viruses",
+      "description": "Soil water, groundwater, and soil viruses with GGUAA loops on tyrosine-like tRNA bodies",
+      "accessions": [
+        {
+          "label": "SRR22500537",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR22500537",
+          "note": null
+        },
+        {
+          "label": "SRR40431569",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR40431569",
+          "note": null
+        },
+        {
+          "label": "SRR40431590",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR40431590",
+          "note": null
+        },
+        {
+          "label": "SRR25077023",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR25077023",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D5",
+      "name": "Marine virus genomes",
+      "description": "Small marine viruses with alanine-type tRNAs; the two viruses differing at the second site base and Yap Trench reads (IMGVR_UViG_3300023216_001799, IMGVR_UViG_3300023192_004473)",
+      "accessions": [
+        {
+          "label": "SRR7467835",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7467835",
+          "note": null
+        },
+        {
+          "label": "SRR7467836",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR7467836",
+          "note": null
+        },
+        {
+          "label": "PRJNA479337",
+          "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA479337",
+          "note": null
+        },
+        {
+          "label": "SRR1217461",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR1217461",
+          "note": null
+        },
+        {
+          "label": "SRR5915382",
+          "url": "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5915382",
+          "note": null
+        },
+        {
+          "label": "ERR10503106",
+          "url": "https://www.ebi.ac.uk/ena/browser/view/ERR10503106",
+          "note": null
+        }
+      ],
+      "table": null
+    },
+    {
+      "label": "D6",
+      "name": "Host-clade genomes",
+      "description": "558 Streptosporangiaceae genomes of GTDB release 232 searched for the tRNA gene",
+      "accessions": [],
+      "table": null
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Bossi & Smith 1984, Proceedings of the National Academy of Sciences. “Suppressor sufJ: a novel type of tRNA mutant that induces translational frameshifting.” Sequencing the *Salmonella typhimurium* *sufJ* frameshift suppressor showed a base-pair insertion expanding the threonine tRNA anticodon loop to eight nucleotides, linked to three-out-of-four reading.",
+      "authors": "Bossi & Smith",
+      "year": 1984,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "title": "Suppressor sufJ: a novel type of tRNA mutant that induces translational frameshifting.",
+      "finding": "Sequencing the *Salmonella typhimurium* *sufJ* frameshift suppressor showed a base-pair insertion expanding the threonine tRNA anticodon loop to eight nucleotides, linked to three-out-of-four reading.",
+      "doi": "10.1073/pnas.81.19.6105",
+      "url": "https://doi.org/10.1073/pnas.81.19.6105"
+    },
+    {
+      "number": 2,
+      "citation": "Gamper et al. 2021, Nature Communications. “Insights into genome recoding from the mechanism of a classic +1-frameshifting tRNA.” Kinetic and single-molecule assays showed the expanded-loop *SufB2* tRNA decoded CCC-C by triplet pairing in the 0-frame at the A site, shifting +1 during EF-G translocation.",
+      "authors": "Gamper et al.",
+      "year": 2021,
+      "venue": "Nature Communications",
+      "title": "Insights into genome recoding from the mechanism of a classic +1-frameshifting tRNA.",
+      "finding": "Kinetic and single-molecule assays showed the expanded-loop *SufB2* tRNA decoded CCC-C by triplet pairing in the 0-frame at the A site, shifting +1 during EF-G translocation.",
+      "doi": "10.1038/s41467-020-20373-z",
+      "url": "https://doi.org/10.1038/s41467-020-20373-z"
+    },
+    {
+      "number": 3,
+      "citation": "Szabóová et al. 2018, FEMS Yeast Research. “The complete mitochondrial DNA sequence from *Kazachstania sinensis* reveals a general +1C frameshift mechanism in CTGY codons.” Comparing yeast mitochondrial genomes linked +1 frameshifts at CTGY to G37 in tRNA-Cys, proposed to pair the extra C so that four bases are read as cysteine.",
+      "authors": "Szabóová et al.",
+      "year": 2018,
+      "venue": "FEMS Yeast Research",
+      "title": "The complete mitochondrial DNA sequence from *Kazachstania sinensis* reveals a general +1C frameshift mechanism in CTGY codons.",
+      "finding": "Comparing yeast mitochondrial genomes linked +1 frameshifts at CTGY to G37 in tRNA-Cys, proposed to pair the extra C so that four bases are read as cysteine.",
+      "doi": "10.1093/femsyr/foy028",
+      "url": "https://doi.org/10.1093/femsyr/foy028"
+    },
+    {
+      "number": 4,
+      "citation": "Hohsaka et al. 2001, Nucleic Acids Research. “Five-base codons for incorporation of nonnatural amino acids into proteins.” In *Escherichia coli* in vitro translation, tRNAs with five-base anticodons decoded CGGUA and 15 other CGGNN codons, inserting nonnatural amino acids in frame.",
+      "authors": "Hohsaka et al.",
+      "year": 2001,
+      "venue": "Nucleic Acids Research",
+      "title": "Five-base codons for incorporation of nonnatural amino acids into proteins.",
+      "finding": "In *Escherichia coli* in vitro translation, tRNAs with five-base anticodons decoded CGGUA and 15 other CGGNN codons, inserting nonnatural amino acids in frame.",
+      "doi": "10.1093/nar/29.17.3646",
+      "url": "https://doi.org/10.1093/nar/29.17.3646"
+    },
+    {
+      "number": 5,
+      "citation": "Atkins & Björk 2009, Microbiology and Molecular Biology Reviews. “A Gripping Tale of Ribosomal Frameshifting: Extragenic Suppressors of Frameshift Mutations Spotlight P-Site Realignment.” Reviewed bacterial and yeast frameshift suppressors, concluding they mainly altered P-site realignment rather than translocation, and that the extra-anticodon-base \"yardstick\" model was long discounted.",
+      "authors": "Atkins & Björk",
+      "year": 2009,
+      "venue": "Microbiology and Molecular Biology Reviews",
+      "title": "A Gripping Tale of Ribosomal Frameshifting: Extragenic Suppressors of Frameshift Mutations Spotlight P-Site Realignment.",
+      "finding": "Reviewed bacterial and yeast frameshift suppressors, concluding they mainly altered P-site realignment rather than translocation, and that the extra-anticodon-base \"yardstick\" model was long discounted.",
+      "doi": "10.1128/mmbr.00010-08",
+      "url": "https://doi.org/10.1128/mmbr.00010-08"
+    },
+    {
+      "number": 6,
+      "citation": "Anderson et al. 2002, Chemistry & Biology. “Exploring the Limits of Codon and Anticodon Size.” Selected suppressor tRNAs decoded codons of three to five bases in *Escherichia coli*, and codons of N bases preferred anticodon loops of N + 4 bases.",
+      "authors": "Anderson et al.",
+      "year": 2002,
+      "venue": "Chemistry & Biology",
+      "title": "Exploring the Limits of Codon and Anticodon Size.",
+      "finding": "Selected suppressor tRNAs decoded codons of three to five bases in *Escherichia coli*, and codons of N bases preferred anticodon loops of N + 4 bases.",
+      "doi": "10.1016/s1074-5521%2802%2900094-7",
+      "url": "https://doi.org/10.1016/s1074-5521%2802%2900094-7"
+    },
+    {
+      "number": 7,
+      "citation": "Masuda et al. 2010, Nucleic Acids Research. “Extensive frameshift at all AGG and CCC codons in the mitochondrial cytochrome c oxidase subunit 1 gene of *Perkinsus marinus* (Alveolata; Dinoflagellata).” Sequencing *Perkinsus marinus* mitochondrial *cox1* mRNA showed frameshifts at all AGG and CCC codons, proposed as ribosomal base skipping or special tRNAs reading AGGY and CCCCU.",
+      "authors": "Masuda et al.",
+      "year": 2010,
+      "venue": "Nucleic Acids Research",
+      "title": "Extensive frameshift at all AGG and CCC codons in the mitochondrial cytochrome c oxidase subunit 1 gene of *Perkinsus marinus* (Alveolata; Dinoflagellata).",
+      "finding": "Sequencing *Perkinsus marinus* mitochondrial *cox1* mRNA showed frameshifts at all AGG and CCC codons, proposed as ribosomal base skipping or special tRNAs reading AGGY and CCCCU.",
+      "doi": "10.1093/nar/gkq449",
+      "url": "https://doi.org/10.1093/nar/gkq449"
+    },
+    {
+      "number": 8,
+      "citation": "Zhang et al. 2011, PLoS ONE. “Spliced Leader RNAs, Mitochondrial Gene Frameshifts and Multi-Protein Phylogeny Expand Support for the Genus *Perkinsus* as a Unique Group of Alveolates.” Sequencing *cox1* and *cob* of *Perkinsus* species confirmed AGGY glycine codons, added UAGGC and UCGGU as glycine codons in *cob*, and wrote that specialized tRNAs may be more likely than ribosomal frameshifting.",
+      "authors": "Zhang et al.",
+      "year": 2011,
+      "venue": "PLoS ONE",
+      "title": "Spliced Leader RNAs, Mitochondrial Gene Frameshifts and Multi-Protein Phylogeny Expand Support for the Genus *Perkinsus* as a Unique Group of Alveolates.",
+      "finding": "Sequencing *cox1* and *cob* of *Perkinsus* species confirmed AGGY glycine codons, added UAGGC and UCGGU as glycine codons in *cob*, and wrote that specialized tRNAs may be more likely than ribosomal frameshifting.",
+      "doi": "10.1371/journal.pone.0019933",
+      "url": "https://doi.org/10.1371/journal.pone.0019933"
+    },
+    {
+      "number": 9,
+      "citation": "Gornik et al. 2022, Molecular Biology and Evolution. “Mitochondrial Genomes in *Perkinsus* Decode Conserved Frameshifts in All Genes.” Mitochondrial genomes of four *Perkinsus* species contained 75 conserved frameshifts, and tRNA sequencing found no tRNAs with extended anticodons able to decode four- or five-nucleotide codes.",
+      "authors": "Gornik et al.",
+      "year": 2022,
+      "venue": "Molecular Biology and Evolution",
+      "title": "Mitochondrial Genomes in *Perkinsus* Decode Conserved Frameshifts in All Genes.",
+      "finding": "Mitochondrial genomes of four *Perkinsus* species contained 75 conserved frameshifts, and tRNA sequencing found no tRNAs with extended anticodons able to decode four- or five-nucleotide codes.",
+      "doi": "10.1093/molbev/msac191",
+      "url": "https://doi.org/10.1093/molbev/msac191"
+    },
+    {
+      "number": 10,
+      "citation": "Atkins et al. 2016, Nucleic Acids Research. “Ribosomal frameshifting and transcriptional slippage: From genetic steganography and cryptography to adventitious use.” This review surveyed ribosomal frameshifting and transcriptional slippage, covering their use for additional products, regulation and correction of indels, and stimulatory mRNA signals.",
+      "authors": "Atkins et al.",
+      "year": 2016,
+      "venue": "Nucleic Acids Research",
+      "title": "Ribosomal frameshifting and transcriptional slippage: From genetic steganography and cryptography to adventitious use.",
+      "finding": "This review surveyed ribosomal frameshifting and transcriptional slippage, covering their use for additional products, regulation and correction of indels, and stimulatory mRNA signals.",
+      "doi": "10.1093/nar/gkw530",
+      "url": "https://doi.org/10.1093/nar/gkw530"
+    },
+    {
+      "number": 11,
+      "citation": "Kimura et al. 2014, Nucleic Acids Research. “Discovery of the β-barrel–type RNA methyltransferase responsible for N6-methylation of N6-threonylcarbamoyladenosine in tRNAs.” In *Escherichia coli*, the threonine tRNA for ACC and ACU codons carried a methylated form of threonylcarbamoyladenosine (t⁶A) at position 37.",
+      "authors": "Kimura et al.",
+      "year": 2014,
+      "venue": "Nucleic Acids Research",
+      "title": "Discovery of the β-barrel–type RNA methyltransferase responsible for N6-methylation of N6-threonylcarbamoyladenosine in tRNAs.",
+      "finding": "In *Escherichia coli*, the threonine tRNA for ACC and ACU codons carried a methylated form of threonylcarbamoyladenosine (t⁶A) at position 37.",
+      "doi": "10.1093/nar/gku618",
+      "url": "https://doi.org/10.1093/nar/gku618"
+    }
+  ],
+  "acknowledgments": [
+    "For the Joint Genome Institute data used here: these sequence data were produced by the US Department of Energy Joint Genome Institute (http://www.jgi.doe.gov/) in collaboration with the user community."
+  ],
+  "disclosure": "A patent application related to this conjecture has been filed."
+}
